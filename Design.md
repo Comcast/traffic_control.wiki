@@ -1,3 +1,6 @@
 Design discussions go here.
 
 [Profile Parameter cleanup](Profile_Parameter_mess)
+
+[Traffic Ops Extensions](Traffic_Ops_Extensions)
+
