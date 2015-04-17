@@ -1,3 +1,3 @@
-[Design discussions](design)
+[Design discussions](Design)
 
-[Roadmap and plans](roadmap)
+[Roadmap and plans](Roadmap)
