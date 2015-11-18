@@ -5,7 +5,9 @@ In no particular order....
 
 |Project                                                    | 
 |-----------------------------------------------------------|
-| [Geo restrictions on the Edge](Geo Restrictions)          |   
+| [Geo restrictions on the Edge](Geo Restrictions)          |
+| [Better KableTown Integration Test Coverage](Improved Integration testing)|
+
 
 
 # In progress
