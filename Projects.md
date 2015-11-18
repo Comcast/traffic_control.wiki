@@ -15,3 +15,6 @@ Needs to have a lead assigned
 | [Improved Maintenance](Maintenance plugin)                | [John Rushford](https://github.com/jrushf1239k) |
 
 # Done
+|Project                                                    | Lead |
+|-----------------------------------------------------------|-------|
+| [Traffic_Ops_12_API](Traffic Ops 12 API)                  | [Dew](https://github.com/dewrich) |
