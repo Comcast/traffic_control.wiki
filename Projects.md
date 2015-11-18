@@ -1,10 +1,9 @@
 
 # Backlog
 In no particular order....
-
-|Project                                                    | Vote |
-|-----------------------------------------------------------|------|
-| [Geo restrictions on the Edge](Geo Restrictions)          ||
+|Project                                                    | 
+|-----------------------------------------------------------|
+| [Geo restrictions on the Edge](Geo Restrictions)          |
 
 
 # In progress
