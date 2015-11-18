@@ -1,4 +1,4 @@
-Note this is still draft.. Trying to get something here we can start working with / on by the end of 2015. 
+Note this is still draft.. Trying to get something here we can start working with / on by the end of 2015. If you have requests / ideas, please feel free to add / edit. There are no restrictions on these pages, anyone can edit.
 
 # Backlog
 In no particular order....
