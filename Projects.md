@@ -20,4 +20,4 @@ Needs to have a lead assigned
 # Done
 |Project                                                    | Lead |
 |-----------------------------------------------------------|-------|
-| [Traffic_Ops_12_API](Traffic Ops 12 API)                  | [Dew](https://github.com/dewrich) |
+| [Traffic Ops 12 API](Traffic_Ops_12_API)                  | [Dew](https://github.com/dewrich) |
