@@ -5,3 +5,5 @@ Design discussions go here.
 [Traffic Ops Extensions](Traffic_Ops_Extensions)
 
 [Traffic Ops 1.2 API](Traffic_Ops_12_API)
+
+[Regional Geoblocking](Regional_Geoblocking)
