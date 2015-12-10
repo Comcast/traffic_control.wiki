@@ -1,1 +1,1 @@
-[The Kabletown example, and how to generate new seeds / sample data)[Kabletown generation]
+[Kabletown generation](The Kabletown example, and how to generate new seeds / sample data)
