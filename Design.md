@@ -7,3 +7,5 @@ Design discussions go here.
 [Traffic Ops 1.2 API](Traffic_Ops_12_API)
 
 [Regional Geoblocking](Regional_Geoblocking)
+
+[Traffic Control 2.0 schema](Traffic Control 2.0 schema)
