@@ -16,6 +16,7 @@ We will create a "migration" script that takes the data from MySQL in 1.x and en
 
 
 #### Thoughts on golang and "frameworks"
+TBD
 
 #### Thoughts about the API
 (started by jmitchell and dew)
