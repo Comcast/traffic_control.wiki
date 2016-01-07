@@ -16,6 +16,7 @@ Needs to have a lead assigned
 |Project                                                    | Lead |
 |-----------------------------------------------------------|-------|
 | [Improved Maintenance](Maintenance plugin)                | [John Rushford](https://github.com/jrushf1239k) |
+| [Geo blocking at TR](Regional_Geoblocking)                | [Eric Friedrich](https://github.com/limited)      |
 
 # Done
 |Project                                                    | Lead |
