@@ -106,7 +106,7 @@ The current Perl/Mojo<-HTML->jQuery-in-browser implementation of Traffic Ops tig
 
 * Application #2 - TO UI 2.0 built in HTML, CSS, Javascript is responsible for handling the presentation and interaction with the data provided from the TO API. The TO UI is nothing more than one of potentially many API consumers. 
 
-By seperating concerns between the 2 applications (presentation / markup for the UI (TO UI) and fetching / processing data (TO API)), parallel development efforts become achievable.
+By seperating concerns between the 2 applications (UI presentation / markup (TO UI) and fetching / processing data (TO API)), parallel development efforts become achievable.
 
 Optionally, a SPA (single page application) framework may be employed (i.e. AngularJS) to provide a better user experience. SPA applications load all the HTML, CSS and Javascript resources at once and don't rely on subsequent page loads or refreshes.
 
