@@ -125,3 +125,5 @@ TBD
 * Decide on customer app / system operator app split. Same App, different privs, or different app?
   * From that the user/role definitions will make sense
 
+#### Open issues / Questions
+Feel free to add!
