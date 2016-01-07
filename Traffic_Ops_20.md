@@ -98,8 +98,17 @@ TBD
 13. Use swagger for API documentation, testing and validation
 
 
-#### Thoughts on The client
-?
+#### Thoughts on The client (TO UI)
+
+The current Perl/Mojo<-HTML->jQuery-in-browser implementation of Traffic Ops tightly couples a significant portion of data processing with the presentation layer (HTML). With TO 2.0, the presentation layer and the data layer will be split into two distinct applications. 
+
+* Application #1 - TO API 2.0 built in Golang serves as a request-response message system expressed in JSON. It is responsible for fetching / processing data through publicly exposed endpoints. Presentation is no longer a concern of the server.
+
+* Application #2 - TO UI 2.0 built in HTML, CSS, Javascript is responsible for handling the presentation and interaction with the data provided from the TO API. The TO UI is nothing more than one of potentially many API consumers. 
+
+By seperating concerns between the 2 applications (presentation / markup for the UI (TO UI) and fetching / processing data (TO API)), parallel development efforts become achievable.
+
+Optionally, a SPA (single page application) framework may be employed (i.e. AngularJS) to provide a better user experience. SPA applications load all the HTML, CSS and Javascript resources at once and don't rely on subsequent page loads or refreshes.
 
 #### Conventions 
 ##### Database
