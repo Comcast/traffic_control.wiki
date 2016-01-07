@@ -106,7 +106,7 @@ TBD
 1. Everything in the database is lowercase and snake_case
 2. Tables are singular so ```server``` not ```servers```
 3. Links (foreign keys) to other tables are with that table name. so ```server``` has a ```cachegroup``` column that links to ```cachegroup.id```, not a ```cachegroup_id``` column.
-4. All tables have an autoincrementing id (including the linking tables like ```profile_parameter```)
+4. All tables have an sequenced primary key called ```id``` (including the linking tables like ```profile_parameter```)
 4. Need to decided on value of created_at and updated_at column
 
 ##### API 
