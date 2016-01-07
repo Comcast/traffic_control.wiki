@@ -98,7 +98,7 @@ TBD
 13. Use swagger for API documentation, testing and validation
 
 
-#### Thoughts on The client (TO UI)
+#### Thoughts on the client (TO UI)
 
 The current Perl/Mojo<-HTML->jQuery-in-browser implementation of Traffic Ops tightly couples a significant portion of data processing with the presentation layer (HTML). With TO 2.0, the presentation layer and the data layer will be split into two distinct applications. 
 
