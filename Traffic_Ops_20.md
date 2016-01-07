@@ -16,7 +16,7 @@ We will create a "migration" script that takes the data from MySQL in 1.x and en
 
 
 #### Thoughts on golang and "frameworks"
-Since we are building an API on the server side and not serving up generated HTML, we can stick to the Go stdlib net/http package with simple handlers. The most "frameworky" would be importing something like gorilla-mux but Go really shies away from frameworks in general.
+Since we are building an API on the server side and not serving up generated HTML, we can stick to the Go stdlib ```net/http``` package with simple ```http.Handler```'s. The most "frameworky" would be importing something like ```gorilla-mux``` but Go really shies away from frameworks in general.
 
 #### Thoughts about the API
 (started by jmitchell and dew)
