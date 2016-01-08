@@ -18,6 +18,8 @@ We will create a "migration" script that takes the data from MySQL in 1.x and en
 #### Thoughts on golang and "frameworks"
 Since we are building an API on the server side and not serving up generated HTML, we can stick to the Go stdlib ```net/http``` package with simple ```http.Handler```'s called from ```http.ListenAndServeTLS()```. The most "frameworky" would be importing something like ```gorilla-mux``` but Go really shies away from frameworks in general.
 
+The high level direction is to have the database do _more_ of the work, and create a thin application/middleware layer in golang. For instance, the complicated queries that are needed to create the CRConfig.json (or equivalent info set for Traffic Router) that are now in Perl/DBIx code will be defined as views in the database, and the golang code just does a select out of those views. The structs needed to deal with these views in golang and convert them to json are verbose, but easily generated using the database as the source of truth. 
+ 
 #### Thoughts about the API
 (started by jmitchell and dew)
 
