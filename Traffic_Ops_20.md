@@ -20,6 +20,8 @@ Since we are building an API on the server side and not serving up generated HTM
 
 The high level direction is to have the database do _more_ of the work, and create a thin application/middleware layer in golang. For instance, the complicated queries that are needed to create the CRConfig.json (or equivalent info set for Traffic Router) that are now in Perl/DBIx code will be defined as views in the database, and the golang code just does a select out of those views. The structs needed to deal with these views in golang and convert them to json are verbose, but easily generated using the database as the source of truth. 
  
+Current thinking is that we do a one-time gen of code so we have a starting point, but from there on out we edit the genned files as if they're real code, and we don't go back and regen. We may use the generator for adding new tables / views, but they'll be cut-and-paste, not generate and replace. This one time gen will obviously only generate the table CRUD methods, but that's better than nothing.
+
 #### Thoughts about the API
 (started by jmitchell and dew)
 
