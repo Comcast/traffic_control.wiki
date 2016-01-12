@@ -50,8 +50,8 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 
 5. API versions should be dictated in the URL (unless latest version is desired). Examples:
 
-- /api/v1.2/delivery_services
-- /api/delivery_services <-- uses the latest version of the API
+  ```GET /api/v1.2/delivery_services```
+  ```GET /api/delivery_services/:id <-- uses the latest version of the API```
 
 6. we want to limit "route parameters" to id only
 
