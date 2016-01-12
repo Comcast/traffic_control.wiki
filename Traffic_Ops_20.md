@@ -30,19 +30,19 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 
   examples:
 
-  ```GET /api/1.2/deliveryServices``` <-- action=list, resource=all delivery services
+  ```GET /api/1.2/delivery_services``` <-- action=list, resource=all delivery services
 
-  ```GET /api/1.2/deliveryServices/:id```  <-- action=list, resource = delivery services where id = :id
+  ```GET /api/1.2/delivery_services/:id```  <-- action=list, resource = delivery services where id = :id
 
 3. we want to limit "route parameters" to id only
 
-  Good: ```GET /api/1.2/deliveryServices/:id```
-  Bad:  ```GET /api/1.2/deliveryServices/type/:type```
+  Good: ```GET /api/1.2/delivery_services/:id```
+  Bad:  ```GET /api/1.2/delivery_services/type/:type```
 
 4. Any "filters" (besides id) should be represented as query parameters instead of route parameters.
 
-   Bad:  ```GET /api/1.2/deliveryServices/type/:type```
-   Good:  ```GET /api/1.2/deliveryServices?type=4```
+   Bad:  ```GET /api/1.2/delivery_services/type/:type```
+   Good:  ```GET /api/1.2/delivery_services?type=4```
 
    Think of query parameters as the parts of the where clause (if applicable).
 
@@ -50,31 +50,41 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 
 5. In most cases GET, POST, PUT, DELETE should suffice:
 
-  BAD: ```POST /api/1.2/deliveryServices/:id/update```
-  GOOD: ```PUT /api/1.2/deliveryServices/:id```
+  BAD: ```POST /api/1.2/delivery_services/:id/update```
+  GOOD: ```PUT /api/1.2/delivery_services/:id```
 
 6. However, there will always be exceptions where you want to perform an action that is not a list, create, update or delete in which this is acceptable:
 
-  examples:
+  example:
 
-  ```POST /api/1.2/deliveryServices/:id/activate```
-  ```POST /api/1.2/deliveryserviceSSLKeys/:id/refresh```
+  ```POST /api/1.2/delivery_services/:id/activate```
   
-7. we want to stick to camelCase in the API
+7. we want to stick to snakecase in the API routes
 
-   GOOD: ```/api/1.2/deliveryServices```
-   BAD: ```/api/1.2/delivery_services```
+   GOOD: ```/api/1.2/delivery_services```
+   BAD: ```/api/1.2/deliveryServices```
 
-8. json should be the default, so no need to specify it
+8. we want to use the plural form for a resources in the API:
+
+   GOOD: ```/api/1.2/delivery_services```
+   BAD: ```/api/1.2/delivery_service```
+
+   GOOD: ```/api/1.2/delivery_services/:id```
+   BAD: ```/api/1.2/delivery_service/:id```
+
+9. json should be the default, so no need to specify it
 
   GOOD: ```GET /api/1.2/deliveryServices/:id```
   Not necessary but won't hurt anything: ```GET /api/1.2/deliveryServices/:id.json```
 
-9. Versioning – Need to think about more.
+9. API versions should be dictated in the URL (unless latest version is desired). Examples:
+
+* /api/v12/delivery_services
+* /api/delivery_services <-- uses the latest version of the API
 
 10. Specifying fields would be a nice to have
 
- ```GET /api/1.2/deliveryServices/:id?fields=xmlId,displayName```
+ ```GET /api/1.2/delivery_services/:id?fields=xmlId,displayName```
 
 11. We should discuss what response objects should look like:
 
