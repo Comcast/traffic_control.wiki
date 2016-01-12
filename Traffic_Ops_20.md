@@ -26,67 +26,68 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 (started by jmitchell and dew)
 
 1. we need support for the GET, POST, PUT, DELETE http verbs where GET = list, POST = create, PUT = update, DELETE = delete
+
 2. An api route should communicate 2 things: the "path" should identify the RESOURCE and the "http verb" should identify the ACTION being taken (on the resource)
 
   examples:
 
-  ```GET /api/1.2/delivery_services``` <-- action=list, resource=all delivery services
+  ```GET /api/v1.2/delivery_services``` <-- action=list, resource=all delivery services
 
-  ```GET /api/1.2/delivery_services/:id```  <-- action=list, resource = delivery services where id = :id
+  ```GET /api/v1.2/delivery_services/:id```  <-- action=list, resource = delivery services where id = :id
 
-3. we want to limit "route parameters" to id only
+3. we want to stick to snakecase in the API routes
 
-  Good: ```GET /api/1.2/delivery_services/:id```
-  Bad:  ```GET /api/1.2/delivery_services/type/:type```
+   GOOD: ```/api/v1.2/delivery_services```
+   BAD: ```/api/v1.2/deliveryServices```
 
-4. Any "filters" (besides id) should be represented as query parameters instead of route parameters.
+4. we want to use the plural form for resources in the API:
 
-   Bad:  ```GET /api/1.2/delivery_services/type/:type```
-   Good:  ```GET /api/1.2/delivery_services?type=4```
+   GOOD: ```/api/v1.2/delivery_services```
+   BAD: ```/api/v1.2/delivery_service```
+
+   GOOD: ```/api/v1.2/delivery_services/:id```
+   BAD: ```/api/v1.2/delivery_service/:id```
+
+5. API versions should be dictated in the URL (unless latest version is desired). Examples:
+
+* /api/v1.2/delivery_services
+* /api/delivery_services <-- uses the latest version of the API
+
+6. we want to limit "route parameters" to id only
+
+  Good: ```GET /api/v1.2/delivery_services/:id```
+  Bad:  ```GET /api/v1.2/delivery_services/type/:type```
+
+7. Any "filters" (besides id) should be represented as query parameters instead of route parameters.
+
+   Bad:  ```GET /api/v1.2/delivery_services/type/:type```
+   Good:  ```GET /api/v1.2/delivery_services?type=4```
 
    Think of query parameters as the parts of the where clause (if applicable).
 
    ```select * from deliveryservice where type = 4```
 
-5. In most cases GET, POST, PUT, DELETE should suffice:
+8. In most cases GET, POST, PUT, DELETE should suffice:
 
-  BAD: ```POST /api/1.2/delivery_services/:id/update```
-  GOOD: ```PUT /api/1.2/delivery_services/:id```
+  BAD: ```POST /api/v1.2/delivery_services/:id/update```
+  GOOD: ```PUT /api/v1.2/delivery_services/:id```
 
-6. However, there will always be exceptions where you want to perform an action that is not a list, create, update or delete in which this is acceptable:
+9. However, there will always be exceptions where you want to perform an action that is not a list, create, update or delete in which this is acceptable:
 
   example:
 
-  ```POST /api/1.2/delivery_services/:id/activate```
+  ```POST /api/v1.2/delivery_services/:id/activate```
   
-7. we want to stick to snakecase in the API routes
+10. json should be the default, so no need to specify it
 
-   GOOD: ```/api/1.2/delivery_services```
-   BAD: ```/api/1.2/deliveryServices```
-
-8. we want to use the plural form for a resources in the API:
-
-   GOOD: ```/api/1.2/delivery_services```
-   BAD: ```/api/1.2/delivery_service```
-
-   GOOD: ```/api/1.2/delivery_services/:id```
-   BAD: ```/api/1.2/delivery_service/:id```
-
-9. json should be the default, so no need to specify it
-
-  GOOD: ```GET /api/1.2/deliveryServices/:id```
+  GOOD: ```GET /api/v1.2/deliveryServices/:id```
   Not necessary but won't hurt anything: ```GET /api/1.2/deliveryServices/:id.json```
 
-9. API versions should be dictated in the URL (unless latest version is desired). Examples:
+11. Specifying fields would be a nice to have
 
-* /api/v12/delivery_services
-* /api/delivery_services <-- uses the latest version of the API
+ ```GET /api/v1.2/delivery_services/:id?fields=xmlId,displayName```
 
-10. Specifying fields would be a nice to have
-
- ```GET /api/1.2/delivery_services/:id?fields=xmlId,displayName```
-
-11. We should discuss what response objects should look like:
+12. We should discuss what response objects should look like:
 
   ```{
     xmlId: 'steam-dsn',
@@ -107,9 +108,9 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 
   http://tools.ietf.org/html/draft-kelly-json-hal-07 
   
-12. Booleans should be presented as true|false instead of 0|1
+13. Booleans should be presented as true|false instead of 0|1
 
-13. Use swagger for API documentation, testing and validation
+14. Use swagger for API documentation, testing and validation
 
 
 #### Thoughts on the client (TO UI)
