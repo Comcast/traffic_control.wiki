@@ -14,6 +14,8 @@ Informally announce branch timeline
  $ git tag -s -u 774ACED1 -m "Release 1.3.0 RC5" RELEASE-1.3.0-RC
 5. Take Vote (typically a week depending on holidays, etc)
 Email
+ From: Post on behalf of traffic_control-discuss
+ Check box: 'Display at the Top'
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 6. If vote fails goto Step 3
