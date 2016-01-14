@@ -12,14 +12,14 @@ Informally announce branch timeline
  $ git tag (from GPG key)
  Example:
  $ git tag -s -u 774ACED1 -m "Release 1.3.0 RC5" RELEASE-1.3.0-RC5
-5. Roll RC Packages -- (gather RPMs)
-6. Take Vote (typically a week depending on holidays, etc)
-7. If vote fails goto 3
-8. Make final packages
-9. Tag release
-10. close milestone
-11. update release notes
-12. Make release in github
-13. update website with packages and readme
-14. update docs
-15. send announce email
+
+5. Take Vote (typically a week depending on holidays, etc)
+6. If vote fails goto 3
+7. Make final packages
+8. Tag release
+9. close milestone
+10. update release notes
+11. Make release in github
+12. update website with packages and readme
+13. update docs
+14. send announce email
