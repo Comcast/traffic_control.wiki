@@ -24,7 +24,7 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 9. Tag release
 10. close milestone
 11. update release notes
-12. Make release in github
+12. Make release in github (tarball -- misc/changelog.pl)
 13. update website with packages and readme (Neuman)
 14. update docs (Neuman)
 15. send announce email
