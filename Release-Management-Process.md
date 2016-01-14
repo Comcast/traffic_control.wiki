@@ -11,10 +11,12 @@ Informally announce branch timeline
 4. Tag RC
  $ git tag (from GPG key)
  Example:
- $ git tag -s -u 774ACED1 -m "Release 1.3.0 RC5" RELEASE-1.3.0-RC5
-
+ $ git tag -s -u 774ACED1 -m "Release 1.3.0 RC5" RELEASE-1.3.0-RC
 5. Take Vote (typically a week depending on holidays, etc)
-6. If vote fails goto 3
+Email
+https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
+
+6. If vote fails goto Step 3
 7. Make final packages
 8. Tag release
 9. close milestone
