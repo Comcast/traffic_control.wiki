@@ -19,11 +19,12 @@ Email
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 6. If vote fails goto Step 3
-7. Make final packages
-8. Tag release
-9. close milestone
-10. update release notes
-11. Make release in github
-12. update website with packages and readme
-13. update docs
-14. send announce email
+7. If vote passes continue
+8. Make packages
+9. Tag release
+10. close milestone
+11. update release notes
+12. Make release in github
+13. update website with packages and readme (Neuman)
+14. update docs
+15. send announce email
