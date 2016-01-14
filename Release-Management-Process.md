@@ -9,9 +9,11 @@ Informally announce branch timeline
    in your local github clone 
 3. Disposition all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
 4. Tag RC
- $ git tag (from GPG key)
+  $ git tag (from GPG key)
+
  Example:
- $ git tag -s -u 774ACED1 -m "Release 1.3.0 RC5" RELEASE-1.3.0-RC5
+  $ git remote add official git@github.com:Comcast/traffic_control.git
+  $ git tag -s -u 774ACED1 -m "Release 1.3.0 RC5" RELEASE-1.3.0-RC5
 
 5. Take Vote (typically a week depending on holidays, etc)
 Email
@@ -24,8 +26,11 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 8. Make packages
 9. Tag release
   $ git tag -s -u 774ACED1 -m "Release 1.3.0" RELEASE-1.3.0
-10. close milestone
-11. update release notes
+  $ git tag --verify RELEASE-1.3.0
+  $ git push --follow-tags official 1.3.x
+
+10. Close milestone
+11. update release notes (github)
 12. Make release in github (tarball -- misc/changelog.pl - to extract out change control list and cut/paste)
 13. update website with packages and readme (Neuman)
 14. update docs (Neuman)
