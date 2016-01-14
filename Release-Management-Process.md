@@ -7,9 +7,12 @@ Informally announce branch timeline
    $ git branch <branch_name>
 2. update "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches your branch 
    in your local github clone 
-3. Disposition all issues in milestone
+3. Disposition all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
 4. Tag RC
-5. Roll RC Packages
+ $ git tag (from GPG key)
+ Example:
+ $ git tag -s -u 774ACED1 -m "Release 1.3.0 RC5" RELEASE-1.3.0-RC5
+5. Roll RC Packages -- (gather RPMs)
 6. Take Vote (typically a week depending on holidays, etc)
 7. If vote fails goto 3
 8. Make final packages
