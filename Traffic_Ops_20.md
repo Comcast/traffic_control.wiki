@@ -31,8 +31,8 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 
   examples:
 
-  -```GET /api/v1.2/delivery_services``` <-- action=list, resource=all delivery services
-  -```GET /api/v1.2/delivery_services/:id```  <-- action=list, resource = delivery services where id = :id
+  * ```GET /api/v1.2/delivery_services``` <-- action=list, resource=all delivery services
+  * ```GET /api/v1.2/delivery_services/:id```  <-- action=list, resource = delivery services where id = :id
 
 3. we want to stick to snakecase in the API routes
 
