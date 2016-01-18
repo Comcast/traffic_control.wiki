@@ -142,10 +142,17 @@ TBD
 
 ##### Database / schema cleanup
 * Type table usage evaluation
+
+  Problem is that it is too generic and makes the schema too generic. Possible solution is to use ENUM types, but they are not SQL standard, and, especially for server and deliveryservice, they may be "too static". **Proposed solution**: Split out this table in to 8 individual tables, each uniquely defining the types for that table, so servertype, deliveryservicetype, etc.
+
 * Nix job* stuff in to something way more simple
+
+  Problem is that it is over-engineered, and we only use it for purge. **Proposed solution**: nix everything, and create an active_purge table that just has the 'purges' that are still active.
+
 * Refactor servercheck table (aa ... bb cols?)
 * Rethink To_extensions and how the schema works
 * [Profile Parameter cleanup](Profile_Parameter_mess)
+
 * Decide on customer app / system operator app split. Same App, different privs, or different app?
   * From that the user/role definitions will make sense
 
