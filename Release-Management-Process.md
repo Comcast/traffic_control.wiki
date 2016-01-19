@@ -15,8 +15,9 @@ Note: The following steps assume a fictional release from 1.0 to 1.1 is taking p
  Example:  
   ```$ git remote add official git@github.com:Comcast/traffic_control.git```  
   ```$ git tag -s -u 774ACED1 -m "Release 1.0.0 RC0" RELEASE-1.0.0-RC0```  
+  ```(where 774ACED1 is your gpg key alias to your public gpg key)
 
-5. Take Vote (typically a week depending on holidays, etc)
+5. Take Vote (typically a week depending on holidays, etc)  
 Email
  From: Post on behalf of traffic_control-discuss
  Check box: 'Display at the Top'
