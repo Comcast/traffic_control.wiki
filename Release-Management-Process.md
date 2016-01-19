@@ -27,9 +27,9 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 7. If vote passes continue to Step 8
 8. Make packages
 9. Tag release  
-  ```$ git tag -s -u 774ACED1 -m "Release 1.0.0" RELEASE-1.0.0```
-  ```$ git tag --verify RELEASE-1.0.0```
-  ```$ git push --follow-tags official 1.0.x```
+  ```$ git tag -s -u 774ACED1 -m "Release 1.0.0" RELEASE-1.0.0```  
+  ```$ git tag --verify RELEASE-1.0.0```  
+  ```$ git push --follow-tags official 1.0.x```  
 10. Close milestone
 11. Update release notes (github)
 12. Make release in github (tarball -- misc/changelog.pl - to extract out change control list and cut/paste)
