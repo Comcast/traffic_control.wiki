@@ -13,8 +13,8 @@ Note: The following steps assume a fictional release from 1.0 to 1.1 is taking p
 ```$ git tag (from GPG key)```
 
  Example:
-  $ git remote add official git@github.com:Comcast/traffic_control.git
-  $ git tag -s -u 774ACED1 -m "Release 1.0.0 RC0" RELEASE-1.0.0-RC0
+  ```$ git remote add official git@github.com:Comcast/traffic_control.git```
+  ```$ git tag -s -u 774ACED1 -m "Release 1.0.0 RC0" RELEASE-1.0.0-RC0```
 
 5. Take Vote (typically a week depending on holidays, etc)
 Email
@@ -25,14 +25,13 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 6. If vote fails goto Step 3
 7. If vote passes continue
 8. Make packages
-9. Tag release
-  $ git tag -s -u 774ACED1 -m "Release 1.0.0" RELEASE-1.0.0
-  $ git tag --verify RELEASE-1.0.0
-  $ git push --follow-tags official 1.0.x
-
+9. Tag release  
+  ```$ git tag -s -u 774ACED1 -m "Release 1.0.0" RELEASE-1.0.0```
+  ```$ git tag --verify RELEASE-1.0.0```
+  ```$ git push --follow-tags official 1.0.x```
 10. Close milestone
 11. update release notes (github)
 12. Make release in github (tarball -- misc/changelog.pl - to extract out change control list and cut/paste)
-13. update website with packages and readme (Neuman)
-14. update docs (Neuman)
-15. send announce email
+13. Update website with packages and readme (Neuman)
+14. Update docs (Neuman)
+15. Send announce email
