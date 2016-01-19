@@ -8,7 +8,7 @@ Note: The following steps assume a fictional release from 1.0 to 1.1 is taking p
    ```$ git branch <branch_name>```
 2. Update the "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches your branch 
    in your local github clone 
-3. Disposition all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
+3. Confirm all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
 4. Tag the Release Candidate  
 ```$ git tag (from GPG key)```
 
