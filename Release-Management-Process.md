@@ -3,8 +3,8 @@
 Informally announce branch timeline
 
 ## Release Management Steps
-1. Create new branch based upon Major.Minor.x
-   $ git branch <branch_name>
+1. Create new branch based upon Major.Minor.x  
+   ```$ git branch <branch_name>```
 2. update "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches your branch 
    in your local github clone 
 3. Disposition all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
