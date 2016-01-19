@@ -6,7 +6,7 @@ Note: The following steps assume a fictional release from 1.0 to 1.1 is taking p
 ## Release Management Steps
 1. Create new branch based upon Major.Minor.x  
    ```$ git branch <branch_name>```
-2. update "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches your branch 
+2. Update the "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches your branch 
    in your local github clone 
 3. Disposition all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
 4. Tag the Release Candidate  
@@ -14,7 +14,7 @@ Note: The following steps assume a fictional release from 1.0 to 1.1 is taking p
 
  Example:
   $ git remote add official git@github.com:Comcast/traffic_control.git
-  $ git tag -s -u 774ACED1 -m "Release 1.3.0 RC5" RELEASE-1.3.0-RC5
+  $ git tag -s -u 774ACED1 -m "Release 1.0.0 RC0" RELEASE-1.0.0-RC0
 
 5. Take Vote (typically a week depending on holidays, etc)
 Email
@@ -26,9 +26,9 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 7. If vote passes continue
 8. Make packages
 9. Tag release
-  $ git tag -s -u 774ACED1 -m "Release 1.3.0" RELEASE-1.3.0
-  $ git tag --verify RELEASE-1.3.0
-  $ git push --follow-tags official 1.3.x
+  $ git tag -s -u 774ACED1 -m "Release 1.0.0" RELEASE-1.0.0
+  $ git tag --verify RELEASE-1.0.0
+  $ git push --follow-tags official 1.0.x
 
 10. Close milestone
 11. update release notes (github)
