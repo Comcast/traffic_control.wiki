@@ -13,7 +13,7 @@ Note: The following steps assume a fictional release of 1.0.  Substitute your ve
 
  Example:  
   ```$ git remote add official git@github.com:Comcast/traffic_control.git```  
-  ```(one time step to setup MASTER as a separate remote origin```  
+  ```(one time step to setup MASTER as a separate remote origin)```  
   ```$ git tag -s -u 774ACED1 -m "Release 1.0.0 RC0" RELEASE-1.0.0-RC0```  
   ```(where 774ACED1 is the gpg key id to your public gpg key)```
 
