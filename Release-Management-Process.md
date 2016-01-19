@@ -6,8 +6,7 @@ Note: The following steps assume a fictional release of 1.0.  Substitute your ve
 ## Release Management Steps
 1. Create new branch based upon Major.Minor.x  
    ```$ git branch <branch_name>```
-2. Update the "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches your branch 
-   in your local github clone 
+2. Update the "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches the branch in your local github clone 
 3. Confirm all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
 4. Tag the Release Candidate  
 ```$ git tag (from GPG key)```
