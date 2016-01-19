@@ -2,6 +2,7 @@
 
 Informally announce branch timeline
 
+Note: The following steps assume a fictional release from 1.0 to 1.1 is taking please.  Substitute these with the actual upgrade that you are executing.
 ## Release Management Steps
 1. Create new branch based upon Major.Minor.x  
    ```$ git branch <branch_name>```
