@@ -8,7 +8,7 @@ Informally announce branch timeline
 2. update "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches your branch 
    in your local github clone 
 3. Disposition all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
-4. Tag the Release Candidate\n
+4. Tag the Release Candidate  
 ```$ git tag (from GPG key)```
 
  Example:
