@@ -17,7 +17,7 @@ Note: The following steps assume a fictional release of 1.0.  Substitute your ve
   ```(where 774ACED1 is the gpg key id to your public gpg key)```
 
 5. Take Vote (typically a week depending on holidays, etc)  
-Email
+Email  
  From: Post on behalf of traffic_control-discuss
  Check box: 'Display at the Top'
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
