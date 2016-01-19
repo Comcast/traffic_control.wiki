@@ -9,7 +9,7 @@ Informally announce branch timeline
    in your local github clone 
 3. Disposition all issues in milestone for that release (on github you must close the milestone only when it's 100% completed)
 4. Tag RC
-    $ git tag (from GPG key)
+    ```$ git tag (from GPG key)```
 
  Example:
   $ git remote add official git@github.com:Comcast/traffic_control.git
