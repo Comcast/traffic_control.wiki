@@ -13,8 +13,8 @@ Note: The following steps assume a fictional release from 1.0 to 1.1 is taking p
 ```$ git tag (from GPG key)```
 
  Example:
-  ```$ git remote add official git@github.com:Comcast/traffic_control.git```
-  ```$ git tag -s -u 774ACED1 -m "Release 1.0.0 RC0" RELEASE-1.0.0-RC0```
+  ```$ git remote add official git@github.com:Comcast/traffic_control.git```  
+  ```$ git tag -s -u 774ACED1 -m "Release 1.0.0 RC0" RELEASE-1.0.0-RC0```  
 
 5. Take Vote (typically a week depending on holidays, etc)
 Email
