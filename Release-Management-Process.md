@@ -20,8 +20,8 @@ Note: The following steps assume a fictional release of 1.0.  Substitute your ve
 5. Take Vote (typically a week depending on holidays, etc)  
 If you are an "admin" on the public Traffic Control Google Group go to this link then select the following options:
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I  
- **From: **Post on behalf of traffic_control-discuss  
- **Check box: **'Display at the Top'  
+ From:  **Post on behalf of traffic_control-discuss**  
+ Check box: **'Display at the Top'**  
 
 
 6. If vote fails goto Step 3  
