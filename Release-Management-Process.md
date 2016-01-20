@@ -10,6 +10,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 
 1. Create new branch based upon Major.Minor.x  
    ```$ git branch 1.1.x```  
+
 2. Update the "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches the branch in your local github clone  
 3. Confirm (disposition) all Traffic Control issues in the github "Milestones" for the release (on github you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues  
 4. Tag the Release Candidate  
