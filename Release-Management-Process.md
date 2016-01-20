@@ -11,8 +11,10 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 1. Create new branch based upon Major.Minor.x  
    ```$ git branch 1.1.x```  
 
-2. Update the "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches the branch in your local github clone  
-3. Confirm (disposition) all Traffic Control issues in the github "Milestones" for the release (on github you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues  
+2. Update the "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches the branch in your local github clone
+
+3. Confirm (disposition) all Traffic Control issues in the github "Milestones" for the release (on github you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
+
 4. Tag the Release Candidate  
  Example:  
   ```$ git remote add official git@github.com:Comcast/traffic_control.git```  
@@ -27,15 +29,23 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
  Check box: **'Display at the Top'**  
 
 6. If vote fails goto Step 3  
-7. If vote passes continue to Step 8  
-8. Make packages  
+7. If vote passes continue to Step 8
+
+8. Make packages
+
 9. Tag release  
   ```$ git tag -s -u 774ACED1 -m "Release 1.1.0" RELEASE-1.1.0```  
   ```$ git tag --verify RELEASE-1.1.0```  
-  ```$ git push --follow-tags official 1.1.x```  
-10. Close milestone  
-11. Update release notes (github)  
-12. Make release in github (tarball -- misc/changelog.pl - to extract out change control list and cut/paste)  
-13. Update website with packages and readme (Neuman)  
-14. Update docs (Neuman)  
+  ```$ git push --follow-tags official 1.1.x```
+
+10. Close milestone
+
+11. Update release notes (github)
+
+12. Make release in github (tarball -- misc/changelog.pl - to extract out change control list and cut/paste)
+
+13. Update website with packages and readme (Neuman)
+
+14. Update docs (Neuman)
+
 15. Send announce email  
