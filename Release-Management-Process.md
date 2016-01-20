@@ -2,7 +2,10 @@
 
 Informally announce branch timeline
 
-Note: The following steps assume a fictional release of 1.0.0 is already in production and the 1.1.0 release is about to become a formal release.  Substitute your version with the actual upgrade version that you are executing to follow these steps.
+## Release Process Overview
+The following steps assume a fictional release of 1.0.0 is already in production and the 1.1.0 release is about to become a formal release.  The typical flow is to build a "Release Candidate (RC)" that can be voted on by the community, which means if there are bugs or enhancements that need to get into the RC then subsequent RC tags will ensue.  Once the community all votes "+1" on the RC, then a "Release" tag+build of the source tarball and convenience RPMs will be created and gpg signed to for public consumption.
+
+ Substitute your version with the actual upgrade version that you are executing to follow these steps.
 ## Release Management Steps
 1. Create new branch based upon Major.Minor.x  
    ```$ git branch 1.1.x```  
