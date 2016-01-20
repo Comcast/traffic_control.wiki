@@ -9,16 +9,16 @@ The following steps assume a fictional release of 1.0.0 is already in production
 Follow these steps by substituting your version information with the 1.1.x or 1.1.0 steps below to build a release
 
 1. Create new branch based upon Major.Minor.x  
-   ```$ git branch 1.1.x```  
+   ```$ git branch 1.1.x```
 
-2. Update the "VERSION" file in traffic_control/ master to refer to NEXT version master and verify that your version matches the branch in your local github clone
+2. Update **traffic_control/VERSION** in **master** to refer to the **NEXT** version.
 
-3. Confirm (disposition) all Traffic Control issues in the github "Milestones" for the release (on github you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
+3. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
 4. Tag the Release Candidate  
  Example:  
   ```$ git remote add official git@github.com:Comcast/traffic_control.git```  
-  ```(one time step to setup MASTER as a separate remote origin)```  
+  ```(one time step to setup **master** as a separate remote origin)```  
   ```$ git tag -s -u 774ACED1 -m "Release 1.1.0 RC0" RELEASE-1.1.0-RC0```  
   ```(where 774ACED1 is the gpg key id to your public gpg key)```
 
@@ -28,7 +28,8 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
  From:  **Post on behalf of traffic_control-discuss**  
  Check box: **'Display at the Top'**  
 
-6. If vote fails goto Step 3  
+6. If vote fails go to Step 3
+
 7. If vote passes continue to Step 8
 
 8. Make packages
@@ -40,9 +41,9 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 10. Close milestone
 
-11. Update release notes (github)
+11. Update release notes (GitHub)
 
-12. Make release in github (tarball -- misc/changelog.pl - to extract out change control list and cut/paste)
+12. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste)
 
 13. Update website with packages and readme (Neuman)
 
