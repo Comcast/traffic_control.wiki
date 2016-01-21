@@ -128,10 +128,11 @@ Optionally, a SPA (single page application) framework may be employed (i.e. Angu
 #### Conventions 
 ##### Database
 1. Everything in the database is lowercase and snake_case
-2. Tables are singular so ```server``` not ```servers```
-3. Links (foreign keys) to other tables are with that table name. so ```server``` has a ```cachegroup``` column that links to ```cachegroup.id```, not a ```cachegroup_id``` column.
+2. Tables are singular so ```servers``` not ```server```
+3. Links (foreign keys) to other tables are with that table name. so ```server``` has a ```cachegroup``` column that links to ```cachegroup.id```, not a ```cachegroup_id``` column. **Note: this is pending the surrogate key decision**
 4. All tables have a surrogate primary key called ```id``` (including the linking tables like ```profile_parameter```)
-4. Need to decided on value of created_at and updated_at column
+** Under review - Phil to create a "natural key" schema to see how that feels**
+4. Need to decide on value of created_at and updated_at column
 
 ##### API 
 See API section
