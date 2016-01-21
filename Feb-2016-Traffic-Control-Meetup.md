@@ -12,6 +12,8 @@ Suggested topics/presentations (more defined agenda to be published soon):
 | 2.0 Traffic Router | [Jeff Elsloo](https://github.com/elsloo)|
 | ATS | [Phil Sorber](https://github.com/PSUdaemon)|
 | CDN description "schema" | [Jan van Doorn](https://github.com/knutsel)|
+| Concurrent Status | Larry Gee |
+| Processes and workflow management (Zenhub?) | ? | 
 
 Please RSVP:
 https://docs.google.com/forms/d/1nu4bRyPBpt3gheBd_8uYhGvU2FTSmWB6G6cHhUg8YTk/viewform?usp=send_form
