@@ -141,6 +141,7 @@ TBD
 #### TODO / Don't forget:
 
 ##### Database / schema cleanup
+[See details page](/Comcast/traffic_control/wiki/Traffic Ops 2.0 DB Schema)
 * Type table usage evaluation
 
   Problem is that it is too generic and makes the schema too generic. Possible solution is to use ENUM types, but they are not SQL standard, and, especially for server and deliveryservice, they may be "too static". **Proposed solution**: Split out this table in to 8 individual tables, each uniquely defining the types for that table, so servertype, deliveryservicetype, etc.
