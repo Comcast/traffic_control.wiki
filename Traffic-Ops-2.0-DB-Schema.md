@@ -28,7 +28,22 @@
 
 ## Delivery Service Table
 * Change xml_id to name
-* Configurable routing name per DSy
+* Configurable routing name per DS
+
+## Profile Params
+* remove the ‘,driveLetters' they should be separate rows
+* configFile field is over loaded, we should split this out
+* Should we keep iso generation functionality?
+
+### Think about
+* Profiles have a type not the servers
+* Servers should be able to have multiple profiles
+  * Hardware Profile Table
+    * Hardware Parameter Table
+  * Operating System Profile Table
+    * Operation System Parameter Table
+  * Software Profile
+    * Software Parameter Table
 
 ## Things to Think About
 * Currently we only use host_regexp  - should we remove path_regexp and header_regexp?
