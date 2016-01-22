@@ -46,7 +46,7 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 10. Close milestone
 
-11. Update release notes (GitHub)
+11. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
 
 12. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into Release on GitHub https://github.com/Comcast/traffic_control/releases)
 
