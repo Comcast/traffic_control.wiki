@@ -6,7 +6,9 @@ Informally announce branch timeline on the public Slack ```traffic-control-cdn#d
 
 ![](https://raw.githubusercontent.com/Comcast/traffic_control/master/docs/wiki/GitHub-Flow.png)  
 
-The following steps assume a fictional release of 1.0.0 is already in production and the 1.1.0 release is about to become a formal release.  The typical flow is to build a "Release Candidate (RC)" that can be voted on by the community, which means if there are bugs or enhancements that need to get into the RC then subsequent RC tags will ensue.  Only fixes that correct problems are allowed through "Cherry Picks" for the RC, no enhancements.  Once the community all votes "+1" on the RC, then a "Release" tag+build of the source tarball and convenience RPMs will be created and gpg signed to for public consumption.  
+The following steps assume a fictional release of 1.0.0 is already in production and the 1.1.0 release is about to become a formal release.  The typical flow is to build a "Release Candidate (RC)" that can be voted on by the community, which means if there are bugs or enhancements that need to get into the RC then subsequent RC tags will ensue.  Only fixes that correct problems are allowed through "Cherry Picks" for the RC, no enhancements.  
+
+Once the community all votes "+1" on the RC, then a "Release" tag+build of the source tarball and convenience RPMs will be created and gpg signed to for public consumption.  
 
 ## Release Management Steps
 Follow these steps by substituting your version information with the 1.1.x or 1.1.0 steps below to build a release
