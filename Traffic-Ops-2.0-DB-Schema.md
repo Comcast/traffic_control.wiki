@@ -1,8 +1,7 @@
 ## Type Table
-* [ ] Jan’s proposal is to have 6 types table.
+* Jan’s proposal is to have 6 types table.
   * each type table will only attach to one table. e.g. server_type
   * possible use constrain-checks for some types. e.g. staticdnsentry
-* [ ] Phil to re-work the type table
 * DeliveryService types are just DNS and HTTP - the rest are attributes for those
 * No Edge/Mid type but a Cache type - turn on forward/reverse proxy
 
@@ -10,11 +9,11 @@
 * Use constraint-checks instead of table
 
 ## Jobs Table
-* [ ] Jan to get rid of Job table and to have an active purge table
+* Remove me
 * If we see that we need the job table later down the road we can add it
 
 ## ServerCheck Table
-* [ ] Jan to drop this table and clean up code
+* Remove me
 * These are operation readiness checks.  It is strictly a page you can look at - nothing happens when a check fails - no one gets notified or anything.
 
 ## Server Table
