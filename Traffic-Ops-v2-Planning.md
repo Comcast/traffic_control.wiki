@@ -42,11 +42,11 @@
 * created_at will default to time.now
 
 ##Action Items
-[ ] Phil - to mock using surrogate keys  
-[ ] Phil - to prototype the Type table  
-[ ] Rob & Phil - Explore methods vs functions  
-[ ] Phil & Jackie - refactor profile and parameter tables  
-[ ] Jackie & Brian - demo puppet/hiera  
-[ ] Jan - remove ServerCheck table and clean up code  
-[ ] Jan - remove Jobs table and clean up code  
-[ ] Jeff - check if we can get iso generation for free somewhere else in Comcast  
+* [ ] Phil - to mock using surrogate keys  
+* [ ] Phil - to prototype the Type table  
+* [ ] Rob & Phil - Explore methods vs functions  
+* [ ] Phil & Jackie - refactor profile and parameter tables  
+* [ ] Jackie & Brian - demo puppet/hiera  
+* [ ] Jan - remove ServerCheck table and clean up code  
+* [ ] Jan - remove Jobs table and clean up code  
+* [ ] Jeff - check if we can get iso generation for free somewhere else in Comcast  
