@@ -154,3 +154,6 @@ TBD
 1. Roles / Permissions 
 
 Rethink how roles are implemented. Consider a role a grouping of api endpoints. Ex: Admin role can use all api endpoints, Ops role can use a subset of api endpoints...etc, etc. See how functions are grouped by roles here as an example: https://codex.wordpress.org/Roles_and_Capabilities
+
+#####Role Thoughts
+1. 
