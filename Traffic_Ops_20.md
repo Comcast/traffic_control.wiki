@@ -156,4 +156,10 @@ TBD
 Rethink how roles are implemented. Consider a role a grouping of api endpoints. Ex: Admin role can use all api endpoints, Ops role can use a subset of api endpoints...etc, etc. See how functions are grouped by roles here as an example: https://codex.wordpress.org/Roles_and_Capabilities
 
 #####Role Thoughts
-1. 
+* Split roles between CDN Operators and CDN Tenants
+**CDN Tenants - Limit to delivery service based APIs
+*** 1. Admin - all privileges including the ability to CRUD user accounts
+*** 1. Editor - all privileges except the ability to CRUD user accounts
+*** 1. Viewer - ability to view anything, create reports, setup notifications, but can't alter services or purge content
+** 1. CDN Operators
+**** 1. TBD
