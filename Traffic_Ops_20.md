@@ -157,9 +157,9 @@ Rethink how roles are implemented. Consider a role a grouping of api endpoints. 
 
 #####Role Thoughts
 * Split roles between CDN Operators and CDN Tenants
-   *CDN Tenants - Limit to delivery service based APIs
-       *Admin - all privileges including the ability to CRUD user accounts
-       *Editor - all privileges except the ability to CRUD user accounts
-       *Viewer - ability to view anything, create reports, setup notifications, but can't alter services or purge content
-*CDN Operators
-   *TBD
+* CDN Tenants - Limit to delivery service based APIs
+* Admin - all privileges including the ability to CRUD user accounts
+* Editor - all privileges except the ability to CRUD user accounts
+* Viewer - ability to view anything, create reports, setup notifications, but can't alter services or purge content
+* CDN Operators
+* TBD
