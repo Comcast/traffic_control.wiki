@@ -15,44 +15,44 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 1. Clone the traffic_control repo:
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
-1. Change dir into your "traffic_control" directory and create new branch based upon Major.Minor.x where 1.1.x is the next major for all minor releases  
+2. Change dir into your "traffic_control" directory and create new branch based upon Major.Minor.x where 1.1.x is the next major for all minor releases  
    ```$ git branch 1.1.x```
 
-2. Update **traffic_control/VERSION** in **master** to refer to the **NEXT** version.
+3. Update **traffic_control/VERSION** in **master** to refer to the **NEXT** version.
 
-3. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
+4. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
-4. Tag the Release Candidate  
+5. Tag the Release Candidate  
  Example:  
   ```$ git remote add official git@github.com:Comcast/traffic_control.git```  
   ```(one time step to setup **master** as a separate remote origin)```  
   ```$ git tag -s -u 774ACED1 -m "Release 1.1.0 RC0" RELEASE-1.1.0-RC0```  
   ```(where 774ACED1 is the gpg key id to your public gpg key)```
 
-5. Take Vote (typically **one week** depending on holidays, etc)  
+6. Take Vote (typically **one week** depending on holidays, etc)  
 If you are an "admin" on the public Traffic Control Google Group go to this link then select the following options:
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I  
  From:  **Post on behalf of traffic_control-discuss**  
  Check box: **'Display at the Top'**  
 
-6. If vote fails go to Step 3
+7. If vote fails go to Step 3
 
-7. Make packages (Jenkins)
+8. Make packages (Jenkins)
 
-8. Tag release  
+9. Tag release  
   ```$ git tag -s -u 774ACED1 -m "Release 1.1.0" RELEASE-1.1.0```  
   ```$ git tag --verify RELEASE-1.1.0```  
   ```$ git push --follow-tags official 1.1.x```
 
-9. Close milestone
+10. Close milestone
 
-10. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
+11. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
 
-11. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
+12. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
 ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
 
-12. Update website with packages and readme (Neuman)
+13. Update website with packages and readme (Neuman)
 
-13. Update docs (Neuman)
+14. Update docs (Neuman)
 
-14. Send announce email  
+15. Send announce email  
