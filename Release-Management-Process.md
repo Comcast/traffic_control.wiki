@@ -36,7 +36,7 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
  From:  **Post on behalf of traffic_control-discuss**  
  Check box: **'Display at the Top'**  
 
-7. If vote fails go to Step 3
+7. If vote fails go to Step 4
 
 8. Make packages (Jenkins)
 
