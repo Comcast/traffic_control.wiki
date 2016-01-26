@@ -46,7 +46,7 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 10. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
 
-11. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into Release on GitHub https://github.com/Comcast/traffic_control/releases)
+11. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into Release on GitHub https://github.com/Comcast/traffic_control/releases)  
 ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
 
 12. Update website with packages and readme (Neuman)
