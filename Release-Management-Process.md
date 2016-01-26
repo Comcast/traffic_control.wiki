@@ -35,23 +35,21 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 6. If vote fails go to Step 3
 
-7. If vote passes continue to Step 8
+7. Make packages (Jenkins)
 
-8. Make packages (Jenkins)
-
-9. Tag release  
+8. Tag release  
   ```$ git tag -s -u 774ACED1 -m "Release 1.1.0" RELEASE-1.1.0```  
   ```$ git tag --verify RELEASE-1.1.0```  
   ```$ git push --follow-tags official 1.1.x```
 
-10. Close milestone
+9. Close milestone
 
-11. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
+10. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
 
-12. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into Release on GitHub https://github.com/Comcast/traffic_control/releases)
+11. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into Release on GitHub https://github.com/Comcast/traffic_control/releases)
 
-13. Update website with packages and readme (Neuman)
+12. Update website with packages and readme (Neuman)
 
-14. Update docs (Neuman)
+13. Update docs (Neuman)
 
-15. Send announce email  
+14. Send announce email  
