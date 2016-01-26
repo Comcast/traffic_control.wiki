@@ -11,7 +11,7 @@ The following steps assume a fictional release of 1.0.0 is already in production
 Once the community all votes "+1" on the RC, then a "Release" tag+build of the source tarball and convenience RPMs will be created and gpg signed for public consumption.  
 
 ## Release Management Steps
-Follow these steps by substituting your version information with the 1.1.x or 1.1.0 steps below to build a release  
+Follow these steps by substituting your version information with the 1.1.x or 1.1.0 steps below to build a release:  
 1. Clone the traffic_control repo:  
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
