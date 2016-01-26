@@ -13,7 +13,7 @@ Once the community all votes "+1" on the RC, then a "Release" tag+build of the s
 ## Release Management Steps
 Follow these steps by substituting your version information with the 1.1.x or 1.1.0 steps below to build a release
 
-1. Create new branch based upon Major.Minor.x where 1.1.x is the next major for all minor releases
+1. Create new branch based upon Major.Minor.x where 1.1.x is the next major for all minor releases  
    ```$ git branch 1.1.x```
 
 2. Update **traffic_control/VERSION** in **master** to refer to the **NEXT** version.
