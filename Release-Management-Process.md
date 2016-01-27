@@ -19,7 +19,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 2. Change dir into your "traffic_control" directory and create new branch based upon Major.Minor.x where 1.1.x is the next major for all minor releases  
    ```$ git branch 1.1.x```
 
-3. Add "official" remote to help with the following "git push" cycles  
+3. Add "official" git remote to help with the following "git push" cycles  
  ```$ git remote add official git@github.com:Comcast/traffic_control.git```  
  ```(one time step to setup **master** as a separate remote origin)```
 
