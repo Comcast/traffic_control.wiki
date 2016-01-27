@@ -27,7 +27,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
    ```$ git push official master```  
 
 5. Change dir into your "traffic_control" directory and create new branch based upon Major.Minor.x where 1.1.x is the next major for all minor releases  
-   ```$ git branch 1.1.x```  
+   ```$ git checkout -b 1.1.x```  
    ```$ git push --follow-tags official 1.1.x```  
 
 6. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
