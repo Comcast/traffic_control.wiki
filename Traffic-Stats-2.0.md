@@ -5,7 +5,7 @@ _This list is considered a work in progress; feel free to add to it._
 - Provide a way for other programs to write data to InfluxDb via Traffic Stats
 
 **High Availability**
-- Traffic Stats currently runs on a single machine.  We need an HA solution.
+- Traffic Stats currently runs on a single machine.  We need a HA solution possibly using RAFT or hot/cold.
 
 **Integrate more stats**
 - Store stats from Traffic Router, Traffic Monitor, Traffic Ops, etc.
