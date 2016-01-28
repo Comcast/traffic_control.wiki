@@ -13,8 +13,11 @@ _This list is considered a work in progress; feel free to add to it._
 **Integrate more stats**
 - Store stats from Traffic Router, Traffic Monitor, Traffic Ops, etc.
 
+**Backups**
+- Provide a mechanism in Traffic Stats to backup data.  Possibly a job that runs on cron or some other means.
+
 **Long Term storage**
-- Figure out the feasibility and changes necessary to store data for > 1 year
+- Figure out the feasibility and changes necessary to store data for at least 3 years
 
 **Easier way to create ad-hoc graphs**
 - May be a function of Grafana/Chronograf
