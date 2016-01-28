@@ -45,6 +45,7 @@
 * [ ] Phil - to mock using surrogate keys  
 * [ ] Phil - to prototype the Type table  
 * [ ] Rob & Phil - Explore methods vs functions  
+  * After seeing Phil's demo we have decided to move forward with methods.  
 * [ ] Phil & Jackie - refactor profile and parameter tables  
 * [ ] Jackie & Brian - demo puppet/hiera  
 * [ ] Jan - remove ServerCheck table and clean up code  
