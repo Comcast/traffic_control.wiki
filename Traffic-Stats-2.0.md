@@ -1,4 +1,4 @@
-##Initial Ideas for Traffic Stats 2.0.  
+###Initial Ideas for Traffic Stats 2.0.  
 _This list is considered a work in progress; feel free to add to it._
 
 **Generic Input interface.**
