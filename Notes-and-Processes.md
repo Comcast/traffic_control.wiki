@@ -1,3 +1,3 @@
 [Kabletown generation](The Kabletown example)
 
-[Testing Process](System QA process)
+[Testing Process](Testing process)
