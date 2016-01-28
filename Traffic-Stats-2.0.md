@@ -7,6 +7,9 @@ _This list is considered a work in progress; feel free to add to it._
 **High Availability**
 - Traffic Stats currently runs on a single machine.  We need a HA solution possibly using RAFT or hot/cold.
 
+**Easier configuration**
+- Make it easier to configure of all components possibly via better/tighter integration with Traffic Ops.
+
 **Integrate more stats**
 - Store stats from Traffic Router, Traffic Monitor, Traffic Ops, etc.
 
