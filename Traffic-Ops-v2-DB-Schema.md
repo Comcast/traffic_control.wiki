@@ -29,6 +29,12 @@
 ## Delivery Service Table
 * Change xml_id to name
 * Configurable routing name per DS
+* multi field values in a single column need to be broken out and normalized.
+  * example: response and request headers
+* long description fields - need to be properly named
+  * long_desc - used for actual long description of the DS
+  * long_desc1 - notes on who requested the DS
+  * long_desc2 - contains the service name 
 
 ## Profile Params
 * remove the ‘,driveLetters' they should be separate rows
@@ -44,6 +50,9 @@
     * Operation System Parameter Table
   * Software Profile
     * Software Parameter Table
+* Create a Cachegroup Param table and a DS Param table
+* Create a review committee for commits, etc
+
 
 ## Things to Think About
 * Currently we only use host_regexp  - should we remove path_regexp and header_regexp?
