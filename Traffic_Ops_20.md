@@ -201,7 +201,7 @@ TBD
 #### TODO / Don't forget:
 
 ##### Database / schema cleanup
-[See details page](/Comcast/traffic_control/wiki/Traffic Ops 2.0 DB Schema)
+[See details page](/Comcast/traffic_control/wiki/Traffic-Ops-v2-DB-Schema)
 
 * Decide on customer app / system operator app split. Same App, different privs, or different app?
   * From that the user/role definitions will make sense
