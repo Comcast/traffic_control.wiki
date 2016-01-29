@@ -28,8 +28,20 @@ Not all features in TO 1.0 are being used... Some can be removed from TO because
 ||||
 |Parameters->* |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Parameter table is getting an overhaul. This could be renamed to "Global Settings" |
 ||||
-
-
+| Generate ISO |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Need to discuss more. Is this really used? Aren't there smarter ways to achieve this? | 
+| Queue Updates |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Config state machine will make this obsolete? | 
+| DB Dump |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Very handy, but is it needed in the TO UI? (I think so)| 
+| Snapshot CRConfig |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Config state machine will make this obsolete? | 
+| Invalidate Content  |![](http://traffic-control-cdn.net/docs/latest/_images/good.png) ||
+|Manage DNSSEC Keys |![](http://traffic-control-cdn.net/docs/latest/_images/good.png) ||
+||||
+| Misc->* ![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | With the below exceptions|
+| Misc->Hardware| ![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)| Too Dell specific, and too messy. Not part of core TO functionality|
+| Misc->ASNs| ![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)|Need a way to do this that other people can understand|
+| Misc->Data Types| ![](http://traffic-control-cdn.net/docs/latest/_images/info.png)| Reviewing type table usage|
+||||
+| Change Log| ![](http://traffic-control-cdn.net/docs/latest/_images/good.png)| |
+|Help->* |![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)| Really start using the release notes tab? |
 
 #### Thoughts on PostgreSQL and the conversion from MySQL
 So first off, yes... proposal is to move everything from MySQL to PostgreSQL and to not support both databases, but have a migration, and have 1.x use MySQL and 2.x and beyond use PostgreSQL. How is that better just supporting MySQL? The MySQL license is incompatible with ours and PostgreSQL's is not. See https://www.wikivs.com/wiki/MySQL_vs_PostgreSQL for more info. 
