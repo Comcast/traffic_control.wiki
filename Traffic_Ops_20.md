@@ -196,7 +196,7 @@ Optionally, a SPA (single page application) framework may be employed (i.e. Angu
 ##### API 
 See API section
 ##### Code
-TBD
+For the go server: all in with "golint and go vet" (even though some of those rules seem pedantic).
 
 #### TODO / Don't forget:
 
