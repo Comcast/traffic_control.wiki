@@ -12,7 +12,7 @@ Change to ```PostgreSQL<->golang<-JSON->Angular.JS```
 #### Thoughts on PostgreSQL and the conversion from MySQL
 So first off, yes... proposal is to move everything from MySQL to PostgreSQL and to not support both databases, but have a migration, and have 1.x use MySQL and 2.x and beyond use PostgreSQL. How is that better just supporting MySQL? The MySQL license is incompatible with ours and PostgreSQL's is not. See https://www.wikivs.com/wiki/MySQL_vs_PostgreSQL for more info. 
 
-We will create a "migration" script that takes the data from MySQL in 1.x and enters it into a 2.x PostgreSQL database with the 2.0 (cleaned up) schema. 
+We will create a "migration" script that takes the data from MySQL in 1.x and enters it into a 2.x PostgreSQL database with the 2.0 (cleaned up) schema, so the migration strategy is a hard cut-over. 
 
 
 #### Thoughts on golang and "frameworks"
@@ -31,86 +31,97 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 
   examples:
 
-  * ```GET /api/v1.2/delivery_services``` <-- action=list, resource=all delivery services
-  * ```GET /api/v1.2/delivery_services/:id```  <-- action=list, resource = delivery services where id = :id
+  * ```GET /api/v2/delivery_services``` <-- action=list, resource=all delivery services
+  * ```GET /api/v2/delivery_services/:id```  <-- action=list, resource = delivery services where id = :id
 
 3. we want to stick to snakecase in the API routes
 
-   * GOOD: ```/api/v1.2/delivery_services```
-   * BAD: ```/api/v1.2/deliveryServices```
+   * GOOD: ```/api/v2/delivery_services```
+   * BAD: ```/api/v2/deliveryServices```
 
 4. we want to use the plural form for resources in the API:
 
-   * GOOD: ```/api/v1.2/delivery_services```
-   * GOOD: ```/api/v1.2/delivery_services/:id```
-   * BAD: ```/api/v1.2/delivery_service```
-   * BAD: ```/api/v1.2/delivery_service/:id```
+   * GOOD: ```/api/v2/delivery_services```
+   * GOOD: ```/api/v2/delivery_services/:id```
+   * BAD: ```/api/v2/delivery_service```
+   * BAD: ```/api/v2/delivery_service/:id```
 
-5. API versions should be dictated in the URL (unless latest version is desired). Examples:
+5. API versions should be dictated in the URL (unless latest version is desired). Only the major number will be indicated, since only major revision changes will not be backward compatible. Examples:
 
-  * ```GET /api/v1.2/delivery_services```
+  * ```GET /api/v2/delivery_services```
   * ```GET /api/delivery_services/:id <-- uses the latest version of the API```
 
 6. we want to limit "route parameters" to id only
 
-  * GOOD: ```GET /api/v1.2/delivery_services/:id```
-  * BAD:  ```GET /api/v1.2/delivery_services/type/:type```
+  * GOOD: ```GET /api/v2/delivery_services/:id```
+  * BAD:  ```GET /api/v2/delivery_services/type/:type```
 
 7. Any "filters" (besides id) should be represented as query parameters instead of route parameters.
 
-   * GOOD:  ```GET /api/v1.2/delivery_services?type=4```
-   * BAD:  ```GET /api/v1.2/delivery_services/type/:type```
+   * GOOD:  ```GET /api/v2/delivery_services?type=4```
+   * BAD:  ```GET /api/v2/delivery_services/type/:type```
 
    Think of query parameters as the parts of the where clause (if applicable).
 
    * ```select * from deliveryservice where type = 4```
 
-8. Pagination and sorting should be supported when retrieving collections
+   Only a limited set of 'filters' will be supported, to be evaluated on a per view basis e.g. servers table - list by location or cache group but not by interface_name, every filter should have a well thought out use-case.
+
+8. Pagination and sorting will not be supported initially when retrieving collections - will revisit when this becomes a problem or in v3.
 
 9. In most cases GET, POST, PUT, DELETE should suffice:
 
-  * GOOD: ```PUT /api/v1.2/delivery_services/:id```
-  * BAD: ```POST /api/v1.2/delivery_services/:id/update```
+  * GOOD: ```PUT /api/v2/delivery_services/:id```
+  * BAD: ```POST /api/v2/delivery_services/:id/update```
 
-10. However, there will always be exceptions where you want to perform an action that is not a list, create, update or delete in which this is acceptable:
+10. However, there may be exceptions where you want to perform an action that is not a list, create, update or delete in which this is acceptable. Use cases will be evaluated on a case by case basis.
 
-  example:
-
-  * ```POST /api/v1.2/delivery_services/:id/activate```
-  
 11. json should be the default, so no need to specify it
 
-  * GOOD: ```GET /api/v1.2/deliveryServices/:id```
-  * Not necessary but won't hurt anything: ```GET /api/1.2/deliveryServices/:id.json```
+  * GOOD: ```GET /api/v2/deliveryServices/:id```
+  * Not necessary but won't hurt anything: ```GET /api/v2/deliveryServices/:id.json```
 
-12. Specifying fields would be a nice to have
+12. Specifying fields would be a nice to have but will not be implemented for v2. Will be revisited as needed, or deferred to v3.
 
  * ```GET /api/v1.2/delivery_services/:id?fields=xmlId,displayName```
 
-13. We should discuss what response objects should look like:
+13. Response objects should look like http://tools.ietf.org/html/draft-kelly-json-hal-07, specifically for linked things (type, status, profile, etc, and *self*) Example:
 
-  ```{
-    xmlId: 'steam-dsn',
-    type: 1
-  }```
-
-  OR 
-
-  ```{
-  xmlId: 'steam-dsn',
-  type: {
-  id: 1,
-  name: 'DNS'
+   ```
+{
+  "response": [
+    {
+      "id": 1,
+      "asn": 13367,
+      "lastUpdated": "2012-09-17T15:41:22Z",
+      "_links": {
+        "_self": "/api/2.0/asn/1",
+        "cachegroup": {
+          "id": 29,
+          "_ref": "/api/2.0/cachegroup/29"
+        }
+      }
+    },
+    { .. },
+   ..
+  ],
+  "version": 2,
+  "alerts": [
+    {
+      "level": "success",
+      "text": "108 rows returned."
     }
-  }```
-
-  OR 
-
-  http://tools.ietf.org/html/draft-kelly-json-hal-07 
+  ]
+}
+   ```
   
-14. Booleans should be presented as true|false instead of 0|1
+14. Booleans should be presented as true|false instead of 0|1, and numbers should be numbers, not strings
 
 15. Use swagger for API documentation, testing and validation
+
+16. When updating the entire object should be posted
+
+17 Stats go to ‘api/v2/stats' e.g. '/api/v2/stats/delivery_services'
 
 #### Thoughts on Roles / Permissions 
 
