@@ -9,6 +9,17 @@ The current ```MySQL<->Perl/Mojo<-HTML->jQuery-in-browser``` has a number of dra
 Our proposed solution:
 Change to ```PostgreSQL<->golang<-JSON->Angular.JS```
 
+
+#### Feature Parity 
+Not all features in TO 1.0 are being used... Some can be removed from TO because there are off the shelf tools that do the function better, some can be removed because they never really worked, and we found other ways to get the job done, and some were a bad idea from the beginning. 
+
+| Feature  | 2.0           | Notes                        |
+|-----------|---------------------------|------------------------------|
+| Health->Table View |![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | | 
+| Health->Graph View| ![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)| Move all graphs and dashboards to Grafana, and just link from TO|
+|Health->Server Checks| ![](http://traffic-control-cdn.net/docs/latest/_images/info.png)| Current status is broken, and the backing database schema is very ugly. Need to discuss more.|
+| Health->Daily Summary| ![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)| Move all graphs and dashboards to Grafana, and just link from TO|
+
 #### Thoughts on PostgreSQL and the conversion from MySQL
 So first off, yes... proposal is to move everything from MySQL to PostgreSQL and to not support both databases, but have a migration, and have 1.x use MySQL and 2.x and beyond use PostgreSQL. How is that better just supporting MySQL? The MySQL license is incompatible with ours and PostgreSQL's is not. See https://www.wikivs.com/wiki/MySQL_vs_PostgreSQL for more info. 
 
