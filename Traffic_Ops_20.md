@@ -112,6 +112,46 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 
 15. Use swagger for API documentation, testing and validation
 
+#### Thoughts on Roles / Permissions 
+
+Rethink how roles are implemented. Consider a role a grouping of api endpoints. Ex: Admin role can use all api endpoints, Ops role can use a subset of api endpoints...etc, etc. See how functions are grouped by roles here as an example: https://codex.wordpress.org/Roles_and_Capabilities
+
+#####Roles proposal:
+
+######5 roles
+
+* Super Admin - Can do everything across all delivery services
+* Ops Admin - Can do almost everything across all delivery services
+* Ops Read-only - Can view everything across all delivery services
+* Tenant Admin - Can do everything within the scope of their assigned delivery services
+* Tenant Read-Only - Can view everything within the scope of their assigned delivery services
+
+Note: If you login as LDAP, you'll be assigned the Ops Read-Only role
+
+Note: No "disallowed" role. Instead user.active can be true|false
+
+######Requirements:
+
+* A tenant table
+* A tenant_id FK in the deliveryservices table
+* A User <--> Tenants join table to assign Tenants to users (only necessary for Tenant* roles)
+* Multiple roles for a user is possible. Even having a different role for each tenant is possible. example:
+
+```Cindy | Tenant Admin | Tenant1```
+
+```Cindy | Tenant Read-Only | Tenant2```
+
+######Nice to have:
+ 
+Hierarchy of tenants. example:
+
+* Parent Tenant
+  * Child Tenant1
+  * Child Tenant2
+
+```Cindy | Tenant Admin | Parent Tenant```
+
+^^ this means Cindy is a Tenant Admin of Parent Tenant, Child Tenant1 and Child Tenant2
 
 #### Thoughts on the client (TO UI)
 
@@ -150,18 +190,3 @@ TBD
 #### Open issues / Questions
 * Come up with standard for ingesting and exporting data
   * Example: Import server csv `app/lib/ui/UploadServerCsv.pm`
-
-1. Roles / Permissions 
-
-Rethink how roles are implemented. Consider a role a grouping of api endpoints. Ex: Admin role can use all api endpoints, Ops role can use a subset of api endpoints...etc, etc. See how functions are grouped by roles here as an example: https://codex.wordpress.org/Roles_and_Capabilities
-
-#####Role Thoughts
-Split roles between CDN Operators and CDN Tenants
-
-CDN Tenants - Limit to delivery service based APIs
-* Admin - all privileges including the ability to CRUD user accounts
-* Editor - all privileges except the ability to CRUD user accounts
-* Viewer - ability to view anything, create reports, setup notifications, but can't alter services or purge content
-
-CDN Operators
-* TBD
