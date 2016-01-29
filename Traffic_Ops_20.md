@@ -123,8 +123,11 @@ Rethink how roles are implemented. Consider a role a grouping of api endpoints. 
 * Super Admin - Can do everything across all delivery services
 * Ops Admin - Can do almost everything across all delivery services
 * Ops Read-only - Can view everything across all delivery services
+
+RD:
 * Tenant Admin - Can do everything within the scope of their assigned delivery services
-* Tenant Read-Only - Can view everything within the scope of their assigned delivery services
+* Tenant Ops - Can do everything an Admin can do, but can't create CRUD Tenants or CRUD Users
+* Tenant Read-Only - Can view everything within the scope of their assigned delivery services, can create reports and notifications
 
 Note: If you login as LDAP, you'll be assigned the Ops Read-Only role
 
