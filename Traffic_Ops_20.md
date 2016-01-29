@@ -23,6 +23,14 @@ Not all features in TO 1.0 are being used... Some can be removed from TO because
 |Deliveryservices | ![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | Some details are going to change, but we need CRUD for delivery services
 | DS->Federation | ![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | |
 | | | |
+| Servers | ![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | | 
+| Servers->Upload CSV| ![](http://traffic-control-cdn.net/docs/latest/_images/good.png) || 
+||||
+|Parameters->* |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Parameter table is getting an overhaul. This could be renamed to "Global Settings" |
+||||
+
+
+
 #### Thoughts on PostgreSQL and the conversion from MySQL
 So first off, yes... proposal is to move everything from MySQL to PostgreSQL and to not support both databases, but have a migration, and have 1.x use MySQL and 2.x and beyond use PostgreSQL. How is that better just supporting MySQL? The MySQL license is incompatible with ours and PostgreSQL's is not. See https://www.wikivs.com/wiki/MySQL_vs_PostgreSQL for more info. 
 
