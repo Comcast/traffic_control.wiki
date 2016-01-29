@@ -124,10 +124,9 @@ Rethink how roles are implemented. Consider a role a grouping of api endpoints. 
 * Ops Admin - Can do almost everything across all delivery services
 * Ops Read-only - Can view everything across all delivery services
 
-RD:
-* Tenant Admin - Can do everything within the scope of their assigned delivery services
-* Tenant Ops - Can do everything an Admin can do, but can't create CRUD Tenants or CRUD Users
-* Tenant Read-Only - Can view everything within the scope of their assigned delivery services, can create reports and notifications
+* Tenant Admin - Can do everything within the scope of their assigned delivery services (ryan)
+* Tenant Ops - Can do everything an Admin can do, but can't CRUD Sub-Tenants or Users (ryan)
+* Tenant Read-Only - Can view everything within the scope of their assigned delivery services, can create reports and notifications (ryan)
 
 Note: If you login as LDAP, you'll be assigned the Ops Read-Only role
 
@@ -144,6 +143,9 @@ Note: No "disallowed" role. Instead user.active can be true|false
 
 ```Cindy | Tenant Read-Only | Tenant2```
 
+*(ryan) a flexible, expandable tenant structure is critical to our customer base.  I have articulated a very simple but highly flexible set of requirements here: [Tenant Hierarchy and Role Assignment](https://docs.google.com/document/d/1kPw45vcqJfR3b_xmXMUxy9ibhWvuBJhZ7xWoi3JlC6E/edit?usp=sharing)
+
+
 ######Nice to have:
  
 Hierarchy of tenants. example:
@@ -155,6 +157,9 @@ Hierarchy of tenants. example:
 ```Cindy | Tenant Admin | Parent Tenant```
 
 ^^ this means Cindy is a Tenant Admin of Parent Tenant, Child Tenant1 and Child Tenant2
+
+
+
 
 #### Thoughts on the client (TO UI)
 
