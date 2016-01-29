@@ -118,7 +118,7 @@ Rethink how roles are implemented. Consider a role a grouping of api endpoints. 
 
 #####Roles proposal:
 
-######5 roles
+######6 roles
 
 * Super Admin - Can do everything across all delivery services
 * Ops Admin - Can do almost everything across all delivery services
@@ -143,7 +143,7 @@ Note: No "disallowed" role. Instead user.active can be true|false
 
 ```Cindy | Tenant Read-Only | Tenant2```
 
-*(ryan) a flexible, expandable tenant structure is critical to our customer base.  I have articulated a very simple but highly flexible set of requirements here: [Tenant Hierarchy and Role Assignment](https://docs.google.com/document/d/1kPw45vcqJfR3b_xmXMUxy9ibhWvuBJhZ7xWoi3JlC6E/edit?usp=sharing)
+* Ryan's requirements [Tenant Hierarchy and Role Assignment](https://docs.google.com/document/d/1kPw45vcqJfR3b_xmXMUxy9ibhWvuBJhZ7xWoi3JlC6E/edit?usp=sharing)
 
 
 ######Nice to have:
