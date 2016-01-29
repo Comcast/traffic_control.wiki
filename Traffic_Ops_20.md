@@ -26,7 +26,7 @@ Not all features in TO 1.0 are being used... Some can be removed from TO because
 | Servers | ![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | | 
 | Servers->Upload CSV| ![](http://traffic-control-cdn.net/docs/latest/_images/good.png) || 
 ||||
-|Parameters->* |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Parameter table is getting an overhaul. This could be renamed to "Global Settings" |
+|Parameters->* |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Parameter table is getting an overhaul. |
 ||||
 | Generate ISO |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Need to discuss more. Is this really used? Aren't there smarter ways to achieve this? | 
 | Queue Updates |  ![](http://traffic-control-cdn.net/docs/latest/_images/info.png) | Config state machine will make this obsolete? | 
