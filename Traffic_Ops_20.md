@@ -49,6 +49,9 @@ So first off, yes... proposal is to move everything from MySQL to PostgreSQL and
 We will create a "migration" script that takes the data from MySQL in 1.x and enters it into a 2.x PostgreSQL database with the 2.0 (cleaned up) schema, so the migration strategy is a hard cut-over. 
 
 
+#### High availability
+TO 2.0 *SHALL* support high availability as a core feature, not as an afterthought or bolt-on. Implementation details TBD.
+
 #### Thoughts on golang and "frameworks"
 Since we are building an API on the server side and not serving up generated HTML, we can stick to the Go stdlib ```net/http``` package with simple ```http.Handler```'s called from ```http.ListenAndServeTLS()```. The most "frameworky" would be importing something like ```gorilla-mux``` but Go really shies away from frameworks in general.
 
