@@ -1,1 +1,0 @@
-The Integration tests that come with Traffic Ops serve 2 goals: 1) testing of Traffic Ops, and 2) create an example CDN for new users that shows off all the features that Traffic Control supports. The tests have fallen behind the feature curve a little bit. 
