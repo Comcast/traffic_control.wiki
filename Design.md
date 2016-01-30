@@ -10,4 +10,3 @@ Design discussions go here.
 
 [Traffic Ops 1.3 Database Schema](Traffic Ops 1.3 Database Schema)
 
-[Traffic Control 2.0 schema](Traffic Control 2.0 schema)
