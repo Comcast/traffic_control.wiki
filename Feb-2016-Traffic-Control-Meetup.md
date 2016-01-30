@@ -1,4 +1,4 @@
-Date: February 2 and 3, at the  Comcast offices in Denver's Lodo (1401 Wynkoop). 
+Date: February 2 and 3, at the  Comcast offices in Denver's Lodo: 1401 Wynkoop, (3rd floor, Big Lebowski conference room), Denver, CO, 80202
 
 Agenda: 
 
