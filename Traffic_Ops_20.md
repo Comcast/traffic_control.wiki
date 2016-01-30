@@ -35,7 +35,7 @@ Not all features in TO 1.0 are being used... Some can be removed from TO because
 | Invalidate Content  |![](http://traffic-control-cdn.net/docs/latest/_images/good.png) ||
 |Manage DNSSEC Keys |![](http://traffic-control-cdn.net/docs/latest/_images/good.png) ||
 ||||
-| Misc->* ![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | With the below exceptions|
+| Misc->* |![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | With the below exceptions|
 | Misc->Hardware| ![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)| Too Dell specific, and too messy. Not part of core TO functionality|
 | Misc->ASNs| ![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)|Need a way to do this that other people can understand|
 | Misc->Data Types| ![](http://traffic-control-cdn.net/docs/latest/_images/info.png)| Reviewing type table usage|
