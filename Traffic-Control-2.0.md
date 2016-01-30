@@ -1,10 +1,1 @@
-# Overall goals
-* Better maintainable code
-* Order of  magnitude step in scale
-* Support for 2016 protocols / specs
-* Open Source logging / analytics
-* Simpler [Smarter] Operations
-* Continuous integration / testing / deployment
-* First Screen ready
-* All components “cloud ready”
-* Better security
+See [Overview Presentation](https://docs.google.com/presentation/d/1oJMHWdJX3cklr9xNl1N6vpAnhkO8pCHBbtgJJULEpZc/edit?usp=sharing) for an introduction to Traffic Control 2.0
