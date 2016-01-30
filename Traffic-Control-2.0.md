@@ -4,4 +4,7 @@ Links to Traffic Control 2.0 pages and resources:
 * Traffic Ops
   * [Overall Design Decisions / Discussions](Traffic_Ops_20)
   * [Database Design Decisions / Discussions](Traffic Ops v2 DB Schema)
-  * [Misc notes from Fight Club meetings](Traffic Ops v2 Planning) 
+  * [Misc notes from Fight Club meetings](Traffic Ops v2 Planning)
+* Traffic Router
+* Traffic Monitor
+* [Traffic Stats](Traffic Stats 2.0)
