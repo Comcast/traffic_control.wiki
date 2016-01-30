@@ -1,4 +1,7 @@
 Links to Traffic Control 2.0 pages and resources:
 
 * [Overview Presentation](https://docs.google.com/presentation/d/1oJMHWdJX3cklr9xNl1N6vpAnhkO8pCHBbtgJJULEpZc/edit?usp=sharing)
-* [Traffic Ops 2.0 discussions and design decisions](Traffic_Ops_20)
+* Traffic Ops
+  * [Overall Design Decisions / Discussions](Traffic_Ops_20)
+  * [Database Design Decisions / Discussions](Traffic Ops v2 DB Schema)
+  * [Misc notes from Fight Club meetings](Traffic Ops v2 Planning) 
