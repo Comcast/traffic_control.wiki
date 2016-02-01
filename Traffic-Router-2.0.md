@@ -1,4 +1,4 @@
-## Overview
+# Overview
 Version 2.0 of Traffic Router will focus on improving scalability, localization, and security. 
 
 * Enable localization for more DNS request types
