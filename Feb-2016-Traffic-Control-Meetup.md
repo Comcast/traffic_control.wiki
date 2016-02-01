@@ -9,7 +9,7 @@ Agenda:
 |Tue 10:00   | Open / Coffee and 2.0 discussion | |
 |Tue 11:00   | 2.0 Traffic Operations and APIs| [Dewayne Richardson](https://github.com/dewrich) / [Jan van Doorn](https://github.com/knutsel)|
 | Tue 11:30  | Open / Lunch and TO 2.0 discussion || 
-| Tue 1:00 | 1.3 / 2.0 Traffic Stats | [David Neuman](https://github.com/dneuman64)|
+| Tue 1:00 | 1.4 / 2.0 Traffic Stats | [David Neuman](https://github.com/dneuman64)|
 | Tue 1:30 | Open / Traffic Stats discussion | |
 | Tue 2:30 | 1.3 Traffic Router DNSSEC | [Jeff Elsloo](https://github.com/elsloo)|
 | Tue 3:00 | Open / Hacking time ||
