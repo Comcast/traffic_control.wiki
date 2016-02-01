@@ -1,3 +1,7 @@
+## Software Prerequisites
+* gpg - https://www.gnupg.org/
+* s3cmd - http://s3tools.org/s3cmd
+
 ## Pre-Release
 
 Informally announce branch timeline on the public Slack ```traffic-control-cdn#dev``` channel
