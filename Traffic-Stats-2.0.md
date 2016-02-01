@@ -1,6 +1,12 @@
 ###Initial Ideas for Traffic Stats 2.0.  
 _This list is considered a work in progress; feel free to add to it._
 
+**All IPv6**
+- Use IPv6 for all communication; overall design goal of TC 2.0
+
+**Better HTTPS support**
+- Remove the need for httpd proxy
+
 **Generic Input interface.**
 - Provide a way for other programs to write data to InfluxDb via Traffic Stats
 
