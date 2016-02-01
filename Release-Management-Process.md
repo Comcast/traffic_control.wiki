@@ -1,6 +1,7 @@
 ## Software Prerequisites
 * gpg - https://www.gnupg.org/
 * s3cmd - http://s3tools.org/s3cmd
+* Perl 5.18.x - https://www.perl.org/
 
 ## Pre-Release
 
