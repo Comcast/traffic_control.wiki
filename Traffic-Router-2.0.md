@@ -1,5 +1,5 @@
 # Overview
-Version 2.0 of Traffic Router will focus on improving scalability, localization, and security. 
+Version 2.0 of Traffic Router will focus on improving scalability, localization, and security. Proposed enhancements/changes include but are not limited to:
 
 * Enable localization for more DNS request types
   * Ensure resolvers to use the closest Traffic Router
