@@ -43,25 +43,27 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
  From:  **Post on behalf of traffic_control-discuss**  
  Check box: **'Display at the Top'**  
 
-7. If vote fails go to Step 3
+9. If vote fails go to Step 3
 
-8. Make packages (Jenkins)
+10. Make packages (Jenkins)
 
-9. Tag release  
+11. Upload rpms (Neuman)
+
+12. Tag release  
   ```$ git tag -s -u 774ACED1 -m "Release 1.1.0" RELEASE-1.1.0```  
   ```$ git tag --verify RELEASE-1.1.0```  
   ```$ git push --follow-tags official 1.1.x```
 
-10. Close milestone
+13. Close milestone
 
-11. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
+14. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
 
-12. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
+15. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
 ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
 
-13. Update website with packages and readme (Neuman)
+16. Update website with packages and readme (Neuman)
 
-14. Update docs (Neuman)
+17. Update docs (Neuman)
 
-15. Send announce email  
+18. Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 8. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
