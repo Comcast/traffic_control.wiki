@@ -4,7 +4,7 @@ Version 2.0 of Traffic Monitor will focus on improving scalability and monitorin
 * Hierarchical and/or cache group based monitoring
 * Extend health protocol to support monitoring Traffic Routers
   * Ideally this would be generic such that any Traffic Control component can be monitored by Traffic Monitor
-* Get rid of wicket UI
+* Get rid of Wicket UI
   * Angular or do we even need it?
 * Auto-discovery of peers/targets
 * Expose more internal statistics
