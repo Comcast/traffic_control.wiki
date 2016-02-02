@@ -30,3 +30,8 @@ _This list is considered a work in progress; feel free to add to it._
 
 **Explore Influx TICK stack**
 - See what other pieces we want to integrate
+
+
+config servers in config file, then TO
+try multiple traffic monitors
+fancy connect string. (all servers in cluster).
