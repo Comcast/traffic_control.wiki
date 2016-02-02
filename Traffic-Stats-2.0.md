@@ -32,7 +32,10 @@ _This list is considered a work in progress; feel free to add to it._
 - See what other pieces we want to integrate
 
 
-*config servers in config file, then TO
-*try multiple traffic monitors
-*fancy connect string. (all servers in cluster).
-*remove seelog.xml
+config servers in config file, then TO
+
+try multiple traffic monitors
+
+fancy connect string. (all servers in cluster).
+
+remove seelog.xml
