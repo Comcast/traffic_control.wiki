@@ -35,3 +35,4 @@ _This list is considered a work in progress; feel free to add to it._
 config servers in config file, then TO
 try multiple traffic monitors
 fancy connect string. (all servers in cluster).
+remove seelog.xml
