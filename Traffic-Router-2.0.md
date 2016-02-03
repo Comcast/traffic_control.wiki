@@ -15,3 +15,4 @@ Version 2.0 of Traffic Router will focus on improving scalability, localization,
   * Implementation should be secured such that no rogue clients could influence routing
 * Add support for HTTPS
 * Remove dependency on jdnssec library
+* Generate and append query parameter for url signature when issuing the 302 for a signed delivery service?
