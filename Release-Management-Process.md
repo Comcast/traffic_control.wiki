@@ -45,7 +45,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 8. Take Vote (typically **one week** depending on holidays, etc)  
 If you are an "admin" on the public Traffic Control Google Group go to this link then select the following options:
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I  
- From:  **Post on behalf of traffic_control-discuss**  
+ From(By):  **Post on behalf of traffic_control-discuss**  
  Check box: **'Display at the Top'**  
 
 9. If vote fails go to Step 3
