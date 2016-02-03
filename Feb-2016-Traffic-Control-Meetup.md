@@ -4,6 +4,7 @@ Agenda:
 
 | Day/Time | Subject                   | Presenter / Discussion lead  |
 |-----------|---------------------------|------------------------------|
+| **Tue**   |                           |                              |
 |Tue 9:00   | Welcome, Intro, Logistics | [Jan van Doorn](https://github.com/knutsel) |
 |Tue 9:30 | 2.0 Traffic Control Goals | [Jan van Doorn](https://github.com/knutsel) |
 |Tue 10:00   | Open / Coffee and 2.0 discussion | |
@@ -16,6 +17,7 @@ Agenda:
 | Tue 4:30 | Concurrent Status | Larry Gee |
 | Tue 5:30 | Dinner - details TBD ||
 ||||
+| **Wed**  |                          |                              |
 | Wed 9:00 | CDN description "schema" | [Jan van Doorn](https://github.com/knutsel)|
 | Wed 9:30 | Open / Things we come up with on Tue ||
 | Wed 10:30 | 2.0 Traffic Monitor & Traffic Router | [Jeff Elsloo](https://github.com/elsloo)|
