@@ -3,8 +3,10 @@
 * s3cmd - http://s3tools.org/s3cmd
 * sha1sum - Mac users (md5sha1sum) http://mac.freecode.com/projects/md5sha1sum 
   Homebrew: ```brew install md5sha1sum```  
+
 * Sphinx (for documentation building)  http://www.sphinx-doc.org   
   Homebrew: ```brew install sphinx-build```  
+
 * Perl 5.18.x - https://www.perl.org/
 
 ## Pre-Release
