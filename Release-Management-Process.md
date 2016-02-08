@@ -1,6 +1,7 @@
 ## Software Prerequisites
 * gpg - https://www.gnupg.org/
 * s3cmd - http://s3tools.org/s3cmd
+* sha1sum - Mac users (md5sha1sum) http://mac.freecode.com/projects/md5sha1sum (or ```brew install md5sha1sum``` for Homebrew users)
 * Perl 5.18.x - https://www.perl.org/
 
 ## Pre-Release
