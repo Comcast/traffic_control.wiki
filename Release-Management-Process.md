@@ -33,7 +33,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 
 3. A prompt will show you the results of what is about to be applied:
 
-```NEW Release Summary 
+```  NEW Release Summary 
     Git Repo       : git@github.com:Comcast/traffic_control.git 
     Version        : 1.1.0 
     Branch         : 1.1.x 
