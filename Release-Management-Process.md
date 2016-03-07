@@ -55,7 +55,7 @@ Git Hash       : 2876438
 Continue with creating the RELEASE? (Y/N):
 ```
 
-6. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
+3. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
 7. Tag the Release Candidate  
  Example:   
