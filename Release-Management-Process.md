@@ -75,7 +75,9 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
  Check box: **'Display at the Top'**  
 
 5) Upload rpms (Neuman)  
+
 6) Make Packages (Jenkins)  
+
 7) If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
 
 8) Tag release  
