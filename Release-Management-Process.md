@@ -27,9 +27,16 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 1. Clone the traffic_control repo:  
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
-2. Run the misc/release.pl  
+2. Run the misc/release.pl
  ```$ cd traffic_control```  
  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
+
+ -- this script will automate the following high level steps
+    * Checkout a the repo to /tmp/traffic_control
+    * Create a new release branch, or use an existing branch for managing the release (ie: 1.1.x)
+    * Tag the release with the release-no option given (ie: RELEASE-1.1.0-RC1)
+    * Update the VERSION file according to the parameters given and commit it
+    * Push the new release (or tag the existing) upstream to the public repo
 
 NEW Release Prompt:
 
