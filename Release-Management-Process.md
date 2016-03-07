@@ -25,9 +25,10 @@ Once the community all votes "+1" on the RC, then a "Release" tag+build of the s
 Follow these steps by substituting your version information with the 1.1.x or 1.1.0 steps below to build a release:  
 
 1) Clone the traffic_control repo:  
+
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
-2) Run the misc/release.pl
+2) Run misc/release.pl script for releasing Traffic Control
 
  ```$ cd traffic_control```  
  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
