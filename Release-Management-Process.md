@@ -1,7 +1,7 @@
 ## Software Prerequisites
 * gpg - https://www.gnupg.org/
 * s3cmd - http://s3tools.org/s3cmd
-* sha1sum - Mac users (md5sha1sum) http://mac.freecode.com/projects/md5sha1sum 
+* sha1sum - Mac users (md5sha1sum) http://mac.freecode.com/projects/md5sha1sum    
   (Mac users) Homebrew: ```brew install md5sha1sum```  
 
 * Sphinx (for documentation building)  http://www.sphinx-doc.org   
