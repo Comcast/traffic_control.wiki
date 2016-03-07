@@ -27,19 +27,21 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 1. Clone the traffic_control repo:  
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
+2. Run the misc/release.pl  
+ ```$ cd traffic_control```  
+ ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
 
-2. Add "official" git remote to help with the following "git push" cycles  
- ```$ git remote add official git@github.com:Comcast/traffic_control.git```  
- ```(one time step to setup **master** as a separate remote origin)```
+3. A prompt will show you the results of what is about to be applied:
 
-3. Update **traffic_control/VERSION** in **master** to refer to the **NEXT** version.
+```NEW Release Summary
+Git Repo       : git@github.com:Comcast/traffic_control.git
+Version        : 1.1.0
+Branch         : 1.1.x
+Tag            : RELEASE-1.1.0-RC1
+Git Short Hash : 8eef5e5
+Next Version   : 1.2.0
+Continue with creating the RELEASE? (Y/N):```
 
-4. Push the new VERSION file to the master branch  
-   ```$ git push official master```  
-
-5. Change dir into your "traffic_control" directory and create new branch based upon Major.Minor.x where 1.1.x is the next major for all minor releases  
-   ```$ git checkout -b 1.1.x```  
-   ```$ git push --follow-tags official 1.1.x```  
 
 6. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
