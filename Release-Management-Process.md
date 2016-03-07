@@ -28,6 +28,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
 2) Run the misc/release.pl
+
  ```$ cd traffic_control```  
  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
 
