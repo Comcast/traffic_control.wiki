@@ -31,7 +31,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
  ```$ cd traffic_control```  
  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
 
-3. A prompt will show you the results of what is about to be applied:
+A prompt will show you the results of what is about to be applied for a NEW Release:
 
 ```
 NEW Release Summary 
@@ -44,6 +44,16 @@ Next Version   : 1.2.0
 Continue with creating the RELEASE? (Y/N):
 ```  
 
+A prompt will show you the results of what is about to be applied for a Release Candidate on an EXISTING release:
+```
+Release CANDIDATE Summary
+Git Repo       : git@github.com:Comcast/traffic_control.git
+Version        : 1.1.0
+Branch         : 1.1.x
+Next Tag       : RELEASE-1.1.0-RC2
+Git Hash       : 2876438
+Continue with creating the RELEASE? (Y/N):
+```
 
 6. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
