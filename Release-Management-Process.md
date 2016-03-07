@@ -64,8 +64,7 @@ Continue with creating the RELEASE? (Y/N):
     * Update the VERSION file according to the parameters given and commit it
     * Push the new release (or tag the existing) upstream to the public repo
 
-
-3. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
+4. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
 4. Take Vote (typically **one week** depending on holidays, etc)  
 If you are an "admin" on the public Traffic Control Google Group go to this link then select the following options:
