@@ -95,4 +95,4 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 13) Update docs (Neuman)
 
 14) Send announce email  
-     If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 8. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
+     If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
