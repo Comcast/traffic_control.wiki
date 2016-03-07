@@ -24,10 +24,10 @@ Once the community all votes "+1" on the RC, then a "Release" tag+build of the s
 ## Release Management Steps
 Follow these steps by substituting your version information with the 1.1.x or 1.1.0 steps below to build a release:  
 
-1. Clone the traffic_control repo:  
+1) Clone the traffic_control repo:  
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
-2. Run the misc/release.pl
+2) Run the misc/release.pl
  ```$ cd traffic_control```  
  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
 
@@ -64,33 +64,33 @@ Continue with creating the RELEASE? (Y/N):
     * Update the VERSION file according to the parameters given and commit it
     * Push the new release (or tag the existing) upstream to the public repo
 
-4) Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
+3) Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
-4. Take Vote (typically **one week** depending on holidays, etc)  
+4) Take Vote (typically **one week** depending on holidays, etc)  
 If you are an "admin" on the public Traffic Control Google Group go to this link then select the following options:
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I  
  From(By):  **Post on behalf of traffic_control-discuss**  
  Check box: **'Display at the Top'**  
 
-5. Upload rpms (Neuman)
-6. Make Packages (Jenkins)
-7. If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)
+5) Upload rpms (Neuman)
+6) Make Packages (Jenkins)
+7) If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)
 
-8. Tag release  
+8) Tag release  
   ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0 cut```  
 
   By naming the release WITHOUT 'RC' the release.pl will recognize this is an offical release and execute similar steps to build the release
 
-9. Close milestone
+9) Close milestone
 
-10. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
+10) Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
 
-11. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
+11) Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
 ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
 
-12. Update website with packages and readme (Neuman)
+12) Update website with packages and readme (Neuman)
 
-13. Update docs (Neuman)
+13) Update docs (Neuman)
 
-14. Send announce email  
+14) Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 8. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
