@@ -31,7 +31,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
  ```$ cd traffic_control```  
  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
 
-This script will automate the following high level steps:
+   This script will automate the following high level steps:
     * Checkout a the repo to /tmp/traffic_control
     * Create a new release branch, or use an existing branch for managing the release (ie: 1.1.x)
     * Tag the release with the release-no option given (ie: RELEASE-1.1.0-RC1)
