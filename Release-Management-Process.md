@@ -31,7 +31,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
  ```$ cd traffic_control```  
  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
 
-A prompt will show you the results of what is about to be applied for a NEW Release:
+NEW Release Prompt:
 
 ```
 NEW Release Summary 
@@ -44,7 +44,7 @@ Next Version   : 1.2.0
 Continue with creating the RELEASE? (Y/N):
 ```  
 
-A prompt will show you the results of what is about to be applied for a Release Candidate on an EXISTING release:
+RELEASE CANDIDATE Release Prompt:
 ```
 Release CANDIDATE Summary
 Git Repo       : git@github.com:Comcast/traffic_control.git
