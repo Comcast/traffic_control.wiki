@@ -34,13 +34,13 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 3. A prompt will show you the results of what is about to be applied:
 
 ```NEW Release Summary 
-Git Repo       : git@github.com:Comcast/traffic_control.git 
-Version        : 1.1.0 
-Branch         : 1.1.x 
-Tag            : RELEASE-1.1.0-RC1 
-Git Short Hash : 8eef5e5 
-Next Version   : 1.2.0 
-Continue with creating the RELEASE? (Y/N):```
+    Git Repo       : git@github.com:Comcast/traffic_control.git 
+    Version        : 1.1.0 
+    Branch         : 1.1.x 
+    Tag            : RELEASE-1.1.0-RC1 
+    Git Short Hash : 8eef5e5 
+    Next Version   : 1.2.0 
+    Continue with creating the RELEASE? (Y/N):```
 
 
 6. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
