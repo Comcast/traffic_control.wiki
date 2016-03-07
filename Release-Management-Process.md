@@ -56,7 +56,8 @@ Git Hash       : 2876438
 Continue with creating the RELEASE? (Y/N):
 ```
 
-   This script will automate the following high level steps:
+    This script will automate the following high level steps:
+
     * Checkout a the repo to /tmp/traffic_control
     * Create a new release branch, or use an existing branch for managing the release (ie: 1.1.x)
     * Tag the release with the release-no option given (ie: RELEASE-1.1.0-RC1)
