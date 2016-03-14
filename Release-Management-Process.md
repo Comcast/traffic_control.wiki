@@ -136,12 +136,17 @@ Build finished. The HTML pages are in build/html.
 14) Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
 ```$ s3cmd sync s3://traffic-control-cdn.net/docs .```  
 
-   Copy release doc into BOTH 1.1.0 and "latest"  
-```cp -r docs/1.1.0/traffic_control/docs/build/html /tmp/official/docs/1.1.0```   
-```cp -r 1.1.0 latest```   
-```cd /tmp/official```   
-```s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```   
-```s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```   
+   Copy release doc into BOTH "1.1.0" and "latest"  
+```$ cd docs/build ```   
+
+```mkdir -p docs/1.1.0```
+```cp -r html/* docs/1.1.0```
+
+```mkdir -p docs/latest```
+```cp -r html/* docs/latest```
+
+```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```   
+```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```   
 
 15) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag
   
