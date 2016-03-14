@@ -94,7 +94,42 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 12) Update website with packages and readme (Neuman)
 
-13) Update docs (Neuman)
+13) Update Documentation
+```$ cd traffic_control/docs```  
+```$ git checkout 1.4.x```  
+```$ make html```  
+
+Example Output:
+```
+1.4.x ᐅ make html
+sphinx-build -b html -d build/doctrees -D latex_paper_size=letter  source build/html
+Running Sphinx v1.3.5
+loading pickled environment... done
+building [mo]: targets for 0 po files that are out of date
+building [html]: targets for 5 source files that are out of date
+updating environment: 0 added, 5 changed, 0 removed
+reading sources... [100%] faq/general
+/Users/dricha209/projects/github.com/traffic_control/docs/source/admin/traffic_stats.rst:230: WARNING: Bullet list ends without a blank line; unexpected unindent.
+/Users/dricha209/projects/github.com/traffic_control/docs/source/admin/traffic_stats.rst:233: WARNING: Definition list ends without a blank line; unexpected unindent.
+/Users/dricha209/projects/github.com/traffic_control/docs/source/development/traffic_ops_api/v12/user.rst:405: WARNING: Block quote ends without a blank line; unexpected unindent.
+/Users/dricha209/projects/github.com/traffic_control/docs/source/faq/general.rst:42: ERROR: Unknown target name: "license file<https://github.com/comcast/traffic_control/blob/master/license>".
+looking for now-outdated files... none found
+pickling environment... done
+checking consistency... done
+preparing documents... done
+writing outdated... [100%] index
+generating indices... genindex
+writing additional pages... search
+copying images... [100%] development/../../../traffic_ops/app/public/images/good.png
+copying static files... done
+copying extra files... done
+dumping search index in English (code: en) ... done
+dumping object inventory... done
+build succeeded, 4 warnings.
+
+Build finished. The HTML pages are in build/html.
+
+```
 
 14) Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
