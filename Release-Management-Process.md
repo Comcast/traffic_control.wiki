@@ -94,7 +94,7 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 12) Update website with packages and readme (Neuman)
 
-13) Update Documentation
+13) Update Documentation  
 ```$ cd traffic_control/docs```  
 ```$ git checkout 1.4.x```  
 ```$ make html```  
@@ -130,6 +130,17 @@ build succeeded, 4 warnings.
 Build finished. The HTML pages are in build/html.
 
 ```
+14) Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
+```$ s3cmd sync s3://traffic-control-cdn.net/docs .```  
 
-14) Send announce email  
+   Copy release doc into BOTH 1.1.0 and "latest"  
+```cp -r docs/1.1.0/traffic_control/docs/build/html /tmp/official/docs/1.1.0```   
+```cp -r 1.1.0 latest```   
+```cd /tmp/official```   
+```s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```   
+```s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```   
+
+15) Upload the release artifacts (goto step 6) and use 'RELEASE-1.1.0' as the branch/tag
+  
+16) Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
