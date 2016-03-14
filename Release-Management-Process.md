@@ -139,16 +139,16 @@ Build finished. The HTML pages are in build/html.
    Copy release doc into BOTH "1.1.0" and "latest"  
 ```$ cd docs/build ```   
 
-```mkdir -p docs/1.1.0```
-```cp -r html/* docs/1.1.0```
+```mkdir -p docs/1.1.0```  
+```cp -r html/* docs/1.1.0```  
 
-```mkdir -p docs/latest```
-```cp -r html/* docs/latest```
+```mkdir -p docs/latest```  
+```cp -r html/* docs/latest```  
 
-```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```   
+```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```  
 ```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```   
 
-15) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag
+15) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
   
 16) Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
