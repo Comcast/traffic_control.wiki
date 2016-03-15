@@ -153,6 +153,12 @@ Build finished. The HTML pages are in build/html.
 ```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```   
 
 15) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
+
+16) Prepare documentation for next release by modifying the "release" config for 1.2-dev
+```git checkout master```
+
+16b) Modify 'traffic_control/docs/sourc/conf.py' to be the following:
+```release = '1.5-dev'```
   
-16) Send announce email  
+18) Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
