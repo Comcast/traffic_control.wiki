@@ -99,7 +99,11 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 
 13) Update Documentation  
 ```$ cd traffic_control/docs```  
-```$ git checkout 1.4.x```  
+```$ git checkout 1.1.x```  
+
+13b) Edit source/conf.py "release" version before doc is generated
+release = '1.1v'
+
 ```$ make html```  
 
 Example Output:
