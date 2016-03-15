@@ -95,13 +95,11 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
 11) Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
 ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
 
-12) Update website with packages and readme (Neuman)
-
-13) Update Documentation  
+12) Update 'traffic-control-cdn.net' documentation  
 ```$ cd traffic_control/docs```  
 ```$ git checkout 1.1.x```  
 
-13b) Edit source/conf.py "release" version before doc is generated
+12b) Edit source/conf.py "release" version before doc is generated  
 release = '1.1v'
 
 ```$ make html```  
@@ -137,7 +135,7 @@ build succeeded, 4 warnings.
 Build finished. The HTML pages are in build/html.
 
 ```
-14) Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
+13) Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
 ```$ s3cmd sync s3://traffic-control-cdn.net/docs .```  
 
    Copy release doc into BOTH "1.1.0" and "latest"  
@@ -152,13 +150,13 @@ Build finished. The HTML pages are in build/html.
 ```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```  
 ```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```   
 
-15) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
+14) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
 
-16) Prepare documentation for next release by modifying the "release" config for 1.2-dev
-```git checkout master```
+15) Prepare documentation for next release by modifying the "release" config for 1.2-dev  
+```git checkout master```  
 
-16b) Modify 'traffic_control/docs/sourc/conf.py' to be the following:
-```release = '1.5-dev'```
+15b) Modify 'traffic_control/docs/sourc/conf.py' to be the following:  
+```release = '1.5-dev'```  
   
-18) Send announce email  
+16) Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
