@@ -80,6 +80,21 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
   * Click the "Build" button
 
 6) Upload Artifacts 
+```sha1sum traffic_* > SHA1SUMS```
+```gpg -u A285F830 --clearsign SHA1SUMS```
+```
+verify: cat SHA1SUMS
+      : cat SHA1SUMS.asc
+```
+
+Remove the extra githash char from traffic_monitor and traffic_router
+
+Update index.html
+	 
+```cd download/1.4.0/RELEASE-1.1.0-RC0```
+```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC7/```
+```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/downloads/```
+(If the upload looks good do the 'actual' upload by removing --dry-run)
 
 7) If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
 
