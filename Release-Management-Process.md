@@ -92,10 +92,12 @@ verify: cat SHA1SUMS
       : cat SHA1SUMS.asc  
 ```
 
-Remove the extra githash char from traffic_monitor and traffic_router  
+6c) Remove the extra githash char from traffic_monitor and traffic_router  
 
-Update index.html  
-	 
+6d) Update index.html (download from remote traffic-control-cdn.net)  
+```s3cmd --acl-public --dry-run sync s3://traffic-control-cdn.net/downloads/index.html .``` 
+
+6e) Upload the entire directory of artifacts (plus SHA1SUMs)	 
 ```cd download/1.4.0/RELEASE-1.1.0-RC0```  
 ```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC7/```  
 ```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/downloads/```  
