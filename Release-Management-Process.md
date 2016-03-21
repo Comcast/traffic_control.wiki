@@ -80,6 +80,9 @@ https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I
   * Click the "Build" button
 
 6) Upload Artifacts 
+
+6a) copy Jenkins artifacts locally from jenkins:/var/www/releases/official
+6b) Create the SHA1SUMs and sign them
 ```sha1sum traffic_* > SHA1SUMS```  
 ```gpg -u A285F830 --clearsign SHA1SUMS```  
 ```
