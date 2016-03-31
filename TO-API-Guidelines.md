@@ -9,7 +9,7 @@ The HTTP method is used to convey the intent of the API route. Supported HTTP me
 * **POST** (create)
 * **GET** (read)
 * **PUT** (update/replace)
-* **PATCH** (update/modify)
+* **PATCH** (partial update/modify)
 * **DELETE** (delete)
 
 ## Resource path
@@ -22,7 +22,7 @@ The resource path identifies the resource or resources to take action on. Some r
 
 ## Query parameters
 
-Query parameters are commonly used to manipulate a response. This may include filtering, sorting, etc. Examples include:
+Query parameters are commonly used to manipulate an API response. This may include filtering, sorting, etc. Examples include:
 
 * **/api/{version}/foos?status=active** (identifies a collection of active foos)
 * **/api/{version}/foos?orderBy=name&sort=desc** (identifies a collection of foos sorted by name, descending)
@@ -49,7 +49,7 @@ If a resource can only exist in relation to another resource, a nested route may
 
 ## Request Payload
 
-A request payload is the JSON sent to the server via a POST, PUT or PATCH request. GET or DELETE requests normally do not include a request payload. Example:
+A request payload is the JSON sent to the server from the client via a POST, PUT or PATCH request. GET or DELETE requests normally do not include a request payload. Example:
 
 > POST /api/1.2/foos HTTP/1.1  
 > Content-Type: application/json
@@ -58,7 +58,7 @@ A request payload is the JSON sent to the server via a POST, PUT or PATCH reques
 
 ## Response Payload
 
-A response payload is the JSON sent to the client via a POST, GET, PUT, PATCH or DELETE request. Most successful GET requests contain a response node represented as a hash or an array. Examples:
+A response payload is the JSON sent to the client from the server via a POST, GET, PUT, PATCH or DELETE request. Most successful GET requests contain a response node represented as a hash or an array. Examples:
 
 <pre>
 GET /api/1.2/foos/1 HTTP/1.1  
