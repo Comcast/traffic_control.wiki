@@ -1,0 +1,106 @@
+# TO API
+
+The TO API is a collection of API routes designed to help developers manipulate CDN resources programmatically. Each API route consists of an [HTTP method](http://www.restapitutorial.com/lessons/httpmethods.html) and a resource path. When creating API routes, it is important to follow the current conventions represented in the TO codebase to ensure consistency and ease of use for API consumers.
+
+## HTTP Methods
+
+The HTTP method is used to convey the intent of the API route. Supported HTTP methods include:
+
+* **POST** (create)
+* **GET** (read)
+* **PUT** (update/replace)
+* **PATCH** (update/modify)
+* **DELETE** (delete)
+
+## Resource path
+
+The resource path identifies the resource to take action on. Examples of valid resource paths include:
+
+* **/api/{version}/foos** (identifies a collection of foos)
+* **/api/{version}/foos/{id}** (identifies a specific foo by a unique identifier)
+
+## API Route
+
+Together the HTTP method and the resource path form an API route. Examples include:
+
+* **POST /api/{version}/foos** (creates a foo)
+* **GET /api/{version}/foos** (retrieves a collection of foos)
+* **GET /api/{version}/foos/1** (retrieves foo #1)
+* **PUT /api/{version}/foos/1** (updates/replaces foo #1)
+* **PATCH /api/{version}/foos/1** (partially updates/modifies foo #1)
+* **DELETE /api/{version}/foos/1** (deletes foo #1)
+
+If a resource can only exist in relation to another resource, a nested route may be more appropriate:
+
+* **POST /api/{version}/foos/1/bars** (creates a bar for foo #1)
+* **GET /api/{version}/foos/1/bars** (retrieves a collection of bars related to foo #1)
+* **GET /api/{version}/foos/1/bars/1** (retrieves bar #1)
+* **PUT /api/{version}/foos/1/bars/1** (updates/replaces bar #1)
+* **PATCH /api/{version}/foos/1/bars/1** (partially updates/modifies bar #1)
+* **DELETE /api/{version}/foos/1/bars/1** (deletes bar #1)
+
+## Request Payload
+
+A request payload is the JSON sent to the server via a POST, PUT or PATCH request. GET or DELETE requests normally do not include a request payload. Example:
+
+> POST /api/1.2/foos HTTP/1.1  
+> Content-Type: application/json
+> 
+> { "name" : "bob", "age" : 27 }
+
+## Response Payload
+
+A response payload is the JSON sent to the client via a POST, GET, PUT, PATCH or DELETE request. Most successful GET requests contain a response node represented as a hash or an array. Examples:
+
+<pre>
+GET /api/1.2/foos/1 HTTP/1.1  
+Content-Type: application/json
+
+{ 
+  "response" : { 
+    "id" : 1, 
+    "name": "bob", 
+    "age" : 27 
+  } 
+}
+</pre>
+
+<pre>
+GET /api/1.2/foos HTTP/1.1  
+Content-Type: application/json
+
+{ 
+  "response" : [
+     { "id" : 1, "name": "bob", "age" : 27 },
+     { "id" : 2, "name": "sally", "age" : 32 }
+  ]
+}
+</pre>
+
+Most successful POST, PUT, PATCH or DELETE requests contain an alerts node represented as an array of messages. Examples:
+
+<pre>
+PUT /api/1.2/foos/1 HTTP/1.1  
+Content-Type: application/json
+
+{ 
+  "alerts" : [
+     { "level" : "success", "text": "User updated" }
+  ]
+}
+</pre>
+
+<pre>
+PUT /api/1.2/foos/1 HTTP/1.1  
+Content-Type: application/json
+
+{ 
+  "alerts" : [
+     { "level" : "error", "text": "Username field required" },
+     { "level" : "error", "text": "Email field required" }
+  ]
+}
+</pre>
+
+
+
