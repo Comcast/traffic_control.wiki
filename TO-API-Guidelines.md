@@ -119,4 +119,4 @@ API consumers rely on accurate response codes from the API in order to react acc
 * **401 - Unauthorized** (The request authentication failed. The credentials that the client supplied were missing or invalid.)
 * **403 - Forbidden** (The request credentials authenticated, but the requesting user is not authorized to access the given resource or perform the requested action.)
 * **404 - Not Found** (The requested resource does not exist.)
-* **500 - Server Error** (The server failed to fulfill the request.)
+* **500 - Server Error** (The server failed to fulfill the request for any reason not covered with the other status codes.)
