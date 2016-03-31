@@ -102,5 +102,13 @@ Content-Type: application/json
 }
 </pre>
 
+## Response Codes
 
+API consumers rely on accurate response codes from the API in order to react accordingly. The TO API currently employs the following HTTP Status Codes.
 
+* **200 - OK** - (The request has succeeded.)
+* **400 - Bad Request** (The request was invalid. This response code is common when required fields are unspecified, formatted incorrectly, or invalid filters are requested.)
+* **401 - Unauthorized** (The request authentication failed. The credentials that the client supplied were missing or invalid.)
+* **403 - Forbidden** (The request credentials authenticated, but the requesting user is not authorized to access the given resource or perform the requested action.)
+* **404 - Not Found** (The requested resource does not exist.)
+* **500 - Server Error** (The server failed to fulfill the request.)
