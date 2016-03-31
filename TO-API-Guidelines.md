@@ -12,7 +12,7 @@ The HTTP method is used to convey the intent of the API route. Supported HTTP me
 * **PATCH** (partial update/modify)
 * **DELETE** (delete)
 
-## Resource path
+## Resource path / Route parameters
 
 The resource path identifies the resource or resources to take action on. Some resource paths require route parameters to uniquely identify a resource. Route parameters should only be used with values that uniquely identify a resource. Examples of valid resource paths include:
 
