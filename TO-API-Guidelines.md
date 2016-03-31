@@ -14,10 +14,18 @@ The HTTP method is used to convey the intent of the API route. Supported HTTP me
 
 ## Resource path
 
-The resource path identifies the resource to take action on. Examples of valid resource paths include:
+The resource path identifies the resource or resources to take action on. Some resource paths require route parameters to uniquely identify a resource. Route parameters should only be used with values that uniquely identify a resource. Examples of valid resource paths include:
 
 * **/api/{version}/foos** (identifies a collection of foos)
 * **/api/{version}/foos/{id}** (identifies a specific foo by a unique identifier)
+* **/api/{version}/servers/{hostname}** (identifies a specific server by a unique hostname)
+
+## Query parameters
+
+Query parameters are commonly used to manipulate a response. This may include filtering, sorting, etc. Examples include:
+
+* **/api/{version}/foos?status=active** (identifies a collection of active foos)
+* **/api/{version}/foos?orderBy=name&sort=desc** (identifies a collection of foos sorted by name, descending)
 
 ## API Route
 
