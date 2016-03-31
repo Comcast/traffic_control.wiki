@@ -77,7 +77,7 @@ Content-Type: application/json
 }
 </pre>
 
-Most POST, PUT, PATCH or DELETE requests should contain an alerts node represented as an array of messages. Examples:
+Most POST, PUT, PATCH or DELETE requests or unsuccessful GET request should contain an alerts node represented as an array of messages. Examples:
 
 <pre>
 PUT /api/1.2/foos/1 HTTP/1.1  
