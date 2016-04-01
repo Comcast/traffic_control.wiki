@@ -40,12 +40,12 @@ Together the HTTP method and the resource path form an API route. Examples inclu
 
 If a resource can only exist in relation to another resource, a nested route may be more appropriate:
 
-* **POST /api/{version}/foos/1/bars** (creates a bar for foo #1)
-* **GET /api/{version}/foos/1/bars** (retrieves a collection of bars related to foo #1)
-* **GET /api/{version}/foos/1/bars/1** (retrieves bar #1)
-* **PUT /api/{version}/foos/1/bars/1** (updates/replaces bar #1)
-* **PATCH /api/{version}/foos/1/bars/1** (partially updates/modifies bar #1)
-* **DELETE /api/{version}/foos/1/bars/1** (deletes bar #1)
+* **POST /api/{version}/divisions/1/regions** (creates a region for divison #1)
+* **GET /api/{version}/divisions/1/regions** (retrieves a collection of regions related to divison #1)
+* **GET /api/{version}/divisions/1/regions/1** (retrieves region #1)
+* **PUT /api/{version}/divisions/1/regions/1** (updates/replaces region #1)
+* **PATCH /api/{version}/divisions/1/regions/1** (partially updates/modifies region #1)
+* **DELETE /api/{version}/divisions/1/regions/1** (deletes region #1)
 
 ## Request Payload
 
