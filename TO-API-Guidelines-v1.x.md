@@ -127,7 +127,8 @@ API consumers rely on accurate response codes from the API in order to react acc
 
 ## Versioning
 
-TBD
+* If creating a new API route, use the latest version. (at the moment, the latest version of the API is 1.2)
+* If modifying an existing API route, consider the extent of the change and if, significant, create an issue so an API version upgrade can be discussed.
 
 ## Documentation
 
