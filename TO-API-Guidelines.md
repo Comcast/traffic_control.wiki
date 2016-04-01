@@ -120,3 +120,46 @@ API consumers rely on accurate response codes from the API in order to react acc
 * **403 - Forbidden** (The request credentials authenticated, but the requesting user is not authorized to access the given resource or perform the requested action.)
 * **404 - Not Found** (The requested resource does not exist.)
 * **500 - Server Error** (The server failed to fulfill the request for any reason not covered with the other status codes.)
+
+## Roles
+
+* It is important to lock down certain API routes to users with elevated permissions. Consider whether or not your API route needs to be limited to users with the Admin or Operations role. Any attempt to access the API route without these permissions should result in a **403 - Forbidden**
+
+## Versioning
+
+TBD
+
+## Documentation
+
+Without documentation, API consumers won't know how to use the API route. Make sure you write comprehensive documentation for new API routes or update the documentation when changing an API route. Existing API documentation is published [here](http://traffic-control-cdn.net/docs/latest/development/traffic_ops.html#api).
+
+Comprehensive documentation of an API route includes:
+
+* Auth required? yes/no
+* Role(s) required
+* Route parameters (if applicable)
+* Query parameters (if applicable)
+* Request payload properties / example (if applicable)
+* Response payload properties / example (if applicable)
+
+## Other Notes
+
+* Use snakecase in API routes
+* Use the plural form of a resource
+
+> /api/foo_bars
+
+* Use camelcase in the JSON sent between the client and server
+
+<pre>
+GET /api/1.2/foo_bars/1 HTTP/1.1  
+Content-Type: application/json
+
+{ 
+  "response" : { 
+    "id" : 1, 
+    "fullName": "Bob Simpson", 
+    "hairColor" : "brown" 
+  } 
+}
+</pre>
