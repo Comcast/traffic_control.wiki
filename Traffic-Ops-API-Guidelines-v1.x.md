@@ -1,6 +1,6 @@
 ## Overview
 
-The TO API is a collection of API routes designed to help developers manipulate CDN resources programmatically. Each API route consists of an [HTTP method](http://www.restapitutorial.com/lessons/httpmethods.html) and a resource path. When creating API routes, it is important to follow the current conventions represented in the TO codebase to ensure consistency and ease of use for API consumers.
+The Traffic Ops API is a collection of API routes designed to help developers manipulate CDN resources programmatically. Each API route consists of an [HTTP method](http://www.restapitutorial.com/lessons/httpmethods.html) and a resource path. When creating API routes, it is important to follow the current conventions represented in the Traffic Ops codebase to ensure consistency and ease of use for API consumers.
 
 ## HTTP Methods
 
