@@ -40,6 +40,7 @@
   * long_desc - used for actual long description of the DS
   * long_desc1 - notes on who requested the DS. maybe rename to notes?
   * long_desc2 - contains the service name <-- should go away imo. we should already have a field for service name.
+* currently this table has many fields specific to http or dns delivery services. maybe 2 tables is warranted? i.e. Http_deliveryservice and dns_deliveryservice...something to think about.
 
 ## DeliveryService_Server Table
 * currently only contains Edge caches assign to a DS. this is confusing. Either rename it to deliveryservices_edgecaches or include ALL caches assigned to a DS including mids.
