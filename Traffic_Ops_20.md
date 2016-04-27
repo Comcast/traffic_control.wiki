@@ -158,7 +158,7 @@ Current thinking is that we do a one-time gen of code so we have a starting poin
 
 16. When updating the entire object should be posted
 
-17 Stats go to ‘api/v2/stats' e.g. '/api/v2/stats/delivery_services'
+17. How do we namespace "public" vs. "internal" apis? 
 
 #### Thoughts on Roles / Permissions 
 
