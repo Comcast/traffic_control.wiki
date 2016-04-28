@@ -24,25 +24,34 @@ Once the community all votes "+1" on the RC, then a "Release" tag+build of the s
 ## Release Management Steps
 Follow these steps by substituting your version information with the 1.1.x or 1.1.0 steps below to build a release:  
 
-1) Clone the traffic_control repo:  
+1. Clone the traffic_control repo:  
 
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
-2) Update Traffic Ops default profiles
+2. Update Traffic Ops default profiles
 
-  Run `traffic_control/traffic_ops/install/bin/get_parameters.go` script for each Traffic Ops profile type (`traffic_monitor`, `traffic_vault`, `traffic_router`, `global`, `trafficserver_edge`, `trafficserver_mid`, `traffic_stats`). For example, ```go run get_parameters.go -traffic-ops-uri https://tm.example.net -user myuser -password mypass -profile trafficserver_edge -name TrafficServer_Edge -description "TrafficServer Edge profile" | python -m json.tool > ../data/profiles/profile.trafficserver_edge.traffic_ops```
+  Run `traffic_control/traffic_ops/install/bin/get_parameters.go` for each Traffic Ops profile type (`traffic_monitor`, `traffic_vault`, `traffic_router`, `global`, `trafficserver_edge`, `trafficserver_mid`, `traffic_stats`). For example, 
 
-  Compare each profile with the committed version. If you redirected the output of `get_parameters` to the existing profile as in the above example, you can compare with `git diff`, for example, `git diff ../data/profiles/profile.trafficserver_edge.traffic_ops`. Verify new parameters are included, and any organization-specific URLs or data is removed or replaced with examples (for example, replacing `comcast.net` with `example.net`), and commit the updated profiles.
+  ```
+go run get_parameters.go -traffic-ops-uri https://tm.example.net -user myuser -password mypass -profile trafficserver_edge -name TrafficServer_Edge -description "TrafficServer Edge profile" | python -m json.tool > ../data/profiles/profile.trafficserver_edge.traffic_ops
+  ```
 
-3) Run misc/release.pl script for releasing Traffic Control
+  Compare each profile with the committed version. If you redirected the output of `get_parameters` to the existing profile as in the above example, you can compare with `git diff`. For example, 
+  ```
+git diff ../data/profiles/profile.trafficserver_edge.traffic_ops
+``` 
 
- ```$ cd traffic_control```  
- ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
+  Verify new parameters are included, and any organization-specific URLs or data are removed or replaced with examples (for example, replacing `comcast.net` with `example.net`), and commit the updated profiles.
 
+3. Run misc/release.pl script for releasing Traffic Control
 
-NEW Release Prompt:
+ `$ cd traffic_control` 
 
-```
+ `$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut`
+
+ NEW Release Prompt:
+
+ ```
 NEW Release Summary 
 Git Repo       : git@github.com:Comcast/traffic_control.git
 Version        : 1.1.0
@@ -53,8 +62,8 @@ Next Version   : 1.2.0
 Continue with creating the RELEASE? (Y/N):
 ```  
 
-RELEASE CANDIDATE Release Prompt:
-```
+ RELEASE CANDIDATE Release Prompt:
+ ```
 Release CANDIDATE Summary
 Git Repo       : git@github.com:Comcast/traffic_control.git
 Version        : 1.1.0
@@ -72,68 +81,66 @@ Continue with creating the RELEASE? (Y/N):
     * Update the VERSION file according to the parameters given and commit it
     * Push the new release (or tag the existing) upstream to the public repo
 
-4) Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
+4. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
-5) Take Vote (typically **one week** depending on holidays, etc)  
+5. Take Vote (typically **one week** depending on holidays, etc)  
 If you are an "admin" on the public Traffic Control Google Group go to this link then select the following options:
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I  
  From(By):  **Post on behalf of traffic_control-discuss**  
  Check box: **'Display at the Top'**  
 
-6) Make Packages (Jenkins)  
+6. Make Packages (Jenkins)  
   * Goto Jenkins for the 'traffic_control-all' project
   * In the 'TAG_OR_BRANCH' field enter 'RELEASE-1.1.0'
   * Click the "Build" button
 
-6) Upload Artifacts 
+7. Upload Artifacts 
+ 1. Copy Jenkins artifacts locally from jenkins:/var/www/releases/official  
 
-7a) Copy Jenkins artifacts locally from jenkins:/var/www/releases/official  
+ 2. Create the SHA1SUMs and sign them  
+        ```sha1sum traffic_* > SHA1SUMS```  
+        ```gpg -u A285F830 --clearsign SHA1SUMS```  
 
-7b) Create the SHA1SUMs and sign them  
-```sha1sum traffic_* > SHA1SUMS```  
-```gpg -u A285F830 --clearsign SHA1SUMS```  
-
-```
+        ``` 
 verify: cat SHA1SUMS  
       : cat SHA1SUMS.asc  
-```
+        ```
+ 3. Remove the extra githash char from traffic_monitor and traffic_router  
 
-7c) Remove the extra githash char from traffic_monitor and traffic_router  
+ 4. Update index.html (download from remote traffic-control-cdn.net)  
+  ```s3cmd --acl-public --dry-run sync s3://traffic-control-cdn.net/downloads/index.html .``` 
 
-7d) Update index.html (download from remote traffic-control-cdn.net)  
-```s3cmd --acl-public --dry-run sync s3://traffic-control-cdn.net/downloads/index.html .``` 
-
-7e) Upload the entire directory of artifacts (plus SHA1SUMs)	 
-```cd download/1.4.0/RELEASE-1.1.0-RC0```  
-```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC7/```  
-```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/downloads/```  
+ 5. Upload the entire directory of artifacts (plus SHA1SUMs)	 
+  ```cd download/1.4.0/RELEASE-1.1.0-RC0```  
+  ```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC7/```  
+  ```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/downloads/```  
 (If the upload looks good do the 'actual' upload by removing --dry-run)  
 
-8) If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
+8. If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
 
-9) Tag release  
+9. Tag release  
   ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0 cut```  
 
   By naming the release WITHOUT 'RC' the release.pl will recognize this is an offical release and execute similar steps to build the release  
 
-10) Close milestone
+10. Close milestone
 
-11) Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
+11. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
 
-12) Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
+12. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
 ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
 
-13) Update 'traffic-control-cdn.net' documentation  
-```$ cd traffic_control/docs```  
-```$ git checkout 1.1.x```  
+13. Update 'traffic-control-cdn.net' documentation  
+    1. ```$ cd traffic_control/docs```  
+       ```$ git checkout 1.1.x```  
 
-13b) Edit source/conf.py "release" version before doc is generated  
+    2. Edit source/conf.py "release" version before doc is generated  
 release = '1.1v'
 
-```$ make html```  
+      ```$ make html```  
 
-Example Output:
-```
+    Example Output:
+    ```
 1.4.x ᐅ make html
 sphinx-build -b html -d build/doctrees -D latex_paper_size=letter  source build/html
 Running Sphinx v1.3.5
@@ -162,30 +169,29 @@ build succeeded, 4 warnings.
 
 Build finished. The HTML pages are in build/html.
 
-```
-14) Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
+    ```
+14. Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
 
-```$ s3cmd sync s3://traffic-control-cdn.net/docs .```  
+    ```$ s3cmd sync s3://traffic-control-cdn.net/docs .```  
 
    Copy release doc into BOTH "1.1.0" and "latest"  
-```$ cd docs/build ```   
+    ```$ cd docs/build ```   
 
-```mkdir -p docs/1.1.0```  
-```cp -r html/* docs/1.1.0```  
+    ```mkdir -p docs/1.1.0```  
+    ```cp -r html/* docs/1.1.0```  
 
-```mkdir -p docs/latest```  
-```cp -r html/* docs/latest```  
+    ```mkdir -p docs/latest```  
+    ```cp -r html/* docs/latest```  
 
-```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```  
-```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```  
+    ```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```  
+    ```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```  
 
-15) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
+15. Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
 
-16) Prepare documentation for next release by modifying the "release" config for 1.2-dev  
+16. Prepare documentation for next release by modifying the "release" config for 1.2-dev  
 ```git checkout master```  
-
-16b) Modify 'traffic_control/docs/sourc/conf.py' to be the following:  
+    1. Modify 'traffic_control/docs/sourc/conf.py' to be the following:  
 ```release = '1.5-dev'```  
   
-17) Send announce email  
+17. Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
