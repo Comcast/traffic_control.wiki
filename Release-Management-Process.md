@@ -28,7 +28,13 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
 
    ```$ git clone git@github.com:Comcast/traffic_control.git```
 
-2) Run misc/release.pl script for releasing Traffic Control
+2) Update Traffic Ops default profiles
+
+  Run `traffic_control/traffic_ops/install/bin/get_parameters.go` script for each Traffic Ops profile type (`traffic_monitor`, `traffic_vault`, `traffic_router`, `global`, `trafficserver_edge`, `trafficserver_mid`, `traffic_stats`). For example, ```go run get_parameters.go -traffic-ops-uri https://tm.example.net -user myuser -password mypass -profile trafficserver_edge -name TrafficServer_Edge -description "TrafficServer Edge profile" | python -m json.tool > ../data/profiles/profile.trafficserver_edge.traffic_ops```
+
+  Compare each profile with the committed version. If you redirected the output of `get_parameters` to the existing profile as in the above example, you can compare with `git diff`, for example, `git diff ../data/profiles/profile.trafficserver_edge.traffic_ops`. Verify new parameters are included, and any organization-specific URLs or data is removed or replaced with examples (for example, replacing `comcast.net` with `example.net`), and commit the updated profiles.
+
+3) Run misc/release.pl script for releasing Traffic Control
 
  ```$ cd traffic_control```  
  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0-RC1 cut```
@@ -66,24 +72,24 @@ Continue with creating the RELEASE? (Y/N):
     * Update the VERSION file according to the parameters given and commit it
     * Push the new release (or tag the existing) upstream to the public repo
 
-3) Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
+4) Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
-4) Take Vote (typically **one week** depending on holidays, etc)  
+5) Take Vote (typically **one week** depending on holidays, etc)  
 If you are an "admin" on the public Traffic Control Google Group go to this link then select the following options:
 https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I  
  From(By):  **Post on behalf of traffic_control-discuss**  
  Check box: **'Display at the Top'**  
 
-5) Make Packages (Jenkins)  
+6) Make Packages (Jenkins)  
   * Goto Jenkins for the 'traffic_control-all' project
   * In the 'TAG_OR_BRANCH' field enter 'RELEASE-1.1.0'
   * Click the "Build" button
 
 6) Upload Artifacts 
 
-6a) Copy Jenkins artifacts locally from jenkins:/var/www/releases/official  
+7a) Copy Jenkins artifacts locally from jenkins:/var/www/releases/official  
 
-6b) Create the SHA1SUMs and sign them  
+7b) Create the SHA1SUMs and sign them  
 ```sha1sum traffic_* > SHA1SUMS```  
 ```gpg -u A285F830 --clearsign SHA1SUMS```  
 
@@ -92,36 +98,36 @@ verify: cat SHA1SUMS
       : cat SHA1SUMS.asc  
 ```
 
-6c) Remove the extra githash char from traffic_monitor and traffic_router  
+7c) Remove the extra githash char from traffic_monitor and traffic_router  
 
-6d) Update index.html (download from remote traffic-control-cdn.net)  
+7d) Update index.html (download from remote traffic-control-cdn.net)  
 ```s3cmd --acl-public --dry-run sync s3://traffic-control-cdn.net/downloads/index.html .``` 
 
-6e) Upload the entire directory of artifacts (plus SHA1SUMs)	 
+7e) Upload the entire directory of artifacts (plus SHA1SUMs)	 
 ```cd download/1.4.0/RELEASE-1.1.0-RC0```  
 ```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC7/```  
 ```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/downloads/```  
 (If the upload looks good do the 'actual' upload by removing --dry-run)  
 
-7) If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
+8) If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
 
-8) Tag release  
+9) Tag release  
   ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0 cut```  
 
   By naming the release WITHOUT 'RC' the release.pl will recognize this is an offical release and execute similar steps to build the release  
 
-9) Close milestone
+10) Close milestone
 
-10) Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
+11) Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
 
-11) Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
+12) Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
 ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
 
-12) Update 'traffic-control-cdn.net' documentation  
+13) Update 'traffic-control-cdn.net' documentation  
 ```$ cd traffic_control/docs```  
 ```$ git checkout 1.1.x```  
 
-12b) Edit source/conf.py "release" version before doc is generated  
+13b) Edit source/conf.py "release" version before doc is generated  
 release = '1.1v'
 
 ```$ make html```  
@@ -157,7 +163,7 @@ build succeeded, 4 warnings.
 Build finished. The HTML pages are in build/html.
 
 ```
-13) Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
+14) Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
 
 ```$ s3cmd sync s3://traffic-control-cdn.net/docs .```  
 
@@ -173,13 +179,13 @@ Build finished. The HTML pages are in build/html.
 ```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```  
 ```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```  
 
-14) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
+15) Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
 
-15) Prepare documentation for next release by modifying the "release" config for 1.2-dev  
+16) Prepare documentation for next release by modifying the "release" config for 1.2-dev  
 ```git checkout master```  
 
-15b) Modify 'traffic_control/docs/sourc/conf.py' to be the following:  
+16b) Modify 'traffic_control/docs/sourc/conf.py' to be the following:  
 ```release = '1.5-dev'```  
   
-16) Send announce email  
+17) Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
