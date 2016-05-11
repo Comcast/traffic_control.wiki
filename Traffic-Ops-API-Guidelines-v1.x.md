@@ -143,6 +143,14 @@ Comprehensive documentation of an API route includes:
 * Request payload properties / example (if applicable)
 * Response payload properties / example (if applicable)
 
+## Change Log
+
+It is important that any API routes that result in the modification of data (POST, PUT, PATCH, DELETE) creates a change log entry on success. For example:
+
+```
+&log( $self, "Created new user with username: " . $username, "APICHANGE" );
+```
+
 ## Other Notes
 
 * Use snakecase in API routes
