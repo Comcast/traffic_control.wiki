@@ -151,6 +151,10 @@ It is important that any API routes that result in the modification of data (POS
 &log( $self, "Created new user with username: " . $username, "APICHANGE" );
 ```
 
+## Formatting
+
+Please ensure your code is [formatted properly](http://traffic-control-cdn.net/docs/latest/development/traffic_ops.html#perl-formatting-conventions).
+
 ## Other Notes
 
 * Use snakecase in API routes
