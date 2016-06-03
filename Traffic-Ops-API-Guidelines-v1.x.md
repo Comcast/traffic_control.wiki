@@ -25,7 +25,7 @@ The resource path identifies the resource or resources to take action on. Some r
 Query parameters are commonly used to manipulate an API response. This may include filtering, sorting, etc. Query parameters should be camelcase. Examples include:
 
 * **/api/{version}/foos?status=active** (identifies a collection of active foos)
-* **/api/{version}/foos?orderBy=firstName&sort=desc** (identifies a collection of foos sorted by name, descending)
+* **/api/{version}/foos?orderBy=firstName&sort=desc** (identifies a collection of foos sorted by first name, descending)
 
 ## API Route
 
