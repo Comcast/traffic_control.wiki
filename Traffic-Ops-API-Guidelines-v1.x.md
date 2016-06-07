@@ -85,7 +85,23 @@ Content-Type: application/json
 }
 </pre>
 
-Most POST, PUT, PATCH or DELETE requests or unsuccessful GET request should contain an alerts node represented as an array of messages. Message levels include success, info, warning or error. Examples:
+Most POST, PUT, PATCH or DELETE requests or unsuccessful GET request should contain an alerts node represented as an array of messages. Message levels include success, info, warning or error. In addition, a response node may be included. Examples:
+
+<pre>
+POST /api/1.2/foos HTTP/1.1  
+Content-Type: application/json
+
+{ 
+  "response" : { 
+    "id" : 1, 
+    "name": "bob", 
+    "age" : 27 
+  }, 
+  "alerts" : [
+     { "level" : "success", "text": "Foo created" }
+  ]
+}
+</pre>
 
 <pre>
 PUT /api/1.2/foos/1 HTTP/1.1  
@@ -93,7 +109,7 @@ Content-Type: application/json
 
 { 
   "alerts" : [
-     { "level" : "success", "text": "User updated" }
+     { "level" : "success", "text": "Foo updated" }
   ]
 }
 </pre>
