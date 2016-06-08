@@ -173,19 +173,19 @@ Please ensure your code is [formatted properly](http://traffic-control-cdn.net/d
 
 ## Other Notes
 
-* Use snakecase in API routes
-
-> /api/foo_bars
-
 * Use the plural form of a resource
 
 > /api/users
 
-* Use camelcase for query parameters
+* Use snake_case in API routes
+
+> /api/foo_bars
+
+* Use camelCase for query parameters
 
 > /api/users?hairColor=brown
 
-* Use camelcase in the JSON sent between the client and server
+* Use camelCase in the JSON sent between the client and server
 
 <pre>
 GET /api/1.2/foo_bars/1 HTTP/1.1  
