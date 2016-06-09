@@ -126,6 +126,17 @@ Content-Type: application/json
 }
 </pre>
 
+<pre>
+GET /api/1.2/foos/23 HTTP/1.1  
+Content-Type: application/json
+
+{ 
+  "alerts" : [
+     { "level" : "error", "text": "Forbidden. Foo#23 not assigned to user." }
+  ]
+}
+</pre>
+
 ## Response Codes
 
 API consumers rely on accurate response codes from the API in order to react accordingly. The TO API currently employs the following HTTP Status Codes.
