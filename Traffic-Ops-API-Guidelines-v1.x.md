@@ -92,14 +92,14 @@ POST /api/1.2/foos HTTP/1.1
 Content-Type: application/json
 
 { 
+  "alerts" : [
+     { "level" : "success", "text": "Foo created" }
+  ],
   "response" : { 
     "id" : 1, 
     "name": "bob", 
     "age" : 27 
-  }, 
-  "alerts" : [
-     { "level" : "success", "text": "Foo created" }
-  ]
+  }
 }
 </pre>
 
