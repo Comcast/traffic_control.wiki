@@ -11,7 +11,7 @@
 
 ## Pre-Release
 
-Informally announce branch timeline on the public Slack ```traffic-control-cdn#dev``` channel
+Roughly two weeks prior to a planned release, announce the release timeline in the the public Slack ```traffic-control-cdn#dev``` channel as well as the [traffic_control-discuss Google group.](https://groups.google.com/forum/#!forum/traffic_control-discuss)
 
 ## Release Process Overview
 
