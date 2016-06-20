@@ -4,11 +4,11 @@ The Traffic Ops API is a collection of API routes designed to help developers ma
 
 ## HTTP Methods
 
-The HTTP method is used to convey the intent of the API route. Note that PATCH is not currently supported. Use PUT instead. Supported HTTP methods include:
+The HTTP method is used to convey the intent of the API route. Supported HTTP methods include:
 
 * **POST** (create)
 * **GET** (read)
-* **PUT** (replace/modify)
+* **PUT** (replace/modify) (PATCH is not currently supported. Use PUT instead with all required fields.)
 * **DELETE** (delete)
 
 ## Resource path / Route parameters
