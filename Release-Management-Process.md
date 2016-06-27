@@ -195,3 +195,5 @@ Build finished. The HTML pages are in build/html.
   
 17. Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
+
+18. Updated the main news: https://github.com/Comcast/traffic_control#news
