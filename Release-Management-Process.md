@@ -89,7 +89,7 @@ Continue with creating the RELEASE? (Y/N):
 
 6. Make Packages (Jenkins)  
   * Goto Jenkins for the 'traffic_control-all' project
-  * In the 'TAG_OR_BRANCH' field enter 'RELEASE-1.1.0'
+  * In the 'TAG_OR_BRANCH' field enter the Tag name. I.e. 'RELEASE-1.1.0-RC0'
   * Click the "Build" button
 
 7. Upload Artifacts 
