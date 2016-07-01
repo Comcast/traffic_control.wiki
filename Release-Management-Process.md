@@ -83,11 +83,9 @@ Continue with creating the RELEASE? (Y/N):
 
 4. Confirm (disposition) all Traffic Control issues in the GitHub "Milestones" for the release (on GitHub you must close the milestone only when it's 100% completed) by going here: https://github.com/Comcast/traffic_control/issues
 
-5. Take Vote (typically **one week** depending on holidays, etc)  
-If you are an "admin" on the public Traffic Control Google Group go to this link then select the following options:
-https://groups.google.com/forum/#!topic/traffic_control-discuss/JdcNft6u66I  
- From(By):  **Post on behalf of traffic_control-discuss**  
- Check box: **'Display at the Top'**  
+5. Send an email to the [Traffic Control Discuss Google Group](https://groups.google.com/forum/#!forum/traffic_control-discuss) asking for a vote of the release (typically **one week**)  
+ * From(By):  **Post on behalf of traffic_control-discuss** (you'll need manager permissions for this) 
+ * Check box: **'Display at the Top'**  
 
 6. Make Packages (Jenkins)  
   * Goto Jenkins for the 'traffic_control-all' project
