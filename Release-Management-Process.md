@@ -92,7 +92,14 @@ Continue with creating the RELEASE? (Y/N):
   * In the 'TAG_OR_BRANCH' field enter the Tag name. I.e. 'RELEASE-1.1.0-RC0'
   * Click the "Build" button
 
-7. Upload Artifacts 
+7. If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
+
+8. Tag release  
+  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0 cut```  
+
+  By naming the release WITHOUT 'RC' the release.pl will recognize this is an offical release and execute similar steps to build the release  
+
+9. Upload Artifacts 
  1. Copy Jenkins artifacts locally from jenkins:/var/www/releases/official  
 
  2. Create the SHA1SUMs and sign them  
@@ -113,13 +120,6 @@ verify: cat SHA1SUMS
   ```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC7/```  
   ```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/downloads/```  
 (If the upload looks good do the 'actual' upload by removing --dry-run)  
-
-8. If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
-
-9. Tag release  
-  ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0 cut```  
-
-  By naming the release WITHOUT 'RC' the release.pl will recognize this is an offical release and execute similar steps to build the release  
 
 10. Close milestone
 
