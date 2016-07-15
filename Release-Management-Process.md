@@ -92,7 +92,7 @@ Continue with creating the RELEASE? (Y/N):
   * In the 'TAG_OR_BRANCH' field enter the Tag name. I.e. 'RELEASE-1.1.0-RC0'
   * Click the "Build" button
 
-7. If vote fails go to Step 2 (running the release.pl again will automatically manage the RC flow after rerun)  
+7. If vote fails go to Step 3 (running the release.pl again will automatically manage the RC flow after rerun)  
 
 8. Tag release  
   ```$ misc/release.pl --gpg-key=774ACED1 --release-no=RELEASE-1.1.0 cut```  
