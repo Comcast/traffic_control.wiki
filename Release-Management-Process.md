@@ -121,12 +121,10 @@ Continue with creating the RELEASE? (Y/N):
 
 6. Close milestone
 
-7. Create or Update release notes (GitHub) https://github.com/Comcast/traffic_control/releases
-
-8. Make release in GitHub (tarball -- misc/changelog.pl - to extract out change control list and cut/paste into the Release on GitHub https://github.com/Comcast/traffic_control/releases)  
+7. Create or Update [release notes](https://github.com/Comcast/traffic_control/releases) (GitHub) and add the list of closed issues to the release notes. This list can be generated using this script with the proper version.
 ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
 
-9. Update 'traffic-control-cdn.net' documentation  
+8. Update 'traffic-control-cdn.net' documentation  
     1. ```$ cd traffic_control/docs```  
        ```$ git checkout 1.1.x```  
 
@@ -166,7 +164,7 @@ build succeeded, 4 warnings.
 Build finished. The HTML pages are in build/html.
 
     ```
-10. Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
+9. Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
 
     ```$ s3cmd sync s3://traffic-control-cdn.net/docs .```  
 
@@ -182,14 +180,14 @@ Build finished. The HTML pages are in build/html.
     ```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```  
     ```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```  
 
-11. Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
+10. Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
 
-12. Prepare documentation for next release by modifying the "release" config for 1.2-dev  
+11. Prepare documentation for next release by modifying the "release" config for 1.2-dev  
 ```git checkout master```  
     1. Modify 'traffic_control/docs/sourc/conf.py' to be the following:  
 ```release = '1.5-dev'```  
   
-13. Send announce email  
+12. Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
 
-14. Update the main news: https://github.com/Comcast/traffic_control#news
+13. Update the main news: https://github.com/Comcast/traffic_control#news
