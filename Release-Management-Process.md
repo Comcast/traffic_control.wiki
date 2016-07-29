@@ -181,14 +181,12 @@ Build finished. The HTML pages are in build/html.
     ```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```  
     ```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```  
 
-10. Upload the release artifacts (goto Step 6) and use 'RELEASE-1.1.0' as the branch/tag  
-
-11. Prepare documentation for next release by modifying the "release" config for 1.2-dev  
+10. Prepare documentation for next release by modifying the "release" config  
 ```git checkout master```  
     1. Modify 'traffic_control/docs/sourc/conf.py' to be the following:  
 ```release = '1.5-dev'```  
   
-12. Send announce email  
+11. Send announce email  
      If you are an admin announce the release similar to this announcement for 1.1.0 using the same options as in Step 4. https://groups.google.com/forum/#!topic/traffic_control-announce/kxLkEEi-z44
 
-13. Update the main news: https://github.com/Comcast/traffic_control#news
+12. Update the main news: https://github.com/Comcast/traffic_control#news
