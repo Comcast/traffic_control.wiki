@@ -129,7 +129,7 @@ Continue with creating the RELEASE? (Y/N):
        ```$ git checkout 1.1.x```  
 
     2. Edit source/conf.py "release" version before doc is generated  
-release = '1.1v'
+release = '1.1.0v'
 
       ```$ make html```  
 
