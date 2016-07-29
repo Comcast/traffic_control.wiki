@@ -121,8 +121,8 @@ Continue with creating the RELEASE? (Y/N):
 
 6. Close milestone
 
-7. Create or Update [release notes](https://github.com/Comcast/traffic_control/releases) (GitHub) and add the list of closed issues to the release notes. This list can be generated using this script with the proper version.
-```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```
+ 7. Create or Update [release notes](https://github.com/Comcast/traffic_control/releases) (GitHub) and add the list of closed issues to the release notes. This list can be generated using this script with the proper version.	 
+  ```$ traffic_control/misc/changelog.pl Comcast traffic_control 1.1.0```  
 
 8. Update 'traffic-control-cdn.net' documentation  
     1. ```$ cd traffic_control/docs```  
