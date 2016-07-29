@@ -166,16 +166,17 @@ Build finished. The HTML pages are in build/html.
     ```
 9. Upload to public website (http://traffic-control-cdn-net/docs) via s3cmd (Amazon S3)
 
+    ```$ cd traffic_control/docs```  
+
     ```$ s3cmd sync s3://traffic-control-cdn.net/docs .```  
 
    Copy release doc into BOTH "1.1.0" and "latest"  
-    ```$ cd docs/build ```   
 
     ```mkdir -p docs/1.1.0```  
-    ```cp -r html/* docs/1.1.0```  
+    ```cp -r build/html/* docs/1.1.0```  
 
     ```mkdir -p docs/latest```  
-    ```cp -r html/* docs/latest```  
+    ```cp -r build/html/* docs/latest```  
 
     ```$ s3cmd --dry-run --acl-public put -r docs s3://traffic-control-cdn.net/```  
     ```$ s3cmd --acl-public put  -r docs s3://traffic-control-cdn.net/```  
