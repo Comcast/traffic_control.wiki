@@ -33,7 +33,7 @@ Follow these steps by substituting your version information with the 1.1.x or 1.
   Run `traffic_control/traffic_ops/install/bin/get_parameters.go` for each Traffic Ops profile type (`traffic_monitor`, `traffic_vault`, `traffic_router`, `global`, `trafficserver_edge`, `trafficserver_mid`, `traffic_stats`). For example, 
 
   ```
-go run get_parameters.go -traffic-ops-uri https://tm.example.net -user myuser -password mypass -profile trafficserver_edge -name TrafficServer_Edge -description "TrafficServer Edge profile" | python -m json.tool > ../data/profiles/profile.trafficserver_edge.traffic_ops
+go run get_parameters.go -traffic-ops-uri https://traffic-ops.example.net -user myuser -password mypass -profile trafficserver_edge -name TrafficServer_Edge -description "TrafficServer Edge profile" | python -m json.tool > ../data/profiles/profile.trafficserver_edge.traffic_ops
   ```
 
   Compare each profile with the committed version. If you redirected the output of `get_parameters` to the existing profile as in the above example, you can compare with `git diff`. For example, 
