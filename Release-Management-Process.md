@@ -43,8 +43,6 @@ git diff ../data/profiles/profile.trafficserver_edge.traffic_ops
 
   Verify new parameters are included, and any organization-specific URLs or data are removed or replaced with examples (for example, replacing `comcast.net` with `example.net`), and commit the updated profiles into the master branch.
 
-3. Create a branch (i.e. 1.1.x) from master.
-
 3. Run misc/release.pl script for releasing Traffic Control
 
  `$ cd traffic_control` 
