@@ -25,7 +25,7 @@ _Under Construction_
 
 # Location
 The Traffic Control Meetup will be held at Comcast, 1050 Enterprise Way, Sunnyvale, CA 94089. 
-![Google Map](https://cisco.box.com/s/toyznuzt1pwr2uit2kgnlp0bg19xkeus)
+![Google Map](https://cisco.box.com/shared/static/toyznuzt1pwr2uit2kgnlp0bg19xkeus.png)
 
 
 # Signup
