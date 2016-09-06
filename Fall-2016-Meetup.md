@@ -3,20 +3,25 @@ On October 24-25, 2016, we'll hold the first Traffic Control Meetup in Sunnyvale
 # Call For Proposals 
 Coming Soon - start planning your presentations now!
 
-
- 
 # Agenda
 * Traffic Control Roadmap
 * Bug Scrub
 * Pull Request Reviews
 * The Apache Way 
-* New Feature Presentation (recently committed, in progress, and upcoming)
-
+* New Feature Presentations (recently committed, in progress, and upcoming)
 
 # Schedule
 _Under Construction_
 
-|   |Monday, October 24|Tuesday, October 25|
+## Monday, October 24, 2016
+|Time|Session Topic|Presenter/Discussion Lead|
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+## Tuesday, October 25, 2016
+|Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
 |   |   |   |
 |   |   |   |
