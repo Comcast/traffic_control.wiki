@@ -2,6 +2,7 @@ On October 24-25, 2016, we'll hold a Traffic Control Meetup in Sunnyvale, Califo
 
 # Call For Proposals 
 Coming Soon - start planning your presentations now!
+Please submit proposals on this form: [Session Proposal Link](https://docs.google.com/forms/d/e/1FAIpQLSevp_NMowDMr9ULUX2T0i56jQNM0wIDhFUYZPGBz4cnJUgYlQ/viewform)
 
 # Agenda
 * Traffic Control Roadmap
