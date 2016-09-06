@@ -1,4 +1,4 @@
-On October 24-25, 2016, we'll hold the first Traffic Control Meetup in Sunnyvale, California. All developers and community participants are welcome to join! If you plan on attending, please RSVP below. This meetup is free but we ask everyone to RSVP on the form below.
+On October 24-25, 2016, we'll hold a Traffic Control Meetup in Sunnyvale, California. All developers and community participants are welcome to join! If you plan on attending, please RSVP below. This meetup is free but we ask everyone to RSVP on the form below.
 
 # Call For Proposals 
 Coming Soon - start planning your presentations now!
