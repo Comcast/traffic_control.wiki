@@ -29,6 +29,7 @@ _Under Construction_
 |---|---|---|
 |9AM-10AM|Bug Scrub|   |
 ||||
+|12PM-1PM|Lunch||
 |3PM-5PM|Pull Request Review Session||
 
 
