@@ -23,13 +23,18 @@ _Under Construction_
 |12PM-1PM|Lunch||
 |1PM-2PM|Traffic Stats/InfluxDB scaling|David Neuman|
 |2PM-3PM|Traffic Router Localization and Scalability|Jeff Elsloo|
+|3PM-4PM|||
+|4PM-5PM|||
 
 ## Tuesday, October 25, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
 |9AM-10AM|Bug Scrub|   |
-||||
+|10AM-11AM|||
+|11AM-12PM|||
 |12PM-1PM|Lunch||
+|1PM-2PM|||
+|2PM-3PM|||
 |3PM-5PM|Pull Request Review Session||
 
 
