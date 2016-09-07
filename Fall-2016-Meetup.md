@@ -17,16 +17,19 @@ _Under Construction_
 ## Monday, October 24, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+|9AM-9:30AM|Welcome/Introductions||
+|9:30-11AM|Roadmap|JvD|
+|11AM-12PM|The Apache Way|Phil Sorber|
+|12PM-1PM|Lunch||
+|1PM-2PM|Traffic Stats/InfluxDB scaling|David Neuman|
+|2PM-3PM|Traffic Router Localization and Scalability|Jeff Elsloo|
 
 ## Tuesday, October 25, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+|9AM-10AM|Bug Scrub|   |
+||||
+|3PM-5PM|Pull Request Review Session||
 
 
 # Location
