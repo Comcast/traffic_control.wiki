@@ -24,7 +24,8 @@ _Under Construction_
 |12:00 PM-1:00 PM|Lunch||
 |1:00 PM-2:00 PM|Traffic Stats/InfluxDB scaling|David Neuman|
 |2:00 PM-3:00 PM|Traffic Router Localization and Scalability|Jeff Elsloo|
-|3:00 PM-4:00 PM|||
+|3:00PM-3:30PM|Break & GPG Keysigning Party|| 
+|3:30 PM-4:00 PM|||
 |4:00 PM-5:00 PM|||
 
 ## Tuesday, October 25, 2016
