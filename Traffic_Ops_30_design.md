@@ -1,5 +1,5 @@
 #### What we are trying to do
-The current ```MySQL<->Perl/Mojo<-HTML->jQuery-in-browser``` has a number of drawbacks:
+The current MySQL<->Perl/Mojo<-HTML->jQuery-in-browser has a number of drawbacks:
 
 1. Perl/mojo is (really) hard to maintain
 2. There is a lot of duplicated work maintaining a UI and an API on the server side 
