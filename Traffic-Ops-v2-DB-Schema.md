@@ -1,3 +1,5 @@
+## The below links may be stale. Use the [Traffic Control 3](Traffic Control 3) pages for new features and plans after the Postgres migration
+
 ## Type Table
 * Jan’s proposal is to have 6 types table.
   * each type table will only attach to one table. e.g. server_type
