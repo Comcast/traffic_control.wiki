@@ -1,3 +1,5 @@
+_(From Jeff's 2.0 page)_
+
 # Overview
 Version 2.0 of Traffic Router will focus on improving scalability, localization, and security. Proposed enhancements/changes include but are not limited to:
 
