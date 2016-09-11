@@ -1,3 +1,5 @@
+## The below links may be stale. Use the [Traffic Control 3](Traffic Control 3) pages for new features and plans after the Postgres migration
+
 # Overview
 Version 2.0 of Traffic Monitor will focus on improving scalability and monitoring abilities. Proposed enhancements/changes include but are not limited to:
 
