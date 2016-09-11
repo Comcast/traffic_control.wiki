@@ -1,6 +1,6 @@
-[Traffic Control 2.0](Traffic Control 2.0)
-
 [Traffic Control 3](Traffic Control 3)
+
+[Traffic Control 2.0](Traffic Control 2.0)
 
 [Projects](Projects)
 
