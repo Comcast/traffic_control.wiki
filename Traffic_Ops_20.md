@@ -1,3 +1,5 @@
+## The below links may be stale. Use the [Traffic Control 3](Traffic Control 3) pages for new features and plans after the Postgres migration
+
 #### What we are trying to do
 The current ```MySQL<->Perl/Mojo<-HTML->jQuery-in-browser``` has a number of drawbacks:
 
