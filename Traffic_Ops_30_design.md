@@ -7,7 +7,7 @@ The current MySQL<->Perl/Mojo<-HTML->jQuery-in-browser has a number of drawbacks
 4. Code conventions (table names, col names, etc) have slipped, and it's not clear anymore what the "proper" way to do things is.
 
 Our proposed solution:
-Change to ```PostgreSQL<->[PostgREST](http://postgrest.com/)+<->Angular.JS```
+Change to PostgreSQL<->[PostgREST](http://postgrest.com/)+<->Angular.JS
 
 
 #### Feature Parity 
