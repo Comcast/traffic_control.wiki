@@ -4,5 +4,6 @@ Links to Traffic Control 3 pages and resources:
 
 * Traffic Ops
   * [Overall Design Decisions / Discussions](Traffic_Ops_30_design)
+* [Traffic Router](Traffic Router 3)
 * [Traffic Monitor](Traffic Monitor 3)
 * [Traffic Stats](Traffic Stats 3)
