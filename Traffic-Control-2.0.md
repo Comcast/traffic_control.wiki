@@ -1,3 +1,7 @@
+Note that after this discussion on the mailing lists, it was decided to make Traffic Control 2.0 _only_ the change from MySQL to Postgres in Traffic Ops. All other 2.0 features have been moved to [Traffic Control 3](Traffic Control 3). 
+
+**Note the below links may be stale. Use the [Traffic Control 3](Traffic Control 3) pages for new features and plans after the Postgres migration**
+
 Links to Traffic Control 2.0 pages and resources:
 
 * [Overview Presentation](https://docs.google.com/presentation/d/1oJMHWdJX3cklr9xNl1N6vpAnhkO8pCHBbtgJJULEpZc/edit?usp=sharing)
