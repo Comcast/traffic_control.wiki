@@ -1,3 +1,5 @@
+## The below links may be stale. Use the [Traffic Control 3](Traffic Control 3) pages for new features and plans after the Postgres migration
+
 ## Decisions from last meeting
 * moving from mySQL to postgreSQL
 * migration strategy - hard cutover to go/postgreSQL/angular - aiming for Q3
