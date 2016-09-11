@@ -1,3 +1,5 @@
+## The below links may be stale. Use the [Traffic Control 3](Traffic Control 3) pages for new features and plans after the Postgres migration
+
 ###Initial Ideas for Traffic Stats 2.0.  
 _This list is considered a work in progress; feel free to add to it._
 
