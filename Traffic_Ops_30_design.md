@@ -44,6 +44,7 @@ Not all features in TO 1.0 are being used... Some can be removed from TO because
 |Help->* |![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)| Really start using the release notes tab? |
 
 #### PostgREST as the API
+![](http://traffic-control-cdn.net/images/to_3_arch_v1.png)
 
 #### Thoughts on Roles / Permissions 
 
