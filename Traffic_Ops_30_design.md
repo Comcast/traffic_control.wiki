@@ -13,7 +13,7 @@ Change to PostgreSQL<->[PostgREST](http://postgrest.com/)+<->Angular.JS
 #### Feature Parity 
 Not all features in TO 1.0 are being used... Some can be removed from TO because there are off the shelf tools that do the function better, some can be removed because they never really worked, and we found other ways to get the job done, and some were a bad idea from the beginning. Going through them menu-item by menu-item:
 
-| Feature  | 2.0           | Notes                        |
+| Feature  | 3.0           | Notes                        |
 |-----------|---------------------------|------------------------------|
 | Health->Table View |![](http://traffic-control-cdn.net/docs/latest/_images/good.png) | | 
 | Health->Graph View| ![](http://traffic-control-cdn.net/docs/latest/_images/bad.png)| Move all graphs and dashboards to Grafana, and just link from TO|
