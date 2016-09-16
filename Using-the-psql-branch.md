@@ -12,6 +12,8 @@
 
 ```$ git checkout psql```
 
+```$ carton```
+
 ```$ db/admin.pl dropdb```
 
 ```$ db/admin.pl createdb```
