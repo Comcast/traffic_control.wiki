@@ -6,7 +6,7 @@
 
 ## Steps:
 
-1. git checkout psql
+```1. git checkout psql```
 2. cd traffic_control/traffic_ops/app
 3. db/admin.pl dropdb
 4. db/admin.pl createdb
