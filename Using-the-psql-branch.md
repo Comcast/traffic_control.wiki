@@ -17,7 +17,7 @@
 
 ```$ pgloader mysql://root@localhost/to_development postgresql:///to_development```
 
-delete goose_db_version table in postgres
+Delete goose_db_version table in postgres
 
 ```$ db/admin.pl upgrade (to revert the data types back to mysql types per db/migrations/fix_column_types.sql)```
 
