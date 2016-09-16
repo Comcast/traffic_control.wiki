@@ -1,7 +1,8 @@
 ## Prerequisites:
 
 1. All migrations from master have been applied to the Traffic Ops database (when 1.8.x is available use 1.8.x instead as starting point)
-2. Install https://github.com/dimitri/pgloader
+2. psql (PostgreSQL) 9.5.4
+3. Install [MySQL to PostgreSQL data migration tool](https://github.com/dimitri/pgloader)
 
 ## Steps:
 
