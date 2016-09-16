@@ -7,8 +7,8 @@
 ## Steps:
 
 ```1. git checkout psql```
-2. cd traffic_control/traffic_ops/app
-3. db/admin.pl dropdb
+```2. cd traffic_control/traffic_ops/app```
+```3. db/admin.pl dropdb```
 4. db/admin.pl createdb
 5. pgloader mysql://root@localhost/to_development postgresql:///to_development
 6. delete goose_db_version table in postgres
