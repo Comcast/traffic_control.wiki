@@ -4,7 +4,7 @@
 * psql [PostgreSQL 9.5.4] (https://www.postgresql.org/download/)
 * Install the [MySQL to PostgreSQL data migration tool](https://github.com/dimitri/pgloader)
    
-(Mac users) Homebrew:  ```brew install pgloader```
+  (Mac users) Homebrew:  ```brew install pgloader```
 
 ## Steps:
 ```$ git clone git@github.com:Comcast/traffic_control.git```
