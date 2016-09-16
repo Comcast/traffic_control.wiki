@@ -14,6 +14,8 @@
 
 ```$ carton```
 
+```$ db/admin.pl createuser```
+
 ```$ db/admin.pl dropdb```
 
 ```$ db/admin.pl createdb```
