@@ -36,7 +36,7 @@ If needed 'dropdb' will drop the database
 
 ```$ db/admin.pl createdb```
 
-Run the pgloader to convert your database from MySQL to Postgres where *traffic_ops_db* is the name of both of
+Run the pgloader to convert your database from MySQL to Postgres where **traffic_ops_db** is the name of both of
 your old and new database
 ```$ pgloader mysql://root@localhost/traffic_ops_db postgresql:///traffic_ops_db```
 
