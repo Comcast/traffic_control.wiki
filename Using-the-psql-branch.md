@@ -23,7 +23,7 @@ Example dbconf.yml:
 ```
 production:
 driver: postgres
-open: host=127.0.0.1 port=5432 user=to_user password=twelve dbname=to_development sslmode=disable
+open: host=127.0.0.1 port=5432 user=to_user password=twelve dbname=traffic_ops_db sslmode=disable
 ```
 
 Create the database user to associate the database to (default is 'to_user')   
