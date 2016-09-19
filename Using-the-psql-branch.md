@@ -15,8 +15,13 @@
 Update your dependencies to include the Postgres DBIX library   
 ```$ carton```
 
+Create the database user to associate the database to (default is 'to_user')
 ```$ db/admin.pl createuser```
 
+If needed 'deleteuser' will remove the user
+```$ db/admin.pl deleteuser```
+
+If needed to 'dropdb' will drop the database   
 ```$ db/admin.pl dropdb```
 
 ```$ db/admin.pl createdb```
