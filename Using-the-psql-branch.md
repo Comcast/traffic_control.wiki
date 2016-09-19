@@ -12,6 +12,7 @@
 
 ```$ git checkout psql```
 
+Update your dependencies to include the Postgres DBIX library
 ```$ carton```
 
 ```$ db/admin.pl createuser```
