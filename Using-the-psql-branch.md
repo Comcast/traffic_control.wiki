@@ -36,6 +36,8 @@ Run the pgloader to convert your database from MySQL to Postgres where **traffic
 your old and new database   
 ```$ pgloader mysql://root@localhost/traffic_ops_db postgresql:///traffic_ops_db```
 
+Run the goose migration to correct the database types to work with the latest Traffic Ops code
+```db/admin.pl upgrade --env=production```
 
 Congrats, welcome to Postgres!   
 
