@@ -20,8 +20,8 @@ Verify that your traffic_ops/app/db/dbconf.yml has the appropriate settings for 
 Example dbconf.yml:   
 
 ```production:
-  driver: postgres
-  open: host=127.0.0.1 port=5432 user=to_user password=twelve dbname=to_development sslmode=disable```
+driver: postgres
+open: host=127.0.0.1 port=5432 user=to_user password=twelve dbname=to_development sslmode=disable```
 
 Create the database user to associate the database to (default is 'to_user')
 ```$ db/admin.pl createuser```
