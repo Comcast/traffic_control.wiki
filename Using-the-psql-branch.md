@@ -27,18 +27,19 @@ open: host=127.0.0.1 port=5432 user=to_user password=twelve dbname=to_developmen
 ```
 
 Create the database user to associate the database to (default is 'to_user')   
-```$ db/admin.pl createuser```
+```$ db/admin.pl createuser --env=production```
 
-If needed 'deleteuser' will remove the user   
-```$ db/admin.pl deleteuser```
-
-If needed 'dropdb' will drop the database   
-```$ db/admin.pl dropdb```
-
-```$ db/admin.pl createdb```
+Create the database to (default is 'to_production')   
+```$ db/admin.pl createdb --env=production ```
 
 Run the pgloader to convert your database from MySQL to Postgres where **traffic_ops_db** is the name of both of
 your old and new database   
 ```$ pgloader mysql://root@localhost/traffic_ops_db postgresql:///traffic_ops_db```
 
+
+If needed 'deleteuser' will remove the user   
+```$ db/admin.pl deleteuser --env=production``` 
+
+If needed 'dropdb' will drop the database   
+```$ db/admin.pl dropdb --env=production```
 
