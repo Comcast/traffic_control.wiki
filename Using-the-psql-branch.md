@@ -39,7 +39,7 @@ your old and new database
 Run the goose migration to correct the database types to work with the latest Traffic Ops code   
 ```db/admin.pl upgrade --env=production```
 
-Congrats, welcome to Postgres!   
+**Congrats, welcome to Postgres!**   
 
 If needed 'deleteuser' will remove the user   
 ```$ db/admin.pl deleteuser --env=production``` 
