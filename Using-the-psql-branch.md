@@ -10,6 +10,7 @@
 
 ```$ cd traffic_control/traffic_ops/app```
 
+Switch to the **psql** branch   
 ```$ git checkout psql```
 
 Update your dependencies to include the Postgres DBIX library   
