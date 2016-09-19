@@ -37,6 +37,8 @@ your old and new database
 ```$ pgloader mysql://root@localhost/traffic_ops_db postgresql:///traffic_ops_db```
 
 
+Congrats, welcome to Postgres!   
+
 If needed 'deleteuser' will remove the user   
 ```$ db/admin.pl deleteuser --env=production``` 
 
