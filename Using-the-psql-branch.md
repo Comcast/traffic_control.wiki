@@ -16,7 +16,7 @@ Switch to the **psql** branch
 Update your dependencies to include the Postgres DBIX library   
 ```$ carton```
 
-Verify that your traffic_ops/app/db/dbconf.yml has the appropriate settings for the target postgres database that you want to create   
+Verify that your **traffic_ops/app/db/dbconf.yml** has the appropriate settings for the target postgres database that you want to create   
 
 Example dbconf.yml:   
 
