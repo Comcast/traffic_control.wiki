@@ -21,7 +21,7 @@ Create the database user to associate the database to (default is 'to_user')
 If needed 'deleteuser' will remove the user   
 ```$ db/admin.pl deleteuser```
 
-If needed to 'dropdb' will drop the database   
+If needed 'dropdb' will drop the database   
 ```$ db/admin.pl dropdb```
 
 ```$ db/admin.pl createdb```
