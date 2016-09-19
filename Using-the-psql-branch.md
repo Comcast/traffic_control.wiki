@@ -22,29 +22,4 @@
 
 ```$ pgloader mysql://root@localhost/to_development postgresql:///to_development```
 
-Delete goose_db_version table in postgres
-
-```$ db/admin.pl upgrade (to revert the data types back to mysql types per db/migrations/fix_column_types.sql)```
-
-```$ db/admin.pl --env=test dropdb```
-
-```$ db/admin.pl --env=test createdb```
-
-```$ db/admin.pl --env=test reset (to reset to_test based on create_tables.sql)```
-
-```$ db/admin.pl --env=integration dropdb```
-
-```$ db/admin.pl --env=integration createdb```
-
-```$ db/admin.pl --env=integration reset (to reset to_integration based on create_tables.sql)```
-
-## Test:
-
-```$ cd traffic_control/traffic_ops/app```
-
-```$ prove -qrp t (run unit tests)```
-
-```$ prove -qrp t_integration (run integration tests)```
-
-```$ bin/start.pl and open localhost:3000```
 
