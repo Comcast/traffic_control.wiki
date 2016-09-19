@@ -18,7 +18,7 @@ Update your dependencies to include the Postgres DBIX library
 Create the database user to associate the database to (default is 'to_user')
 ```$ db/admin.pl createuser```
 
-If needed 'deleteuser' will remove the user
+If needed 'deleteuser' will remove the user   
 ```$ db/admin.pl deleteuser```
 
 If needed to 'dropdb' will drop the database   
