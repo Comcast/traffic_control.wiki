@@ -41,6 +41,7 @@ Run the goose migration to correct the database types to work with the latest Tr
 
 ##Congrats, welcome to Traffic Ops Postgres!
 
+## In case you screw up commands   
 If needed 'deleteuser' will remove the user   
 ```$ db/admin.pl deleteuser --env=production``` 
 
