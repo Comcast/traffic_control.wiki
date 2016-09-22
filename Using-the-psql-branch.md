@@ -43,7 +43,7 @@ Run the goose migration to correct the database types to work with the latest Tr
 
 ## In case you screw up commands   
 If needed 'deleteuser' will remove the user   
-```$ db/admin.pl deleteuser --env=production``` 
+```$ db/admin.pl dropuser --env=production``` 
 
 If needed 'dropdb' will drop the database   
 ```$ db/admin.pl dropdb --env=production```
