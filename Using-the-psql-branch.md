@@ -35,7 +35,23 @@ Create the database to (default is 'to_production')
 
 Run the pgloader to convert your database from MySQL to Postgres where **traffic_ops_db** is the name of both of
 your old and new database   
+
+
 ```$ pgloader mysql://root@localhost/traffic_ops_db postgresql:///traffic_ops_db```
+
+Note, if you get this error (think it happens on newer MySQL versions): 
+
+```
+$ pgloader mysql://root:passwd@localhost/to_development postgresql:///to_development
+2016-09-24T18:24:19.057000+01:00 LOG Main logs in '/private/tmp/pgloader/pgloader.log'
+2016-09-24T18:24:19.060000+01:00 LOG Data errors in '/private/tmp/pgloader/'
+An unhandled error condition has been signalled:
+   MySQL Error [1055]: "Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'information_schema.rc.UPDATE_RULE' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by"
+
+$
+```
+
+use http://stackoverflow.com/questions/23921117/disable-only-full-group-by to fix (the my.cnf change worked for me, it's not there in MAC/homebrew, just create it and restart MySQL)
 
 Run the goose migration to correct the database types to work with the latest Traffic Ops code   
 ```db/admin.pl upgrade --env=production```
