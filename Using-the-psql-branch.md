@@ -37,12 +37,12 @@ Run the pgloader to convert your database from MySQL to Postgres where **traffic
 your old and new database   
 
 
-```$ pgloader mysql://root@localhost/traffic_ops_db postgresql:///traffic_ops_db```
+```$ pgloader --cast 'type tinyint to smallint drop typemod' mysql://root:passwd@localhost/traffic_ops_db postgresql:///traffic_ops_db```
 
 Note, if you get this error (think it happens on newer MySQL versions): 
 
 ```
-$ pgloader mysql://root:passwd@localhost/to_development postgresql:///to_development
+$ pgloader --cast 'type tinyint to smallint drop typemod' mysql://root:passwd@localhost/to_development postgresql:///to_development
 2016-09-24T18:24:19.057000+01:00 LOG Main logs in '/private/tmp/pgloader/pgloader.log'
 2016-09-24T18:24:19.060000+01:00 LOG Data errors in '/private/tmp/pgloader/'
 An unhandled error condition has been signalled:
