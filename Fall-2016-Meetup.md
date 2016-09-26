@@ -24,15 +24,17 @@ _Under Construction_
 |12:00 PM-1:00 PM|Lunch||
 |1:00 PM-2:00 PM|Traffic Stats/InfluxDB scaling|David Neuman|
 |2:00 PM-3:00 PM|Traffic Router Localization and Scalability|Jeff Elsloo|
-|3:00PM-3:30PM|Break & GPG Keysigning Party|| 
+|3:00 PM-3:30 PM|Break & GPG Keysigning Party|| 
 |3:30 PM-4:00 PM|Dynamic Deep Caching|JvD|
-|4:00 PM-5:00 PM|||
+|4:00 PM-4:30 PM|Cox Deployment of Traffic Control|Steve Malenfant|
+|4:30 PM-5:00 PM|Cisco OMD Overview|Eric Friedrich|
 
 ## Tuesday, October 25, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
 |9AM-10AM|Bug Scrub|   |
-|10AM-11AM|||
+|10AM-10:30AM|Traffic Server Performance Testing|Steve Malenfant|
+|10:30 AM-11AM|||
 |11AM-12PM|||
 |12PM-1PM|Lunch||
 |1PM-2PM|||
