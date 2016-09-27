@@ -18,11 +18,11 @@ _Under Construction_
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
 |9:00 AM-9:30 AM|Welcome/Introductions||
-|9:30 AM-10:00 AM|||
-|10:00 AM-11:00 AM|Roadmap|JvD|
-|11:00 AM-12:00 PM|The Apache Way|Phil Sorber|
+|9:30 AM-10:30 AM|Roadmap|JvD|
+|10:30 AM-11:30 PM|The Apache Way|Phil Sorber|
+|11:30 AM-12:00PM|||
 |12:00 PM-1:00 PM|Lunch||
-|1:00 PM-2:00 PM|Traffic Stats/InfluxDB scaling|David Neuman|
+|1:00 PM-2:00 PM|Code, Repos, Hangouts|Mark Torluemke|
 |2:00 PM-3:00 PM|Traffic Router Localization and Scalability|Jeff Elsloo|
 |3:00 PM-3:30 PM|Break & GPG Keysigning Party|| 
 |3:30 PM-4:00 PM|Dynamic Deep Caching|JvD|
@@ -35,7 +35,7 @@ _Under Construction_
 |9AM-10AM|Bug Scrub|   |
 |10AM-10:30AM|Traffic Server Performance Testing|Steve Malenfant|
 |10:30 AM-11AM|||
-|11AM-12PM|||
+|11AM-12PM|Traffic Stats/InfluxDB scaling|David Neuman|
 |12PM-1PM|Lunch||
 |1PM-2PM|||
 |2PM-3PM|||
