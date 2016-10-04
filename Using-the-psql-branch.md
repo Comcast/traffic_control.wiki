@@ -36,8 +36,9 @@ Create the database to (default is 'to_production')
 Run the pgloader to convert your database from MySQL to Postgres where **traffic_ops_db** is the name of both of
 your old and new database   
 
+**NOTE: The database name will be renamed to follow Postgres convention and allow for ease of use**
 
-```$ pgloader --cast 'type tinyint to smallint drop typemod' mysql://root:passwd@localhost/traffic_ops_db postgresql:///traffic_ops_db```
+```$ pgloader --cast 'type tinyint to smallint drop typemod' mysql://root:passwd@localhost/traffic_ops_db postgresql:///traffic_ops```
 
 Note, if you get this error (think it happens on newer MySQL versions): 
 
