@@ -82,7 +82,7 @@ Content-Type: application/json
 }
 </pre>
 
-Successful POST (create) and PUT (update) requests should return the updated (or created) resource as part of the response along with an alerts node represented as an array of messages. Message levels include success, info, warning or error. In addition, an optional response node may be included. Examples:
+Successful POST (create) and PUT (update) requests should return the updated (or created) resource as part of the response along with an alerts node represented as an array of messages. Message levels include success, info, warning or error. Examples:
 
 <pre>
 POST /api/1.2/foos HTTP/1.1  
