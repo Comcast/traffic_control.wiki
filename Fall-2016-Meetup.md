@@ -20,7 +20,7 @@ _Under Construction_
 |9:00 AM-9:30 AM|Welcome/Introductions||
 |9:30 AM-10:30 AM|Roadmap|JvD|
 |10:30 AM-11:30 PM|The Apache Way|Phil Sorber|
-|11:30 AM-12:00PM|||
+|11:30 AM-12:00PM|Build System in Docker|Dewayne Richardson|
 |12:00 PM-1:00 PM|Lunch||
 |1:00 PM-2:00 PM|Code, Repos, Hangouts|Mark Torluemke|
 |2:00 PM-3:00 PM|Traffic Router Localization and Scalability|Jeff Elsloo|
