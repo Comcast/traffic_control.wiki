@@ -34,7 +34,7 @@ _Under Construction_
 |---|---|---|
 |9AM-10AM|Bug Scrub|   |
 |10AM-10:30AM|Traffic Server Performance Testing|Steve Malenfant|
-|10:30 AM-11AM|Next Gen Traffic Ops UI Demo|Dewayne Richardson|
+|10:30 AM-11AM|Next Gen Traffic Ops UI Demo|Mark Torluemke|
 |11AM-12PM|Traffic Stats/InfluxDB scaling|David Neuman|
 |12PM-1PM|Lunch||
 |1PM-2PM|||
