@@ -8,7 +8,7 @@ The HTTP method is used to convey the intent of the API route. Supported HTTP me
 
 * **POST** (create)
 * **GET** (read)
-* **PUT** (replace/modify) (PATCH is not currently supported. Use PUT instead with all required fields.)
+* **PUT** (full update/replace)
 * **DELETE** (delete)
 
 ## Resource path / Route parameters
@@ -33,7 +33,7 @@ Together the HTTP method and the resource path form an API route. Examples inclu
 * **POST /api/{version}/foos** (creates a foo)
 * **GET /api/{version}/foos** (retrieves a collection of foos)
 * **GET /api/{version}/foos/1** (retrieves foo #1)
-* **PUT /api/{version}/foos/1** (updates/modifies foo #1)
+* **PUT /api/{version}/foos/1** (updates/replaces foo #1)
 * **DELETE /api/{version}/foos/1** (deletes foo #1)
 
 If a resource can only exist in relation to another resource, a nested route may be more appropriate:
@@ -41,7 +41,7 @@ If a resource can only exist in relation to another resource, a nested route may
 * **POST /api/{version}/divisions/1/regions** (creates a region for divison #1)
 * **GET /api/{version}/divisions/1/regions** (retrieves a collection of regions related to divison #1)
 * **GET /api/{version}/divisions/1/regions/1** (retrieves region #1)
-* **PUT /api/{version}/divisions/1/regions/1** (updates/modifies region #1)
+* **PUT /api/{version}/divisions/1/regions/1** (updates/replaces region #1)
 * **DELETE /api/{version}/divisions/1/regions/1** (deletes region #1)
 
 ## Request Payload
@@ -51,11 +51,11 @@ A request payload is the JSON sent to the server from the client via a POST or P
 > POST /api/1.2/foos HTTP/1.1  
 > Content-Type: application/json
 > 
-> { "name" : "bob", "age" : 27 }
+> { "name" : "bob", "age" : 27, "orgId" : 4 }
 
 ## Response Payload
 
-A response payload is the JSON sent to the client from the server via a POST, GET, PUT, or DELETE request. Most successful GET requests contain a response node represented as a hash or an array. Examples:
+A response payload is the JSON sent to the client from the server via a POST, GET, PUT, or DELETE request. Most successful GET requests contain a response node represented as a hash or an array. Nested objects (i.e. org) should be flattened and include a unique identifier and label if possible. Examples:
 
 <pre>
 GET /api/1.2/foos/1 HTTP/1.1  
@@ -65,7 +65,9 @@ Content-Type: application/json
   "response" : { 
     "id" : 1, 
     "name": "bob", 
-    "age" : 27 
+    "age" : 27, 
+    "orgId" : 4,
+    "orgName" : "Marketing"
   } 
 }
 </pre>
@@ -76,23 +78,31 @@ Content-Type: application/json
 
 { 
   "response" : [
-     { "id" : 1, "name": "bob", "age" : 27 },
-     { "id" : 2, "name": "sally", "age" : 32 }
+     { "id" : 1, "name": "bob", "age" : 27, "orgId" : 4, "orgName" : "Marketing" },
+     { "id" : 2, "name": "sally", "age" : 32, "orgId" : 5, "orgName" : "Finance" }
   ]
 }
 </pre>
 
-Successful POST (create) and PUT (update) requests should return the updated (or created) resource as part of the response along with an alerts node represented as an array of messages. Message levels include success, info, warning or error. Examples:
+Successful POST (create) and PUT (update/replace) requests should return the updated (or created) resource as part of the response along with an alerts node represented as an array of messages. Message levels include success, info, warning or error. Examples:
 
 <pre>
 POST /api/1.2/foos HTTP/1.1  
 Content-Type: application/json
 
 { 
+    "name" : "bob", 
+    "age" : 27,
+    "orgId" : 4
+}
+
+{ 
   "response" : { 
     "id" : 1, 
-    "name": "bob", 
-    "age" : 27 
+    "name" : "bob", 
+    "age" : 27, 
+    "orgId" : 4,
+    "orgName" : "Marketing"
   },
   "alerts" : [
      { "level" : "success", "text": "Foo created successfully" }
@@ -105,10 +115,18 @@ PUT /api/1.2/foos/1 HTTP/1.1
 Content-Type: application/json
 
 { 
+    "name" : "bob", 
+    "age" : 27,
+    "orgId" : 4
+}
+
+{ 
   "response" : { 
     "id" : 1, 
-    "name": "bob", 
-    "age" : 27 
+    "name" : "bob", 
+    "age" : 27,
+    "orgId" : 4,
+    "orgName" : "Marketing"
   },
   "alerts" : [
      { "level" : "success", "text": "Foo updated successfully" }
@@ -118,15 +136,18 @@ Content-Type: application/json
 
 Unsuccessful POST, GET, PUT, or DELETE requests should return an alerts node represented as an array of messages. Message levels include success, info, warning or error. In addition, an optional response node may be included. Examples:
 
-
 <pre>
 PUT /api/1.2/foos/1 HTTP/1.1  
 Content-Type: application/json
 
 { 
+    "name" : "bob"
+}
+
+{ 
   "alerts" : [
-     { "level" : "error", "text": "Username field required" },
-     { "level" : "error", "text": "Email field required" }
+     { "level" : "error", "text": "name field required" },
+     { "level" : "error", "text": "orgId field required" }
   ]
 }
 </pre>
