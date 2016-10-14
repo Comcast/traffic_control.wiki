@@ -37,7 +37,7 @@ _Under Construction_
 |10:30 AM-11AM|Next Gen Traffic Ops UI Demo|Mark Torluemke|
 |11AM-12PM|Traffic Stats/InfluxDB scaling|David Neuman|
 |12PM-1PM|Lunch||
-|1PM-2PM|Wrangling APIs with Swagger|Dewayne Richardson|
+|1PM-2PM|Wrangling APIs with RESTful Specs|Dewayne Richardson|
 |2PM-3PM|||
 |3PM-5PM|Pull Request Review Session||
 
