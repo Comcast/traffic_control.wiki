@@ -8,6 +8,7 @@ The HTTP method is used to convey the intent of the API route. Supported HTTP me
 
 * **POST** (create)
 * **GET** (read)
+* **PATCH** (modify) <-- not currently supported so use PUT with a full update/replace
 * **PUT** (full update/replace)
 * **DELETE** (delete)
 
