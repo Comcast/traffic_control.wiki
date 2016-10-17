@@ -25,10 +25,11 @@ _Under Construction_
 | 11:45 PM-1:00 PM | Lunch | |
 | 1:00 PM-2:00 PM | Build System in Docker | Dewayne Richardson |
 | 2:00 PM-2:30 PM | Qwilt / SVA / Traffic Control | Udi Lerner  |
-| 3:00 PM-3:30 PM | Break & GPG Keysigning Party | | 
-| 3:30 PM-4:00 PM | Dynamic Deep Caching|JvD|
-| 4:00 PM-4:30 PM | Cox Deployment of Traffic Control | Steve Malenfant |
-| 4:30 PM-5:00 PM | Cisco OMD Overview|Eric Friedrich|
+| 2:30 AM-2:45 AM | Break | |
+| 2:45 PM-3:30 PM | Dynamic Deep Caching | JvD |
+| 3:30 PM-4:00 PM | Cox Deployment of Traffic Control | Steve Malenfant |
+| 4:00 PM-4:30 PM | Cisco OMD Overview | Eric Friedrich |
+| 4:30 PM-5:00 PM | Break & GPG Key Signing Party | | 
 
 ## Tuesday, October 25, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
