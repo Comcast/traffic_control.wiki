@@ -14,7 +14,7 @@ Please submit proposals on this form: [Session Proposal Link](https://docs.googl
 # Schedule
 _Under Construction_
 
-## Monday, October 24, 2016
+## Monday, October 24, 2016 (all times PDT)
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
 | 9:00 AM-9:30 AM | Welcome/Introductions||
@@ -27,20 +27,21 @@ _Under Construction_
 | 2:00 PM-2:30 PM | Qwilt / SVA / Traffic Control | Udi Lerner  |
 | 2:30 AM-2:45 AM | Break | |
 | 2:45 PM-3:30 PM | Dynamic Deep Caching | JvD |
-| 3:30 PM-4:00 PM | Cox Deployment of Traffic Control | Steve Malenfant |
-| 4:00 PM-4:30 PM | Cisco OMD Overview | Eric Friedrich |
-| 4:30 PM-5:00 PM | Break & GPG Key Signing Party | | 
+| 3:30 PM-4:15 PM | Cox Deployment of Traffic Control | Steve Malenfant |
+| 4:15 PM-5:00 PM | Cisco OMD Overview | Eric Friedrich |
+| 5:00 PM-5:30 PM | Break & GPG Key Signing Party | | 
 
 ## Tuesday, October 25, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
 | 9:00 AM-10:00 AM | Traffic Router Localization and Scalability | Jeff Elsloo |
-|9AM-10AM|Bug Scrub|   |
+
 |10AM-10:30AM|Traffic Server Performance Testing|Steve Malenfant|
 |10:30 AM-11AM|Next Gen Traffic Ops UI Demo|Mark Torluemke|
-|11AM-12PM|Traffic Stats/InfluxDB scaling|David Neuman|
+| 11AM-12PM | Traffic Stats/InfluxDB scaling | David Neuman |
 |12PM-1PM|Lunch||
 |1PM-2PM|Wrangling APIs with RESTful Specs|Dewayne Richardson|
+|9AM-10AM | Bug Scrub / PR review | Phil Sorber |
 |2PM-3PM|||
 |3PM-5PM|Pull Request Review Session||
 
