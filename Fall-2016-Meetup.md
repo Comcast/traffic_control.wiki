@@ -24,15 +24,16 @@ _Under Construction_
 | 11:15 PM-11:45 PM | Code, Repos, Hangouts | Mark Torluemke |
 | 11:45 PM-1:00 PM | Lunch | |
 | 1:00 PM-2:00 PM | Build System in Docker | Dewayne Richardson |
-| 2:00 PM-3:00 PM | Traffic Router Localization and Scalability|Jeff Elsloo|
-| 3:00 PM-3:30 PM | Break & GPG Keysigning Party|| 
+| 2:00 PM-2:30 PM | Qwilt / SVA / Traffic Control | Udi Lerner  |
+| 3:00 PM-3:30 PM | Break & GPG Keysigning Party | | 
 | 3:30 PM-4:00 PM | Dynamic Deep Caching|JvD|
-| 4:00 PM-4:30 PM | Cox Deployment of Traffic Control|Steve Malenfant|
+| 4:00 PM-4:30 PM | Cox Deployment of Traffic Control | Steve Malenfant |
 | 4:30 PM-5:00 PM | Cisco OMD Overview|Eric Friedrich|
 
 ## Tuesday, October 25, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
+| 9:00 AM-10:00 AM | Traffic Router Localization and Scalability | Jeff Elsloo |
 |9AM-10AM|Bug Scrub|   |
 |10AM-10:30AM|Traffic Server Performance Testing|Steve Malenfant|
 |10:30 AM-11AM|Next Gen Traffic Ops UI Demo|Mark Torluemke|
