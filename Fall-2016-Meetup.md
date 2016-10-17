@@ -17,17 +17,18 @@ _Under Construction_
 ## Monday, October 24, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
-|9:00 AM-9:30 AM|Welcome/Introductions||
-|9:30 AM-10:30 AM|Roadmap|JvD|
-|10:30 AM-11:30 PM|The Apache Way|Phil Sorber|
-|11:30 AM-12:00PM|Build System in Docker|Dewayne Richardson|
-|12:00 PM-1:00 PM|Lunch||
-|1:00 PM-2:00 PM|Code, Repos, Hangouts|Mark Torluemke|
-|2:00 PM-3:00 PM|Traffic Router Localization and Scalability|Jeff Elsloo|
-|3:00 PM-3:30 PM|Break & GPG Keysigning Party|| 
-|3:30 PM-4:00 PM|Dynamic Deep Caching|JvD|
-|4:00 PM-4:30 PM|Cox Deployment of Traffic Control|Steve Malenfant|
-|4:30 PM-5:00 PM|Cisco OMD Overview|Eric Friedrich|
+| 9:00 AM-9:30 AM | Welcome/Introductions||
+| 9:30 AM-10:30 AM | Roadmap | JvD |
+| 10:30 AM-10:45 AM | Break| |
+| 10:45 AM-11:15 PM | The Apache Way | Phil Sorber |
+| 11:15 PM-11:45 PM | Code, Repos, Hangouts | Mark Torluemke |
+| 11:45 PM-1:00 PM | Lunch | |
+| 1:00 PM-2:00 PM | Build System in Docker | Dewayne Richardson |
+| 2:00 PM-3:00 PM | Traffic Router Localization and Scalability|Jeff Elsloo|
+| 3:00 PM-3:30 PM | Break & GPG Keysigning Party|| 
+| 3:30 PM-4:00 PM | Dynamic Deep Caching|JvD|
+| 4:00 PM-4:30 PM | Cox Deployment of Traffic Control|Steve Malenfant|
+| 4:30 PM-5:00 PM | Cisco OMD Overview|Eric Friedrich|
 
 ## Tuesday, October 25, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
