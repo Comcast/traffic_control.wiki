@@ -35,8 +35,8 @@ _Under Construction_
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
 | 9:00 AM-10:00 AM | Traffic Router Localization and Scalability | Jeff Elsloo |
-
-|10AM-10:30AM|Traffic Server Performance Testing|Steve Malenfant|
+| 10:00 AM-10:15 AM | Break | |
+| 10:15 AM-10:45 AM | Traffic Server Performance Testing | Steve Malenfant |
 |10:30 AM-11AM|Next Gen Traffic Ops UI Demo|Mark Torluemke|
 | 11AM-12PM | Traffic Stats/InfluxDB scaling | David Neuman |
 |12PM-1PM|Lunch||
