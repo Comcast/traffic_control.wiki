@@ -37,14 +37,12 @@ _Under Construction_
 | 9:00 AM-10:00 AM | Traffic Router Localization and Scalability | Jeff Elsloo |
 | 10:00 AM-10:15 AM | Break | |
 | 10:15 AM-10:45 AM | Traffic Server Performance Testing | Steve Malenfant |
-|10:30 AM-11AM|Next Gen Traffic Ops UI Demo|Mark Torluemke|
-| 11AM-12PM | Traffic Stats/InfluxDB scaling | David Neuman |
-|12PM-1PM|Lunch||
-|1PM-2PM|Wrangling APIs with RESTful Specs|Dewayne Richardson|
-|9AM-10AM | Bug Scrub / PR review | Phil Sorber |
-|2PM-3PM|||
-|3PM-5PM|Pull Request Review Session||
-
+| 10:45 AM-11:30 AM | Wrangling APIs with RESTful Specs | Dewayne Richardson |
+| 11:30 AM-12:00 PM | Next Gen Traffic Ops UI Demo | Mark Torluemke|
+| 12:00 PM-1:00 PM | Lunch | |
+| 1:00 PM-2:00 PM | Traffic Stats/InfluxDB scaling | David Neuman |
+| 2:00 PM-4:00 PM | Bug Scrub / PR review | Phil Sorber |
+| 4:00 PM-5:00 PM | Open | |
 
 # Location
 The Traffic Control Meetup will be held at Comcast, 1050 Enterprise Way, Sunnyvale, CA 94089.
