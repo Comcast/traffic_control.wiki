@@ -55,7 +55,7 @@ $
 use http://stackoverflow.com/questions/23921117/disable-only-full-group-by to fix (the my.cnf change worked for me, it's not there in MAC/homebrew, just create it and restart MySQL)
 
 Run the goose migration to correct the database types to work with the latest Traffic Ops code   
-```db/admin.pl upgrade --env=production```
+```db/admin.pl reset --env=production```
 
 ##Congrats, welcome to Traffic Ops on Postgres!
 
