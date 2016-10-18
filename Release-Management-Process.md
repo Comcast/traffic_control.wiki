@@ -111,7 +111,7 @@ Continue with creating the RELEASE? (Y/N):
         ```cat SHA1SUMS.asc```  
 
  4. Update index.html (download from remote traffic-control-cdn.net)  
-  ```s3cmd --acl-public --dry-run sync s3://traffic-control-cdn.net/downloads/index.html .``` 
+  ```s3cmd get s3://traffic-control-cdn.net/index.html``` 
 
  5. Upload the entire directory of artifacts (plus SHA1SUMs)	 
   ```cd download/1.4.0/RELEASE-1.1.0-RC0```  
