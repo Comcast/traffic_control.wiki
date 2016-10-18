@@ -117,7 +117,7 @@ Continue with creating the RELEASE? (Y/N):
 
  5. Upload the entire directory of artifacts (plus SHA1SUMs)	 
   ```cd download/1.4.0/RELEASE-1.1.0-RC0```  
-  ```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC7/```  
+  ```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC0/```  
 (If the upload looks good do the 'actual' upload by removing --dry-run)  
 
 6. Close milestone
