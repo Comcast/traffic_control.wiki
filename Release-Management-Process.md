@@ -112,11 +112,11 @@ Continue with creating the RELEASE? (Y/N):
 
  4. Update index.html (download from remote traffic-control-cdn.net)  
   ```s3cmd get s3://traffic-control-cdn.net/index.html``` 
+  ```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/``` 
 
  5. Upload the entire directory of artifacts (plus SHA1SUMs)	 
   ```cd download/1.4.0/RELEASE-1.1.0-RC0```  
   ```s3cmd --acl-public --dry-run put -r . s3://traffic-control-cdn.net/downloads/1.4.0/RELEASE-1.4.0-RC7/```  
-  ```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/downloads/```  
 (If the upload looks good do the 'actual' upload by removing --dry-run)  
 
 6. Close milestone
