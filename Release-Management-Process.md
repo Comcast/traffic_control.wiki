@@ -112,6 +112,7 @@ Continue with creating the RELEASE? (Y/N):
 
  4. Update index.html (download from remote traffic-control-cdn.net)  
   ```s3cmd get s3://traffic-control-cdn.net/index.html``` 
+
   ```s3cmd --acl-public --dry-run put index.html s3://traffic-control-cdn.net/``` 
 
  5. Upload the entire directory of artifacts (plus SHA1SUMs)	 
