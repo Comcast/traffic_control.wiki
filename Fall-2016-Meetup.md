@@ -23,7 +23,7 @@ _Under Construction_
 | 10:45 AM-11:15 PM | The Apache Way | Phil Sorber |
 | 11:15 PM-11:45 PM | Code, Repos, Hangouts | Mark Torluemke |
 | 11:45 PM-1:00 PM | Lunch (Comcast provided) | |
-| 1:00 PM-2:00 PM | Build System in Docker | Dewayne Richardson |
+| 1:00 PM-2:00 PM | Traffic Control Build System in Docker | Dewayne Richardson |
 | 2:00 PM-2:30 PM | Qwilt / SVA / Traffic Control | Udi Lerner  |
 | 2:30 AM-2:45 AM | Break | |
 | 2:45 PM-3:30 PM | Dynamic Deep Caching | JvD |
