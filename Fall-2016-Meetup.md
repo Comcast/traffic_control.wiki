@@ -28,7 +28,7 @@ _Under Construction_
 | 2:30 AM-2:45 AM | Break | |
 | 2:45 PM-3:30 PM | Dynamic Deep Caching | JvD |
 | 3:30 PM-4:15 PM | Cox Deployment of Traffic Control | Steve Malenfant |
-| 4:15 PM-5:00 PM | Cisco OMD Overview | Eric Friedrich |
+| 4:15 PM-4:45 PM | Cisco OMD Overview | Eric Friedrich |
 | 5:00 PM-5:30 PM | Break & GPG Key Signing Party | | 
 
 ## Tuesday, October 25, 2016
@@ -41,7 +41,8 @@ _Under Construction_
 | 11:30 AM-12:00 PM | Next Gen Traffic Ops UI Demo | Mark Torluemke|
 | 12:00 PM-1:00 PM | Lunch (Comcast provided) | |
 | 1:00 PM-2:00 PM | Traffic Stats/InfluxDB scaling | David Neuman |
-| 2:00 PM-4:00 PM | Bug Scrub / PR review | Phil Sorber |
+| 2:00 PM-2:30PM | Content Prepositioning | Zhilin Huang |
+| 2:30 PM-4:00 PM | Bug Scrub / PR review | Phil Sorber |
 | 4:00 PM-5:00 PM | Open | |
 
 # Location
