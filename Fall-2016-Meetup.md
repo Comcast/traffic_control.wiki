@@ -18,7 +18,8 @@ _Under Construction_
 |Time|Session Topic|Presenter/Discussion Lead|
 |---|---|---|
 | 9:00 AM-9:30 AM | Welcome/Introductions||
-| 9:30 AM-10:30 AM | Roadmap | JvD |
+| 9:30 AM-10:25 AM | Roadmap | JvD |
+| 10:25 AM-10:30AM | T-Shirt Update ||
 | 10:30 AM-10:45 AM | Break | |
 | 10:45 AM-11:15 PM | The Apache Way | Phil Sorber |
 | 11:15 PM-11:45 PM | Code, Repos, Hangouts | Mark Torluemke |
