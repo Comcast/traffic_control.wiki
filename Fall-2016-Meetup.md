@@ -19,10 +19,10 @@ _Under Construction_
 |---|---|---|
 | 9:00 AM-9:30 AM | Welcome/Introductions||
 | 9:30 AM-10:25 AM | Roadmap | JvD |
-| 10:25 AM-10:30AM | T-Shirt Update ||
+| 10:25 AM-10:30AM | T-Shirt Update | Mark T |
 | 10:30 AM-10:45 AM | Break | |
 | 10:45 AM-11:15 PM | The Apache Way | Phil Sorber |
-| 11:15 PM-11:45 PM | Code, Repos, Hangouts | Mark Torluemke |
+| 11:15 PM-11:45 PM | Code, Repos, Hangouts | Mark T |
 | 11:45 PM-1:00 PM | Lunch (Comcast provided) | |
 | 1:00 PM-2:00 PM | Traffic Control Build System in Docker | Dewayne Richardson |
 | 2:00 PM-2:30 PM | Qwilt / SVA / Traffic Control | Udi Lerner  |
@@ -39,7 +39,7 @@ _Under Construction_
 | 10:00 AM-10:15 AM | Break | |
 | 10:15 AM-10:45 AM | Traffic Server Performance Testing | Steve Malenfant |
 | 10:45 AM-11:30 AM | Wrangling APIs with RESTful Specs | Dewayne Richardson |
-| 11:30 AM-12:00 PM | Next Gen Traffic Ops UI Demo | Mark Torluemke|
+| 11:30 AM-12:00 PM | Next Gen Traffic Ops UI Demo | Mark T |
 | 12:00 PM-1:00 PM | Lunch (Comcast provided) | |
 | 1:00 PM-2:00 PM | Traffic Stats/InfluxDB scaling | David Neuman |
 | 2:00 PM-2:30PM | Content Prepositioning | Zhilin Huang |
