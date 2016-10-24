@@ -21,16 +21,16 @@ _Under Construction_
 | 9:30 AM-10:25 AM | Roadmap | JvD |
 | 10:25 AM-10:30AM | T-Shirt Update | Mark T |
 | 10:30 AM-10:45 AM | Break | |
-| 10:45 AM-11:15 PM | The Apache Way | Phil Sorber |
-| 11:15 PM-11:45 PM | Code, Repos, Hangouts | Mark T |
+| 10:45 AM-11:15 AM | Qwilt / SVA / Traffic Control | Udi Lerner 
+| 11:15 AM-11:45 AM | Cox Deployment of Traffic Control | Steve Malenfant |
 | 11:45 PM-1:00 PM | Lunch (Comcast provided) | |
 | 1:00 PM-2:00 PM | Traffic Control Build System in Docker | Dewayne Richardson |
-| 2:00 PM-2:30 PM | Qwilt / SVA / Traffic Control | Udi Lerner  |
-| 2:30 AM-2:45 AM | Break | |
-| 2:45 PM-3:30 PM | Dynamic Deep Caching | JvD |
-| 3:30 PM-4:15 PM | Cox Deployment of Traffic Control | Steve Malenfant |
-| 4:15 PM-4:45 PM | Cisco OMD Overview | Eric Friedrich |
-| 5:00 PM-5:30 PM | Break & GPG Key Signing Party | | 
+| 2:00 PM-2:30 PM | The Apache Way | Phil Sorber |
+| 2:30 PM-3:00 PM | Code, Repos, Hangouts | Mark T |
+| 3:00 PM-3:15 PM | Break | |
+| 3:15 PM-4:00 PM | Dynamic Deep Caching | JvD |
+| 4:00 PM-4:30 PM | Cisco OMD Overview | Eric Friedrich |
+| 4:30 PM-5:00 PM | Break & GPG Key Signing Party | | 
 
 ## Tuesday, October 25, 2016
 |Time|Session Topic|Presenter/Discussion Lead|
