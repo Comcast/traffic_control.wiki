@@ -44,7 +44,7 @@ _Under Construction_
 | 1:00 PM-2:00 PM | Traffic Stats/InfluxDB scaling | David Neuman |
 | 2:00 PM-2:30PM | Content Prepositioning | Zhilin Huang |
 | 2:30 PM-4:00 PM | Bug Scrub / PR review | Phil Sorber |
-| 4:00 PM-5:00 PM | Open | |
+| 4:00 PM-5:00 PM | ELK + Docker | Steve Malenfant |
 
 # Location
 The Traffic Control Meetup will be held at Comcast, 1050 Enterprise Way, Sunnyvale, CA 94089.
