@@ -11,8 +11,8 @@
 
 ```$ cd traffic_control/traffic_ops/app```
 
-Switch to the **psql** branch   
-```$ git checkout psql```
+Switch to the **psql-rebase** branch   
+```$ git checkout psql-rebase```
 
 Update your dependencies to include the Postgres DBIX library   
 ```$ carton```
