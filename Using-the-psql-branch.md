@@ -33,10 +33,9 @@ Create the database user to associate the database to (default is 'to_user')
 Create the database to (default is 'to_production')   
 ```$ db/admin.pl createdb --env=production ```
 
-Run the pgloader to convert your database from MySQL to Postgres where **traffic_ops_db** is the name of both of
-your old and new database   
+Run the pgloader to convert your database from MySQL to Postgres where **traffic_ops_db** is the name your old database and **traffic_ops** is the name of your new database.
 
-**NOTE: The database name will be renamed to follow Postgres convention and allow for ease of use**
+**NOTE: The new database name has been renamed to traffic_ops to follow Postgres convention and allow for ease of use**
 
 ```$ pgloader --cast 'type tinyint to smallint drop typemod' mysql://root:passwd@localhost/traffic_ops_db postgresql:///traffic_ops```
 
