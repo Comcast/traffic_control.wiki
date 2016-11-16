@@ -54,6 +54,7 @@ $
 use http://stackoverflow.com/questions/23921117/disable-only-full-group-by to fix (the my.cnf change worked for me, it's not there in MAC/homebrew, just create it and restart MySQL)
 
 Run the sql script to correct the database types to work with the latest Traffic Ops code. For example: 
+
 ```psql -Utraffic_ops -h172.18.0.1 -p5432 traffic_ops < traffic_ops/app/db/convert_data_types.sql```
 
 ##Congrats, welcome to Traffic Ops on Postgres!
