@@ -37,7 +37,7 @@ Run the pgloader to convert your database from MySQL to Postgres where **traffic
 
 **NOTE: The new database name has been renamed to traffic_ops to follow Postgres convention and allow for ease of use**
 
-```$ pgloader --cast 'type tinyint to smallint drop typemod' mysql://root:passwd@localhost/traffic_ops_db postgresql:///traffic_ops```
+```$ pgloader --cast 'type tinyint to smallint drop typemod' --cast 'type varchar to text drop typemod' --cast 'type double to numeric drop typemod' mysql://root:passwd@localhost/traffic_ops_db postgresql:///traffic_ops```
 
 Note, if you get this error (think it happens on newer MySQL versions): 
 
